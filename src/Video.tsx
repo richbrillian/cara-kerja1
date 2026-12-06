@@ -166,10 +166,10 @@ const Avatar: React.FC<{src: string}> = ({src}) => (
   <div
     style={{
       position: 'absolute',
-      top: 34,
-      right: 34,
-      width: 112,
-      height: 112,
+      top: 14,
+      right: 30,
+      width: 96,
+      height: 96,
       borderRadius: 999,
       overflow: 'hidden',
       border: '4px solid rgba(255,255,255,0.85)',
