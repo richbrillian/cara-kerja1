@@ -1,0 +1,60 @@
+{
+ "judul": "Subsidi Upah 2026: Rp600 Ribu, Kamu Dapat Nggak?",
+ "channel": "KABAR UANG",
+ "suara": "id-ID-ArdiNeural",
+ "warna": "#F2B705",
+ "musik": "tenang",
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "💸",
+   "judul": "Bukan Rp900 ribu lagi",
+   "narasi": "Eh, aturan subsidi upah 2026 baru keluar. Nilainya bukan sembilan ratus ribu lagi. Sekarang enam ratus ribu, dan cuma sekali cair."
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "📄",
+   "judul": "Dasarnya Permenaker 18/2026",
+   "narasi": "Aturannya Permenaker nomor delapan belas tahun dua ribu dua puluh enam, ditandatangani Menteri Ketenagakerjaan Yassierli tanggal empat Desember.",
+   "alur": [
+    "📄",
+    "✍️",
+    "🗓️"
+   ]
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "✅",
+   "judul": "Syarat pertama dan kedua",
+   "narasi": "Cek sekarang. Satu, kamu WNI dan punya NIK. Dua, kamu peserta aktif BPJS Ketenagakerjaan sampai Agustus dua ribu dua puluh enam.",
+   "alur": [
+    "🪪",
+    "✅",
+    "🏥"
+   ]
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "💰",
+   "judul": "Syarat ketiga: batas gaji",
+   "narasi": "Tiga, gaji paling banyak tiga setengah juta per bulan. Kalau UMK di daerahmu lebih tinggi, batasnya ikut UMK setempat. Upah yang dihitung adalah gaji terakhir yang tercatat di BPJS bulan Agustus.",
+   "alur": [
+    "💰",
+    "📊",
+    "🏙️"
+   ]
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🧾",
+   "judul": "Nggak kena potongan pajak",
+   "narasi": "Satu hal yang sering ditanya: bantuan ini nggak dipotong pajak. Tapi pencairannya masih nunggu pagu anggaran Kementerian Ketenagakerjaan."
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "💬",
+   "judul": "Menurut kamu cukup?",
+   "narasi": "Jadi menurut kamu, enam ratus ribu cukup nggak buat nutup akhir tahun? Tulis di komentar, dan cek statusmu di aplikasi BPJS Ketenagakerjaan."
+  }
+ ]
+}
