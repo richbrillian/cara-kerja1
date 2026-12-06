@@ -201,7 +201,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
 
   return (
     <AbsoluteFill style={{opacity: o}}>
-      {foto ? <Avatar src={foto} /> : null}
+      {foto && !a.fotoKiri ? <Avatar src={foto} /> : null}
       {a.tipe === 'langkah' && (
         <div
           style={{
