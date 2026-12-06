@@ -221,6 +221,66 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       )}
 
+      {/* perbandingan dua foto: kartu seperti kalender, kiri vs kanan */}
+      {a.fotoKiri && a.fotoKanan ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 250,
+            left: 40,
+            right: 40,
+            height: 480,
+            display: 'flex',
+            gap: 24,
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          {[
+            {src: a.fotoKiri, label: a.labelKiri, nilai: a.angkaKiri},
+            {src: a.fotoKanan, label: a.labelKanan, nilai: a.angkaKanan},
+          ].map((k, i) => (
+            <div key={i} style={{width: 420}}>
+              <div
+                style={{
+                  width: '100%',
+                  height: 380,
+                  borderRadius: 28,
+                  overflow: 'hidden',
+                  border: '6px solid rgba(255,255,255,0.9)',
+                  boxShadow: '0 12px 34px rgba(0,0,0,0.55)',
+                }}
+              >
+                <Img src={staticFile(k.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+              </div>
+              <div
+                style={{
+                  marginTop: 14,
+                  textAlign: 'center',
+                  fontFamily: FONT,
+                  fontSize: 40,
+                  fontWeight: 900,
+                  color: '#E8F0FF',
+                }}
+              >
+                {k.label}
+              </div>
+              <div
+                style={{
+                  textAlign: 'center',
+                  fontFamily: FONT,
+                  fontSize: 46,
+                  fontWeight: 900,
+                  color: warna,
+                }}
+              >
+                {k.nilai}
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : null}
+
       {/* gambar utama: emoji besar atau angka besar */}
       <div
         style={{
@@ -233,6 +293,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           flexDirection: 'column',
           alignItems: 'center',
           justifyContent: 'center',
+          opacity: a.fotoKiri ? 0 : 1,
         }}
       >
         {angkaText ? (

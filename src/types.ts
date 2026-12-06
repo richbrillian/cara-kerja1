@@ -13,6 +13,13 @@ export type Adegan = {
   alur?: string[];
   /** perumpamaan sehari-hari, maks ± 85 huruf */
   analogi?: string;
+  /** perbandingan dua tokoh: kartu foto kiri & kanan (path di public/) + label + nilai */
+  fotoKiri?: string;
+  fotoKanan?: string;
+  labelKiri?: string;
+  labelKanan?: string;
+  angkaKiri?: string;
+  angkaKanan?: string;
   /** diisi otomatis oleh scripts/build.mjs */
   audio?: string | null;
 };

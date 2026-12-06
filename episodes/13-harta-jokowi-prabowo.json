@@ -1,0 +1,62 @@
+{
+ "judul": "Harta Jokowi vs Prabowo: Beda Hampir 20 Kali",
+ "channel": "KABAR UANG",
+ "suara": "id-ID-ArdiNeural",
+ "warna": "#38BDF8",
+ "musik": "tenang",
+ "foto": [
+  "foto/prabowo1.jpg",
+  "foto/prabowo2.jpg",
+  "foto/prabowo3.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "💰",
+   "judul": "Beda hampir 20 kali",
+   "narasi": "Harta Jokowi dan Prabowo, beda hampir dua puluh kali lipat. Ini angka resmi dari laporan harta kekayaan di K P K.",
+   "fotoKiri": "foto/jokowi1.jpg",
+   "fotoKanan": "foto/prabowo1.jpg",
+   "labelKiri": "Jokowi",
+   "labelKanan": "Prabowo",
+   "angkaKiri": "Rp105 M",
+   "angkaKanan": "Rp2,07 T"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "📈",
+   "judul": "Harta Prabowo",
+   "narasi": "Prabowo melaporkan total dua triliun enam puluh enam miliar. Paling besar surat berharga, sekitar satu koma enam tujuh triliun. Properti tiga ratus dua puluh tiga miliar, kas empat puluh delapan miliar. Utang nol.",
+   "alur": [
+    "📄",
+    "💹",
+    "🏠"
+   ]
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🏡",
+   "judul": "Harta Jokowi",
+   "narasi": "Jokowi total seratus lima miliar. Mayoritas di tanah dan bangunan, delapan puluh miliar. Kas dua puluh tiga miliar. Juga tanpa utang.",
+   "alur": [
+    "🏡",
+    "💵",
+    "✅"
+   ]
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔢",
+   "judul": "Selisihnya",
+   "narasi": "Selisihnya sekitar satu koma sembilan enam triliun rupiah. Kalau dibagi, harta Prabowo sekitar sembilan belas koma tujuh kali harta Jokowi.",
+   "angka": "19,7",
+   "satuan": "kali lipat"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "💬",
+   "judul": "Sumber resmi",
+   "narasi": "Catatan penting: ini laporan resmi LHKPN, bukan taksiran. Data Prabowo dilaporkan Maret dua ribu dua puluh enam, data Jokowi laporan terakhir dua ribu dua puluh empat. Menurut kamu, seberapa terbuka pejabat kita soal harta? Tulis di komentar."
+  }
+ ]
+}
