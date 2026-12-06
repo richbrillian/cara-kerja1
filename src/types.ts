@@ -34,6 +34,8 @@ export type Episode = {
   volumeMusik?: number;
   /** warna utama, format #RRGGBB */
   warna: string;
+  /** foto kecil berputar di sudut atas (path di public/, mis. "foto/p1.jpg"); berganti tiap adegan */
+  foto?: string[];
   adegan: Adegan[];
 };
 

@@ -1,0 +1,65 @@
+{
+ "judul": "Mulai 18 Desember, Truk Besar Dilarang Jalan",
+ "channel": "KABAR UANG",
+ "suara": "id-ID-ArdiNeural",
+ "warna": "#F97316",
+ "musik": "tenang",
+ "foto": [
+  "foto/prabowo1.jpg",
+  "foto/prabowo2.jpg",
+  "foto/prabowo3.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚚",
+   "judul": "Truk besar dilarang jalan",
+   "narasi": "Mulai delapan belas Desember, truk besar dilarang lewat tol dan jalan biasa. Bukan sehari dua hari, tapi sampai lima Januari."
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🗓️",
+   "judul": "Tanggalnya",
+   "narasi": "Aturannya dari Kementerian Perhubungan, Kementerian PU, dan Korlantas. Mulai delapan belas Desember dua ribu dua puluh enam jam nol nol, sampai lima Januari dua ribu dua puluh tujuh.",
+   "alur": [
+    "📄",
+    "🗓️",
+    "🚧"
+   ]
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🚫",
+   "judul": "Siapa yang kena",
+   "narasi": "Yang dibatasi: truk sumbu tiga atau lebih, kereta tempelan, gandengan, dan pengangkut hasil galian, tambang, atau bahan bangunan.",
+   "alur": [
+    "🚫",
+    "🛻",
+    "⛔"
+   ]
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "✅",
+   "judul": "Yang tetap boleh",
+   "narasi": "Pengecualian: BBM dan BBG, sembako, hewan ternak dan pakan, pupuk, hantaran uang, dan kebutuhan bencana. Tapi wajib bawa surat muatan.",
+   "alur": [
+    "⛽",
+    "🍚",
+    "🐄"
+   ]
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📦",
+   "judul": "Kenapa diatur",
+   "narasi": "Kemenhub bilang, tujuannya supaya arus mudik lancar tapi distribusi barang pokok tetap jalan. Praktisi logistik mengingatkan biaya angkut bisa naik."
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "💬",
+   "judul": "Saranku",
+   "narasi": "Saranku, kalau kamu jualan online, kirim stok sebelum delapan belas Desember. Setelah itu pakai ekspedisi truk dua sumbu atau kirim udara. Kamu sudah siap stok akhir tahun? Tulis di komentar."
+  }
+ ]
+}

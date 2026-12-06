@@ -3,6 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Easing,
+  Img,
   Sequence,
   interpolate,
   spring,
@@ -160,8 +161,27 @@ const Karaoke: React.FC<{text: string; talkEnd: number; warna: string}> = ({text
   );
 };
 
+/* avatar bulat kecil di kanan atas, berganti tiap adegan */
+const Avatar: React.FC<{src: string}> = ({src}) => (
+  <div
+    style={{
+      position: 'absolute',
+      top: 34,
+      right: 34,
+      width: 112,
+      height: 112,
+      borderRadius: 999,
+      overflow: 'hidden',
+      border: '4px solid rgba(255,255,255,0.85)',
+      boxShadow: '0 8px 24px rgba(0,0,0,0.45)',
+    }}
+  >
+    <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+  </div>
+);
+
 /* ---------- satu adegan ---------- */
-const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number}> = ({a, nomor, warna, d}) => {
+const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?: string | null}> = ({a, nomor, warna, d, foto}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const talkEnd = d - PAD;
@@ -181,6 +201,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number}> = ({
 
   return (
     <AbsoluteFill style={{opacity: o}}>
+      {foto ? <Avatar src={foto} /> : null}
       {a.tipe === 'langkah' && (
         <div
           style={{
@@ -390,7 +411,13 @@ export const Video: React.FC<Props> = ({episode, durasi}) => {
         const nomor = a.tipe === 'langkah' ? ++langkah : 0;
         return (
           <Sequence key={i} from={from} durationInFrames={d[i]}>
-            <Scene a={a} nomor={nomor} warna={episode.warna} d={d[i]} />
+            <Scene
+              a={a}
+              nomor={nomor}
+              warna={episode.warna}
+              d={d[i]}
+              foto={episode.foto && episode.foto.length ? episode.foto[i % episode.foto.length] : null}
+            />
             {a.audio ? <Audio src={staticFile(a.audio)} /> : null}
           </Sequence>
         );
