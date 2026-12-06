@@ -166,14 +166,14 @@ const Avatar: React.FC<{src: string}> = ({src}) => (
   <div
     style={{
       position: 'absolute',
-      top: 14,
-      right: 30,
-      width: 96,
-      height: 96,
+      top: 150,
+      right: 26,
+      width: 176,
+      height: 176,
       borderRadius: 999,
       overflow: 'hidden',
-      border: '4px solid rgba(255,255,255,0.85)',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.45)',
+      border: '6px solid rgba(255,255,255,0.92)',
+      boxShadow: '0 10px 30px rgba(0,0,0,0.55)',
     }}
   >
     <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
