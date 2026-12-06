@@ -1,0 +1,70 @@
+{
+  "judul": "BSU 2026 Dipotong: Rp900 Ribu Jadi Rp600 Ribu",
+  "channel": "KABAR UANG",
+  "suara": "id-ID-GadisNeural",
+  "kecepatan": "+20%",
+  "warna": "#F59E0B",
+  "musik": "tenang",
+  "foto": [
+    "foto/yassierli1.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "💸",
+      "judul": "BSU dipotong",
+      "narasi": "Bantuan gaji buat pekerja tahun ini dipotong. Dari rencana sembilan ratus ribu, jadi enam ratus ribu. Aturannya diteken empat Desember.",
+      "angka": "600.000",
+      "satuan": "rupiah, sekali bayar"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "📜",
+      "judul": "Aturan barunya",
+      "narasi": "Permenaker nomor delapan belas tahun dua ribu dua puluh enam. Bantuannya enam ratus ribu, dibayarkan sekaligus. Bukan dicicil tiga bulan lagi.",
+      "alur": [
+        "📜",
+        "💰",
+        "✅"
+      ]
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🗓️",
+      "judul": "Sebelumnya",
+      "narasi": "Aturan lama janjiin tiga ratus ribu per bulan, Oktober sampai Desember. Total sembilan ratus ribu. Sekarang sekali bayar aja.",
+      "alur": [
+        "📅",
+        "📅",
+        "📅",
+        "💵"
+      ]
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "✂️",
+      "judul": "Susut sepertiga",
+      "narasi": "Bantuannya susut tiga ratus ribu, sekitar tiga puluh tiga persen.",
+      "angka": "33",
+      "satuan": "persen hilang"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🪪",
+      "judul": "Siapa yang dapat",
+      "narasi": "Syaratnya, WNI punya NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus, dan upah paling tinggi tiga koma lima juta sebulan. ASN, TNI, dan Polisi tidak dapat.",
+      "alur": [
+        "🪪",
+        "🏢",
+        "💵",
+        "🚫"
+      ]
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Tanggal cair belum ada",
+      "narasi": "Tanggal cairnya belum ada. Sampai enam Desember belum diumumkan. Katanya buat jaga daya beli jelang Natal. Menurut kamu, enam ratus ribu cukup? Tulis di komentar."
+    }
+  ]
+}
