@@ -1,0 +1,57 @@
+{
+  "judul": "BUMN Dipangkas: 1.074 Jadi 70",
+  "channel": "KABAR UANG",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#34D399",
+  "musik": "energik",
+  "foto": [
+    "foto/prabowo-2024.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🏢",
+      "judul": "1.074 jadi 70",
+      "narasi": "Perusahaan negara mau dipangkas sampai hampir habis. Dari seribu tujuh puluh empat BUMN, Prabowo mau sisakan tujuh puluh saja. Artinya sembilan dari sepuluh bakal hilang.",
+      "angka": "1.074",
+      "satuan": "BUMN, sisa 70"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🎤",
+      "judul": "400 sudah ditutup",
+      "narasi": "Pengumumannya di New Asia Forum, Bali, tiga Desember. Sampai awal bulan, empat ratus perusahaan sudah ditutup. Yang merugi, yang utangnya besar, dan yang cuma jadi beban APBN.",
+      "alur": ["🎤", "🏝️", "🏢", "❌"]
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📉",
+      "judul": "650 sampai akhir tahun",
+      "narasi": "Akhir Desember, dua ratus lima puluh lagi menyusul. Total enam ratus lima puluh perusahaan hilang dalam setahun.",
+      "angka": "650",
+      "satuan": "perusahaan ditutup"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⚖️",
+      "judul": "Laba naik, tapi",
+      "narasi": "Yang bertahan diklaim lebih sehat. Satu BUMN timah katanya labanya naik sembilan ratus persen. Tapi Danantara sendiri bilang lima puluh dua persen BUMN masih rugi, dan laba cuma dari enam sampai delapan perusahaan.",
+      "angka": "52",
+      "satuan": "persen BUMN masih rugi"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🤔",
+      "judul": "Dua angka, satu pemerintah",
+      "narasi": "Bahkan targetnya belum sama. Prabowo bilang tujuh puluh. Danantara bilang masih dua ratus sampai dua ratus lima puluh entitas, belum berubah.",
+      "alur": ["🗣️", "🔢", "🤔"]
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Komentar kamu",
+      "narasi": "Daftar perusahaan yang ditutup belum dibuka ke publik. Menurut kamu, memangkas BUMN sebanyak ini bikin layanan makin efisien, atau malah makin mahal? Tulis di komentar."
+    }
+  ]
+}
