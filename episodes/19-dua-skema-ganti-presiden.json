@@ -1,0 +1,81 @@
+{
+  "id": "19-dua-skema-ganti-presiden",
+  "judul": "2 Skema Ganti Presiden",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#DC2626",
+  "musik": "energik",
+  "foto": [
+    "foto/listyo-1.jpg",
+    "foto/listyo-2.jpg",
+    "foto/listyo-3.jpg",
+    "foto/listyo-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🚨",
+      "judul": "Dua skema, enam tersangka",
+      "narasi": "Dua skema pergantian presiden. Enam tersangka. Delapan puluh enam senjata api. Ini isi konferensi pers Bareskrim, tujuh Desember.",
+      "fotoBesar": [
+        "foto/listyo-1.jpg",
+        "foto/listyo-2.jpg",
+        "foto/listyo-3.jpg",
+        "foto/listyo-4.jpg"
+      ],
+      "labelBesar": "LISTYO SIGIT",
+      "nilaiBesar": "2 SKEMA",
+      "sumber": "Metro TV · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💻",
+      "judul": "Dokumen 4 Juni 2026",
+      "narasi": "Kabareskrim bilang dokumennya ada di laptop saksi. Evaluasi empat Juni dua ribu dua puluh enam. Isinya dua skenario: presiden mangkat, dan pemakzulan.",
+      "angka": "2",
+      "satuan": "SKEMA DI DOKUMEN",
+      "sumber": "Tribunnews · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📊",
+      "judul": "Survei Juli 2026",
+      "narasi": "Juli dua ribu dua puluh enam, Listyo disebut minta lembaga survei mengukur peluang pilpres lebih cepat. Jadwal resminya dua ribu dua puluh sembilan.",
+      "angka": "2029",
+      "satuan": "JADWAL PILPRES",
+      "sumber": "Pikiran Rakyat · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🔫",
+      "judul": "Senjata dan amunisi",
+      "narasi": "Barang buktinya: delapan puluh enam senjata api, dua puluh satu ribu delapan ratus tiga puluh dua peluru tajam, dan sembilan belas senjata di antaranya milik Listyo.",
+      "angka": "21832",
+      "satuan": "PELURU TAJAM",
+      "sumber": "Metro TV · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📱",
+      "judul": "58 ponsel disita",
+      "narasi": "Plus empat belas kendaraan, tiga laptop, lima puluh delapan ponsel. Polisi menduga dipakai mengintai. Kapolri bilang masih ada pelaku lain.",
+      "angka": "58",
+      "satuan": "PONSEL DISITA",
+      "sumber": "Liputan6 · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧩",
+      "judul": "Siapa aktor intelektualnya?",
+      "narasi": "Yang belum jelas: siapa aktor intelektualnya. Kompolnas dan DPR minta diusut sampai ke atas, bukan berhenti di pelaksana.",
+      "sumber": "Metro TV · 7 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Tapi ingat, ini masih dugaan penyidik. Menurut kamu, berhenti di enam tersangka, atau naik lebih tinggi? Tulis di komentar."
+    }
+  ]
+}
