@@ -1,0 +1,55 @@
+{
+  "judul": "5 Juta Kerja vs Data BPS",
+  "channel": "KABAR UANG",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+12%",
+  "warna": "#F59E0B",
+  "musik": "energik",
+  "foto": ["foto/prabowo-2024.jpg"],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "💼",
+      "judul": "Klaim 5 juta kerja",
+      "narasi": "Lima juta lapangan kerja. Itu angka yang baru disebut Presiden Prabowo. Tapi data resmi BPS nggak menunjukkan tambahan sebesar itu.",
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "5 JUTA KERJA"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🎓",
+      "judul": "Wisuda UKRI, Bandung",
+      "narasi": "Pidatonya di wisuda Universitas Kebangsaan, Bandung, enam Desember. Dia bilang dua tahun ini tercipta lebih dari lima juta kerja. Tapi nggak ada rincian sektor, nggak ada metode hitungnya.",
+      "alur": ["🎓", "🎤", "🏫", "❓"]
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📊",
+      "judul": "Data BPS Agustus 2026",
+      "narasi": "BPS menghitung orang yang benar-benar sedang bekerja. Agustus dua ribu dua puluh enam totalnya seratus empat puluh tujuh koma sembilan sembilan juta. Naik satu koma empat empat tiga juta dari setahun sebelumnya.",
+      "angka": "1.443",
+      "satuan": "RIBU ORANG / TAHUN"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "👥",
+      "judul": "Dua tahun: +3,35 juta",
+      "narasi": "Kalau ditarik dua tahun, dari Agustus dua ribu dua puluh empat, tambahannya tiga koma tiga lima juta. Satu koma sembilan juta dari tambahan itu kerja informal. Porsi pekerja formal malah turun tipis."
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧑‍🎓",
+      "judul": "4,75% pengangguran",
+      "narasi": "Yang masih nganggur tujuh koma tiga delapan juta orang. Pengangguran anak muda naik ke tujuh belas koma lima persen. Lulusan SMK paling tinggi, delapan koma dua persen.",
+      "angka": "7.380",
+      "satuan": "RIBU MASIH NGANGGUR"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Jadi angka lima juta itu mungkin benar dengan hitungan tertentu, tapi bukan angka bersih di data BPS. Kamu percaya, atau malah ragu? Tulis di komentar."
+    }
+  ]
+}
