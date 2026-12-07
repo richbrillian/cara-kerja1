@@ -206,12 +206,12 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         <div
           style={{
             position: 'absolute',
-            top: 190,
+            top: 128,
             left: 0,
             right: 0,
             textAlign: 'center',
             fontFamily: FONT,
-            fontSize: 40,
+            fontSize: 38,
             fontWeight: 900,
             letterSpacing: 8,
             color: warna,
