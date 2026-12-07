@@ -199,6 +199,18 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
   const nodeSize = alur.length > 5 ? 110 : 130;
   const aktif = Math.min(alur.length - 1, Math.floor(Math.min(t * 1.15, 0.999) * alur.length));
 
+  // kartu foto besar: dukung satu foto atau beberapa foto yang berganti tiap segmen
+  const fotoBesarList = React.useMemo(() => {
+    const v = a.fotoBesar;
+    if (!v) return [] as string[];
+    return (Array.isArray(v) ? v : [v]).filter(Boolean);
+  }, [a.fotoBesar]);
+  const nb = fotoBesarList.length;
+  const segB = nb > 0 ? Math.max(1, Math.floor(talkEnd / nb)) : talkEnd;
+  const idxB = nb > 0 ? Math.min(nb - 1, Math.floor(f / segB)) : 0;
+  const segFrame = f - idxB * segB;
+  const opB = interpolate(segFrame, [0, 7], [0, 1], clamp);
+
   return (
     <AbsoluteFill style={{opacity: o}}>
       {foto && !a.fotoKiri && !a.fotoBesar ? <Avatar src={foto} /> : null}
@@ -281,8 +293,8 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       ) : null}
 
-      {/* kartu foto satu tokoh: ukuran kalender, di tengah layar */}
-      {a.fotoBesar ? (
+      {/* kartu foto satu tokoh: ukuran kalender, di tengah layar (bisa berganti foto) */}
+      {fotoBesarList.length > 0 ? (
         <div
           style={{
             position: 'absolute',
@@ -306,7 +318,11 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
               boxShadow: '0 14px 38px rgba(0,0,0,0.6)',
             }}
           >
-            <Img src={staticFile(a.fotoBesar)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+            <Img
+              key={fotoBesarList[idxB]}
+              src={staticFile(fotoBesarList[idxB])}
+              style={{width: '100%', height: '100%', objectFit: 'cover', opacity: opB}}
+            />
           </div>
           {a.labelBesar ? (
             <div style={{marginTop: 12, fontFamily: FONT, fontSize: 40, fontWeight: 900, color: '#E8F0FF', letterSpacing: 1}}>

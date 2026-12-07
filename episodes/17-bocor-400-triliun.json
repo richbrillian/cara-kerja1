@@ -6,7 +6,10 @@
   "warna": "#F97316",
   "musik": "energik",
   "foto": [
-    "foto/prabowo-2024.jpg"
+    "foto/prabowo-2024.jpg",
+    "foto/prabowo-eu1.jpg",
+    "foto/prabowo-2024b.jpg",
+    "foto/prabowo-eu2.jpg"
   ],
   "adegan": [
     {
@@ -14,7 +17,12 @@
       "emoji": "💸",
       "judul": "Bocor Rp 400 T",
       "narasi": "Empat ratus triliun. Itu angka kebocoran belanja negara yang baru saja disebut Presiden Prabowo. Tiap tahun.",
-      "fotoBesar": "foto/prabowo-2024.jpg",
+      "fotoBesar": [
+        "foto/prabowo-2024.jpg",
+        "foto/prabowo-eu1.jpg",
+        "foto/prabowo-eu2.jpg",
+        "foto/prabowo-2024b.jpg"
+      ],
       "labelBesar": "PRABOWO",
       "nilaiBesar": "Rp 400 T / TAHUN"
     },

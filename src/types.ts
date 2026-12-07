@@ -20,8 +20,9 @@ export type Adegan = {
   labelKanan?: string;
   angkaKiri?: string;
   angkaKanan?: string;
-  /** kartu foto satu tokoh ukuran kalender, di tengah layar */
-  fotoBesar?: string;
+  /** kartu foto satu tokoh ukuran kalender, di tengah layar.
+   *  Boleh array (mis. 3-4 pose berbeda) — foto berganti bergiliran selama adegan berjalan. */
+  fotoBesar?: string | string[];
   labelBesar?: string;
   nilaiBesar?: string;
   /** diisi otomatis oleh scripts/build.mjs */
