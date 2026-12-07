@@ -12,6 +12,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import type {Adegan, Props} from './types';
+import {Pembicara} from './Pembicara';
 
 export const PAD = 12; // jeda kecil di akhir tiap adegan (frame)
 
@@ -507,6 +508,43 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           </div>
         </div>
       )}
+
+      {/* karakter kartun: mulutnya bergerak mengikuti amplitudo suara */}
+      {a.pembicara ? <Pembicara amp={a.mulut} warna={warna} /> : null}
+
+      {/* cap sumber: bikin klaim bisa dilacak penonton */}
+      {a.sumber ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 1540,
+            left: 40,
+            right: 40,
+            display: 'flex',
+            justifyContent: 'center',
+            opacity: interpolate(f, [10, 24], [0, 1], clamp),
+          }}
+        >
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 12,
+              padding: '10px 24px',
+              borderRadius: 999,
+              background: 'rgba(255,255,255,0.07)',
+              border: '2px solid rgba(255,255,255,0.16)',
+              fontFamily: FONT,
+              fontSize: 30,
+              fontWeight: 700,
+              color: '#C7D6EE',
+            }}
+          >
+            <span style={{color: warna, fontWeight: 900}}>✓</span>
+            {a.sumber}
+          </div>
+        </div>
+      ) : null}
 
       <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />
     </AbsoluteFill>

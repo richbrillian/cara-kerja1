@@ -27,6 +27,12 @@ export type Adegan = {
   nilaiBesar?: string;
   /** diisi otomatis oleh scripts/build.mjs */
   audio?: string | null;
+  /** baris sumber yang tampil di layar, mis. "Kompas.com · 7 Des 2026" */
+  sumber?: string;
+  /** tampilkan karakter kartun yang mulutnya bergerak */
+  pembicara?: boolean;
+  /** amplitudo suara 0..1 per frame (dihitung dari audio asli) */
+  mulut?: number[];
 };
 
 export type Episode = {
