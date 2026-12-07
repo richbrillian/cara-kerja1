@@ -229,7 +229,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           <AbsoluteFill
             style={{
               background:
-                'linear-gradient(180deg, rgba(6,12,26,0.86) 0%, rgba(6,12,26,0.18) 30%, rgba(6,12,26,0.55) 68%, rgba(6,12,26,0.95) 100%)',
+                'linear-gradient(180deg, rgba(6,12,26,0.72) 0%, rgba(6,12,26,0.05) 26%, rgba(6,12,26,0.25) 70%, rgba(6,12,26,0.88) 100%)',
             }}
           />
         </>
@@ -254,7 +254,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
       )}
 
       {/* potongan video arsip asli: bibir dan tangan benar-benar bergerak */}
-      {a.video ? (
+      {a.video && !a.video.full ? (
         <div
           style={{
             position: 'absolute',
