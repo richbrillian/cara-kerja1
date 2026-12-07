@@ -20,6 +20,10 @@ export type Adegan = {
   labelKanan?: string;
   angkaKiri?: string;
   angkaKanan?: string;
+  /** kartu foto satu tokoh ukuran kalender, di tengah layar */
+  fotoBesar?: string;
+  labelBesar?: string;
+  nilaiBesar?: string;
   /** diisi otomatis oleh scripts/build.mjs */
   audio?: string | null;
 };

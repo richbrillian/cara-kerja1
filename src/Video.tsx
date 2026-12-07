@@ -201,7 +201,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
 
   return (
     <AbsoluteFill style={{opacity: o}}>
-      {foto && !a.fotoKiri ? <Avatar src={foto} /> : null}
+      {foto && !a.fotoKiri && !a.fotoBesar ? <Avatar src={foto} /> : null}
       {a.tipe === 'langkah' && (
         <div
           style={{
@@ -281,6 +281,46 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       ) : null}
 
+      {/* kartu foto satu tokoh: ukuran kalender, di tengah layar */}
+      {a.fotoBesar ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 225,
+            left: 0,
+            right: 0,
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            transform: `scale(${0.92 + 0.08 * pop})`,
+            opacity: interpolate(f, [0, 8], [0, 1], clamp),
+          }}
+        >
+          <div
+            style={{
+              width: 420,
+              height: 380,
+              borderRadius: 28,
+              overflow: 'hidden',
+              border: '6px solid rgba(255,255,255,0.9)',
+              boxShadow: '0 14px 38px rgba(0,0,0,0.6)',
+            }}
+          >
+            <Img src={staticFile(a.fotoBesar)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+          </div>
+          {a.labelBesar ? (
+            <div style={{marginTop: 12, fontFamily: FONT, fontSize: 40, fontWeight: 900, color: '#E8F0FF', letterSpacing: 1}}>
+              {a.labelBesar}
+            </div>
+          ) : null}
+          {a.nilaiBesar ? (
+            <div style={{fontFamily: FONT, fontSize: 54, fontWeight: 900, color: warna, lineHeight: 1.1}}>
+              {a.nilaiBesar}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
+
       {/* gambar utama: emoji besar atau angka besar */}
       <div
         style={{
@@ -293,7 +333,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           flexDirection: 'column',
           alignItems: 'center',
           justifyContent: 'center',
-          opacity: a.fotoKiri ? 0 : 1,
+          opacity: a.fotoKiri || a.fotoBesar ? 0 : 1,
         }}
       >
         {angkaText ? (

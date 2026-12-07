@@ -15,14 +15,25 @@
       "judul": "1.074 jadi 70",
       "narasi": "Perusahaan negara mau dipangkas sampai hampir habis. Dari seribu tujuh puluh empat BUMN, Prabowo mau sisakan tujuh puluh saja. Artinya sembilan dari sepuluh bakal hilang.",
       "angka": "1.074",
-      "satuan": "BUMN, sisa 70"
+      "satuan": "BUMN, sisa 70",
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "1.074 → 70"
     },
     {
       "tipe": "langkah",
       "emoji": "🎤",
       "judul": "400 sudah ditutup",
       "narasi": "Pengumumannya di New Asia Forum, Bali, tiga Desember. Sampai awal bulan, empat ratus perusahaan sudah ditutup. Yang merugi, yang utangnya besar, dan yang cuma jadi beban APBN.",
-      "alur": ["🎤", "🏝️", "🏢", "❌"]
+      "alur": [
+        "🎤",
+        "🏝️",
+        "🏢",
+        "❌"
+      ],
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "400 DITUTUP"
     },
     {
       "tipe": "fakta",
@@ -30,7 +41,10 @@
       "judul": "650 sampai akhir tahun",
       "narasi": "Akhir Desember, dua ratus lima puluh lagi menyusul. Total enam ratus lima puluh perusahaan hilang dalam setahun.",
       "angka": "650",
-      "satuan": "perusahaan ditutup"
+      "satuan": "perusahaan ditutup",
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "650 TOTAL"
     },
     {
       "tipe": "fakta",
@@ -38,14 +52,24 @@
       "judul": "Laba naik, tapi",
       "narasi": "Yang bertahan diklaim lebih sehat. Satu BUMN timah katanya labanya naik sembilan ratus persen. Tapi Danantara sendiri bilang lima puluh dua persen BUMN masih rugi, dan laba cuma dari enam sampai delapan perusahaan.",
       "angka": "52",
-      "satuan": "persen BUMN masih rugi"
+      "satuan": "persen BUMN masih rugi",
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "52% MASIH RUGI"
     },
     {
       "tipe": "langkah",
       "emoji": "🤔",
       "judul": "Dua angka, satu pemerintah",
       "narasi": "Bahkan targetnya belum sama. Prabowo bilang tujuh puluh. Danantara bilang masih dua ratus sampai dua ratus lima puluh entitas, belum berubah.",
-      "alur": ["🗣️", "🔢", "🤔"]
+      "alur": [
+        "🗣️",
+        "🔢",
+        "🤔"
+      ],
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "70 vs 250"
     },
     {
       "tipe": "penutup",
