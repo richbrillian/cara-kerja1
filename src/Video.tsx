@@ -4,6 +4,7 @@ import {
   Audio,
   Easing,
   Img,
+  OffthreadVideo,
   Sequence,
   interpolate,
   spring,
@@ -215,6 +216,24 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
   return (
     <AbsoluteFill style={{opacity: o}}>
       {foto && !a.fotoKiri && !a.fotoBesar ? <Avatar src={foto} /> : null}
+      {a.video?.full ? (
+        <>
+          <AbsoluteFill>
+            <OffthreadVideo
+              src={staticFile(a.video.src)}
+              startFrom={Math.round((a.video.mulai ?? 0) * fps)}
+              muted
+              style={{width: '100%', height: '100%', objectFit: 'cover'}}
+            />
+          </AbsoluteFill>
+          <AbsoluteFill
+            style={{
+              background:
+                'linear-gradient(180deg, rgba(6,12,26,0.86) 0%, rgba(6,12,26,0.18) 30%, rgba(6,12,26,0.55) 68%, rgba(6,12,26,0.95) 100%)',
+            }}
+          />
+        </>
+      ) : null}
       {a.tipe === 'langkah' && (
         <div
           style={{
@@ -233,6 +252,51 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           LANGKAH {nomor}
         </div>
       )}
+
+      {/* potongan video arsip asli: bibir dan tangan benar-benar bergerak */}
+      {a.video ? (
+        <div
+          style={{
+            position: 'absolute',
+            top: 236,
+            left: 40,
+            right: 40,
+            height: 506,
+            borderRadius: 28,
+            overflow: 'hidden',
+            border: '5px solid rgba(255,255,255,0.9)',
+            boxShadow: '0 14px 38px rgba(0,0,0,0.6)',
+            background: '#000',
+            transform: `scale(${0.94 + 0.06 * pop})`,
+          }}
+        >
+          <OffthreadVideo
+            src={staticFile(a.video.src)}
+            startFrom={Math.round((a.video.mulai ?? 0) * fps)}
+            muted
+            style={{width: '100%', height: '100%', objectFit: 'cover'}}
+          />
+          {a.video.label ? (
+            <div
+              style={{
+                position: 'absolute',
+                left: 0,
+                bottom: 0,
+                padding: '8px 22px',
+                background: 'rgba(6,12,26,0.82)',
+                color: '#E8F0FF',
+                fontFamily: FONT,
+                fontSize: 26,
+                fontWeight: 800,
+                letterSpacing: 1,
+                borderTopRightRadius: 14,
+              }}
+            >
+              {a.video.label}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
 
       {/* perbandingan dua foto: kartu seperti kalender, kiri vs kanan */}
       {a.fotoKiri && a.fotoKanan ? (
@@ -350,7 +414,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           flexDirection: 'column',
           alignItems: 'center',
           justifyContent: 'center',
-          opacity: a.fotoKiri || a.fotoBesar ? 0 : 1,
+          opacity: a.fotoKiri || a.fotoBesar || a.video ? 0 : 1,
         }}
       >
         {angkaText ? (
@@ -402,7 +466,8 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           lineHeight: 1.1,
           color: '#fff',
           opacity: ti,
-          transform: `translateY(${(1 - ti) * 40}px)`,
+          display: a.video?.full ? 'none' : undefined,
+          transform: `translateY(${(1 - ti) * 20}px)`,
         }}
       >
         {a.judul}
@@ -546,7 +611,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       ) : null}
 
-      <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />
+      {a.video?.full ? null : <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />}
     </AbsoluteFill>
   );
 };

@@ -33,6 +33,8 @@ export type Adegan = {
   pembicara?: boolean;
   /** amplitudo suara 0..1 per frame (dihitung dari audio asli) */
   mulut?: number[];
+  /** potongan video asli (arsip) di kartu atas; path di public/ */
+  video?: {src: string; mulai?: number; label?: string; full?: boolean};
 };
 
 export type Episode = {

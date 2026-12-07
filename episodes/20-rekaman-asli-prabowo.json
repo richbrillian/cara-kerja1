@@ -1,0 +1,80 @@
+{
+  "id": "20-rekaman-asli-prabowo",
+  "judul": "Rekaman Asli: Pejabat Dicopot Gara-gara Sampah",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+12%",
+  "warna": "#22C55E",
+  "musik": "tenang",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🗑️",
+      "judul": "7 Desember 2026, Palembang",
+      "narasi": "Tujuh Desember dua ribu dua puluh enam, Prabowo resmikan pabrik sampah jadi listrik di Palembang. Tapi yang ramai justru kalimatnya soal pejabat.",
+      "sumber": "detikNews · 7 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo-1.jpg",
+        "foto/prabowo-2.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "7 DES 2026"
+    },
+    {
+      "tipe": "langkah",
+      "judul": "",
+      "narasi": "Kalau ada markas yang kotor, asrama yang kotor, kantor yang kotor, pejabat langsung kita copot.",
+      "sumber": "Rekaman: detikcom · 7 Des 2026",
+      "video": {
+        "src": "video/klip-kutipan.mp4",
+        "full": true,
+        "label": "REKAMAN DETIKCOM · 7 DES 2026"
+      },
+      "emoji": "🎤"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏭",
+      "judul": "PSEL Keramasan, Palembang",
+      "narasi": "Pembangkitnya di Kelurahan Keramasan. Kapasitas seribu ton sampah per hari, listrik dua puluh satu megawatt, investasi hampir tiga triliun rupiah.",
+      "sumber": "Kompas.com, 7 Des 2026 · data Menko Pangan",
+      "fotoBesar": "foto/tpa.jpg",
+      "labelBesar": "ILUSTRASI TPA",
+      "nilaiBesar": "1.000 TON / HARI"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📊",
+      "judul": "Sampah Palembang per hari",
+      "narasi": "Masalahnya, Palembang sendiri menghasilkan sekitar seribu dua ratus enam puluh ton sampah per hari. Artinya kapasitas pabrik belum menampung semuanya.",
+      "sumber": "Data Pemkot Palembang, November 2026",
+      "angka": "1.260",
+      "satuan": "TON SAMPAH / HARI"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏗️",
+      "judul": "Rencana 21 PSEL lagi",
+      "narasi": "Rencananya dibangun dua puluh satu PSEL lagi di empat puluh empat kabupaten dan kota. Total tiga puluh ribu ton per hari, sekitar dua puluh dua koma lima persen sampah nasional.",
+      "sumber": "Katadata dan detikcom · 7 Des 2026",
+      "angka": "30.000",
+      "satuan": "TON / HARI DARI 21 PSEL"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💸",
+      "judul": "Biaya olah per ton",
+      "narasi": "Tapi ada angka yang jarang dibahas. Biaya olah sampahnya empat ratus ribu rupiah per ton. Palembang cuma sanggup sembilan puluh ribu, sisanya minta ke pemerintah pusat.",
+      "sumber": "Kompas.com, 7 Des 2026 · skema tipping fee",
+      "angka": "400.000",
+      "satuan": "RUPIAH PER TON"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Realistis dalam 3 tahun?",
+      "narasi": "Jadi ujiannya bukan cuma kebersihan kantor, tapi biaya dan pasokan sampahnya. Menurut kamu, target tiga tahun ini realistis? Tulis di komentar.",
+      "sumber": "Sumber lengkap ada di deskripsi"
+    }
+  ]
+}
