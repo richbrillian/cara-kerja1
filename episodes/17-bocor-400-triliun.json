@@ -1,0 +1,64 @@
+{
+  "judul": "Rp 400 T Bocor Tiap Tahun",
+  "channel": "KABAR UANG",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#F97316",
+  "musik": "energik",
+  "foto": [
+    "foto/prabowo-2024.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "💸",
+      "judul": "Bocor Rp 400 T",
+      "narasi": "Empat ratus triliun. Itu angka kebocoran belanja negara yang baru saja disebut Presiden Prabowo. Tiap tahun.",
+      "fotoBesar": "foto/prabowo-2024.jpg",
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "Rp 400 T / TAHUN"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🎤",
+      "judul": "Wisuda UKRI, 6 Desember",
+      "narasi": "Dia ngomong di wisuda Universitas Kebangsaan di Bandung, enam Desember. Katanya, minggu ini Badan Pengadaan Belanja Negara langsung dibentuk dan dilantik.",
+      "alur": [
+        "🎓",
+        "🎤",
+        "🏛️",
+        "✍️"
+      ]
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧾",
+      "judul": "40% belanja diduga bocor",
+      "narasi": "Hitungannya dari belanja barang dan jasa. Sekitar tujuh puluh miliar dolar setahun, atau seribu triliun rupiah. Laporan yang dia terima bilang empat puluh persennya bocor. Itu dua puluh delapan miliar dolar, sekitar empat ratus triliun.",
+      "angka": "40",
+      "satuan": "PERSEN BELANJA BOCOR"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏥",
+      "judul": "Satu obat, belasan harga",
+      "narasi": "Kenapa bocor? Belanjanya tercecer. Tiga puluh delapan provinsi belanja sendiri, lima ratus empat belas kabupaten kota belanja sendiri. Rumah sakit beli obat harganya beda-beda, satu obat bisa belasan harga.",
+      "angka": "514",
+      "satuan": "KABUPATEN/KOTA BELI SENDIRI"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📉",
+      "judul": "Setara 86% defisit",
+      "narasi": "Biar kebayang besarnya. Defisit APBN sampai akhir November dua ribu dua puluh enam, empat ratus enam puluh empat koma tujuh triliun. Jadi kebocoran empat ratus triliun setahun itu setara delapan puluh enam persen defisit sebelas bulan.",
+      "angka": "86",
+      "satuan": "PERSEN DEFISIT APBN"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Tapi catat, angka empat ratus triliun itu estimasi Prabowo sendiri, belum ada audit yang membuktikan. Kalau benar bisa ditutup, uangnya enak dipakai buat apa? Tulis di komentar."
+    }
+  ]
+}
