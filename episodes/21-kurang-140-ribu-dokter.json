@@ -1,0 +1,91 @@
+{
+  "id": "21-kurang-140-ribu-dokter",
+  "judul": "Kurang 140 Ribu Dokter",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#14B8A6",
+  "musik": "tenang",
+  "foto": [
+    "foto/prabowo-1.jpg",
+    "foto/prabowo-eu1.jpg",
+    "foto/prabowo-2024b.jpg",
+    "foto/prabowo3.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🩺",
+      "judul": "Kurang 140 ribu dokter",
+      "narasi": "Kurang seratus empat puluh ribu dokter. Sementara kita cuma bisa luluskan sembilan ribu dokter per tahun.",
+      "fotoBesar": [
+        "foto/prabowo-1.jpg",
+        "foto/prabowo-eu1.jpg",
+        "foto/prabowo-2024b.jpg",
+        "foto/prabowo3.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "140 RIBU",
+      "sumber": "Katadata · 6 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏫",
+      "judul": "10 fakultas kedokteran baru",
+      "narasi": "Minggu lalu di Bandung, Prabowo buka rencananya: dalam tiga tahun bangun sepuluh fakultas kedokteran baru, plus membenahi yang sudah ada.",
+      "angka": "10",
+      "satuan": "FAKULTAS BARU",
+      "sumber": "Katadata · 6 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧑‍⚕️",
+      "judul": "Bukan cuma dokter umum",
+      "narasi": "Yang lebih parah, dokter spesialis. Data Kementerian Kesehatan per dua puluh satu Oktober: kurang lima puluh lima ribu seratus sembilan puluh dua orang.",
+      "angka": "55192",
+      "satuan": "SPESIALIS KURANG",
+      "sumber": "Kemenkes via Katadata · 6 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🗺️",
+      "judul": "93% wilayah kekurangan",
+      "narasi": "Sembilan puluh tiga persen wilayah kita masih butuh spesialis. Dari rumah sakit daerah yang baru dibangun, baru sekitar separuh yang lengkap.",
+      "angka": "93",
+      "satuan": "PERSEN WILAYAH",
+      "analogi": "Gedungnya ada, dokternya belum.",
+      "sumber": "Kemenkes via Katadata · 6 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏥",
+      "judul": "22 rumah sakit selesai",
+      "narasi": "Tahun ini targetnya enam puluh enam rumah sakit baru. Dua puluh dua sudah jadi. Plus pusat kanker Palembang, dua ratus empat tempat tidur.",
+      "angka": "22",
+      "satuan": "RUMAH SAKIT SELESAI",
+      "sumber": "Katadata · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚁",
+      "judul": "Ambulans udara sampai kabupaten",
+      "narasi": "Buat desa di kepulauan atau yang jalannya rusak, Prabowo mau ambulans udara sampai kabupaten. Ada juga ambulans sungai dan dokter terbang. Target dua tahun.",
+      "angka": "2",
+      "satuan": "TAHUN TARGET",
+      "sumber": "Katadata · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🎓",
+      "judul": "Beasiswa ditambah",
+      "narasi": "Dan buat yang mau sekolah kesehatan, anggaran beasiswa ditambah. Bukan cuma dokter, tapi perawat dan paramedis juga.",
+      "sumber": "Katadata · 7 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Cukup nggak?",
+      "narasi": "Saranku, fakultas baru berguna kalau lulusannya mau ditugaskan ke daerah kosong. Menurut kamu, sepuluh cukup? Tulis di komentar."
+    }
+  ]
+}
