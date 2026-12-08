@@ -1,0 +1,120 @@
+{
+  "id": "22-gibran-pensiun-mpr",
+  "judul": "26 Hari Tanpa Jawaban",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#2563EB",
+  "musik": "tenang",
+  "foto": [
+    "foto/gibran-1.jpg",
+    "foto/gibran-2.jpg",
+    "foto/gibran-3.jpg",
+    "foto/gibran-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "📄",
+      "judul": "26 hari tanpa jawaban",
+      "narasi": "Dua puluh enam hari sudah Gibran berhenti dari wakil presiden, tapi suratnya belum dibalas resmi.",
+      "angka": "26",
+      "satuan": "HARI",
+      "fotoBesar": [
+        "foto/gibran-1.jpg",
+        "foto/gibran-2.jpg",
+        "foto/gibran-3.jpg",
+        "foto/gibran-4.jpg"
+      ],
+      "labelBesar": "GIBRAN",
+      "nilaiBesar": "26 HARI",
+      "sumber": "Katadata · 4 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📅",
+      "judul": "Jawabannya 11 Desember",
+      "narasi": "Jawabannya baru Jumat ini, sebelas Desember. MPR bacakan ketetapan pemberhentian, isinya putusan MK nomor satu tahun dua ribu dua puluh enam, dan putusan MA soal ijazah.",
+      "angka": "11",
+      "satuan": "DESEMBER",
+      "fotoBesar": [
+        "foto/gibran-2.jpg",
+        "foto/gibran-3.jpg",
+        "foto/gibran-4.jpg"
+      ],
+      "labelBesar": "GIBRAN",
+      "nilaiBesar": "11 DESEMBER",
+      "sumber": "Katadata · 4 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🖊️",
+      "judul": "Urutan peristiwanya",
+      "narasi": "Urutannya, sebelas November seratus dua puluh anggota DPR menyatakan pendapat. Sehari kemudian Gibran kirim surat berhenti. Dia bahkan tak perlu tanda tangan ketetapan itu.",
+      "angka": "120",
+      "satuan": "ANGGOTA DPR",
+      "fotoBesar": [
+        "foto/gibran-3.jpg",
+        "foto/gibran-4.jpg",
+        "foto/gibran-1.jpg"
+      ],
+      "labelBesar": "GIBRAN",
+      "nilaiBesar": "120 ANGGOTA",
+      "sumber": "Katadata · 4 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⚖️",
+      "judul": "6 advokat gugat ke MK",
+      "narasi": "Tapi yang ramai sekarang, enam advokat menggugat ke MK. Sidang tujuh Desember. Mereka minta hak pensiun wapres yang tak memenuhi syarat dicabut.",
+      "angka": "6",
+      "satuan": "ADVOKAT",
+      "fotoBesar": [
+        "foto/gibran-4.jpg",
+        "foto/gibran-1.jpg",
+        "foto/gibran-2.jpg"
+      ],
+      "labelBesar": "GIBRAN",
+      "nilaiBesar": "6 ADVOKAT",
+      "sumber": "Kompas · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💰",
+      "judul": "Pensiun 20 juta sebulan",
+      "narasi": "Hitungan mereka, umur tiga puluh sembilan, pensiun seratus persen gaji terakhir, sekitar dua puluh juta sebulan, plus rumah dibangun negara, mobil dinas, pengamanan, seumur hidup.",
+      "angka": "20",
+      "satuan": "JUTA SEBULAN",
+      "fotoBesar": [
+        "foto/gibran-1.jpg",
+        "foto/gibran-2.jpg",
+        "foto/gibran-3.jpg"
+      ],
+      "labelBesar": "GIBRAN",
+      "nilaiBesar": "Rp20 JUTA",
+      "sumber": "MK RI · 1 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🗳️",
+      "judul": "Dua nama pengganti",
+      "narasi": "Dan Jumat itu juga MPR pilih pengganti. Dua nama: Andi Amran Sulaiman dan Sugiono. Musyawarah dulu, satu saja menolak, langsung voting.",
+      "angka": "2",
+      "satuan": "NAMA CAWAPRES",
+      "fotoBesar": [
+        "foto/gibran-3.jpg",
+        "foto/gibran-4.jpg",
+        "foto/gibran-1.jpg"
+      ],
+      "labelBesar": "GIBRAN",
+      "nilaiBesar": "2 NAMA",
+      "sumber": "Kompas · 8 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "🤔",
+      "judul": "Pensiunnya diuji juga",
+      "narasi": "Saranku, kalau syaratnya memang cacat, jangan cuma berhenti dari jabatan. Pensiunnya juga harus diuji. Menurut kamu, masih pantas dapat fasilitas seumur hidup?"
+    }
+  ]
+}
