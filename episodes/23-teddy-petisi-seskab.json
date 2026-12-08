@@ -1,0 +1,119 @@
+{
+  "id": "23-teddy-petisi-seskab",
+  "judul": "7.939 Tanda Tangan",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#B91C1C",
+  "musik": "tenang",
+  "foto": [
+    "foto/teddy-1.jpg",
+    "foto/teddy-2.jpg",
+    "foto/teddy-3.jpg",
+    "foto/teddy-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "✍️",
+      "judul": "7.939 tanda tangan",
+      "narasi": "Tujuh ribu sembilan ratus tiga puluh sembilan orang sudah tanda tangan, minta Teddy dicopot dari kursi Sekretaris Kabinet.",
+      "angka": "7.939",
+      "satuan": "TANDA TANGAN",
+      "fotoBesar": [
+        "foto/teddy-1.jpg",
+        "foto/teddy-2.jpg",
+        "foto/teddy-3.jpg",
+        "foto/teddy-4.jpg"
+      ],
+      "labelBesar": "LETKOL TEDDY",
+      "nilaiBesar": "7.939 ORANG",
+      "sumber": "Fajar.co.id · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📝",
+      "judul": "Sudah jalan 4 bulan",
+      "narasi": "Petisinya berjudul Kembalikan Letkol Teddy ke Barak, dibuat tujuh Agustus. Empat bulan jalan, baru tembus angka itu.",
+      "angka": "4",
+      "satuan": "BULAN",
+      "fotoBesar": [
+        "foto/teddy-2.jpg",
+        "foto/teddy-4.jpg",
+        "foto/teddy-1.jpg"
+      ],
+      "labelBesar": "LETKOL TEDDY",
+      "nilaiBesar": "4 BULAN",
+      "sumber": "Fajar.co.id · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📋",
+      "judul": "Isinya dua tuntutan",
+      "narasi": "Dua tuntutan. Copot dia dari Seskab dan kembalikan ke barak. Lalu pisahkan anggaran MBG dari pos pendidikan mulai APBN dua ribu dua puluh tujuh.",
+      "angka": "2",
+      "satuan": "TUNTUTAN",
+      "fotoBesar": [
+        "foto/teddy-3.jpg",
+        "foto/teddy-1.jpg",
+        "foto/teddy-2.jpg"
+      ],
+      "labelBesar": "LETKOL TEDDY",
+      "nilaiBesar": "2 TUNTUTAN",
+      "sumber": "Fajar.co.id · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🎓",
+      "judul": "Ditanya soal doktor",
+      "narasi": "Enam Desember di Bandung, Prabowo tanya di podium, doktornya sudah selesai? Teddy jawab, semester tiga, pak. Prabowo cuma bilang, oh, berarti belum ya.",
+      "angka": "3",
+      "satuan": "SEMESTER",
+      "fotoBesar": [
+        "foto/teddy-4.jpg",
+        "foto/teddy-3.jpg",
+        "foto/teddy-1.jpg"
+      ],
+      "labelBesar": "LETKOL TEDDY",
+      "nilaiBesar": "SEMESTER 3",
+      "sumber": "Suara.com · 7 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏛️",
+      "judul": "Masih tercatat menjabat",
+      "narasi": "Sampai lima Desember, situs Sekretariat Kabinet masih mencantumkan namanya. Dia dilantik dua puluh satu Oktober dua ribu dua puluh empat, dan belum dicabut.",
+      "angka": "21",
+      "satuan": "OKTOBER 2024",
+      "fotoBesar": [
+        "foto/teddy-1.jpg",
+        "foto/teddy-2.jpg",
+        "foto/teddy-4.jpg"
+      ],
+      "labelBesar": "LETKOL TEDDY",
+      "nilaiBesar": "21 OKT 2024",
+      "sumber": "Kaltim Post · 5 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "Itu bukan Teddy",
+      "narasi": "Yang ramai di medsos, video yang katanya Teddy jadi tersangka penyadapan. Cek fakta Tempo, pria berbaju tahanan itu Tedjo Kusumo. Panglima TNI bilang itu hoaks.",
+      "analogi": "Petisi itu surat terbuka warga, bukan putusan presiden",
+      "fotoBesar": [
+        "foto/teddy-2.jpg",
+        "foto/teddy-3.jpg",
+        "foto/teddy-1.jpg"
+      ],
+      "labelBesar": "LETKOL TEDDY",
+      "nilaiBesar": "HOAKS",
+      "sumber": "Tempo · 7 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "🤔",
+      "judul": "Copot resmi atau isu?",
+      "narasi": "Saranku, kalau ada yang salah, copot lewat keputusan resmi, bukan desas-desus. Menurut kamu, petisi ini cukup buat menggoyang kursi Seskab?"
+    }
+  ]
+}
