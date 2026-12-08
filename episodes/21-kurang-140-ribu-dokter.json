@@ -35,7 +35,14 @@
       "narasi": "Minggu lalu di Bandung, Prabowo buka rencananya: dalam tiga tahun bangun sepuluh fakultas kedokteran baru, plus membenahi yang sudah ada.",
       "angka": "10",
       "satuan": "FAKULTAS BARU",
-      "sumber": "Katadata · 6 Des 2026"
+      "sumber": "Katadata · 6 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo-eu1.jpg",
+        "foto/prabowo-2024b.jpg",
+        "foto/prabowo3.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "10 FAKULTAS"
     },
     {
       "tipe": "fakta",
@@ -44,7 +51,14 @@
       "narasi": "Yang lebih parah, dokter spesialis. Data Kementerian Kesehatan per dua puluh satu Oktober: kurang lima puluh lima ribu seratus sembilan puluh dua orang.",
       "angka": "55192",
       "satuan": "SPESIALIS KURANG",
-      "sumber": "Kemenkes via Katadata · 6 Des 2026"
+      "sumber": "Kemenkes via Katadata · 6 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo-2024b.jpg",
+        "foto/prabowo3.jpg",
+        "foto/prabowo-2024.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "55.192 SPESIALIS"
     },
     {
       "tipe": "fakta",
@@ -53,8 +67,14 @@
       "narasi": "Sembilan puluh tiga persen wilayah kita masih butuh spesialis. Dari rumah sakit daerah yang baru dibangun, baru sekitar separuh yang lengkap.",
       "angka": "93",
       "satuan": "PERSEN WILAYAH",
-      "analogi": "Gedungnya ada, dokternya belum.",
-      "sumber": "Kemenkes via Katadata · 6 Des 2026"
+      "sumber": "Kemenkes via Katadata · 6 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo3.jpg",
+        "foto/prabowo-2024.jpg",
+        "foto/prabowo2.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "93%"
     },
     {
       "tipe": "fakta",
@@ -63,7 +83,14 @@
       "narasi": "Tahun ini targetnya enam puluh enam rumah sakit baru. Dua puluh dua sudah jadi. Plus pusat kanker Palembang, dua ratus empat tempat tidur.",
       "angka": "22",
       "satuan": "RUMAH SAKIT SELESAI",
-      "sumber": "Katadata · 7 Des 2026"
+      "sumber": "Katadata · 7 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo-2024.jpg",
+        "foto/prabowo2.jpg",
+        "foto/prabowo-1.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "22 RS"
     },
     {
       "tipe": "fakta",
@@ -72,14 +99,28 @@
       "narasi": "Buat desa di kepulauan atau yang jalannya rusak, Prabowo mau ambulans udara sampai kabupaten. Ada juga ambulans sungai dan dokter terbang. Target dua tahun.",
       "angka": "2",
       "satuan": "TAHUN TARGET",
-      "sumber": "Katadata · 7 Des 2026"
+      "sumber": "Katadata · 7 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo2.jpg",
+        "foto/prabowo-1.jpg",
+        "foto/prabowo-eu1.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "2 TAHUN"
     },
     {
       "tipe": "fakta",
       "emoji": "🎓",
       "judul": "Beasiswa ditambah",
       "narasi": "Dan buat yang mau sekolah kesehatan, anggaran beasiswa ditambah. Bukan cuma dokter, tapi perawat dan paramedis juga.",
-      "sumber": "Katadata · 7 Des 2026"
+      "sumber": "Katadata · 7 Des 2026",
+      "fotoBesar": [
+        "foto/prabowo-1.jpg",
+        "foto/prabowo-eu1.jpg",
+        "foto/prabowo-2024b.jpg"
+      ],
+      "labelBesar": "PRABOWO",
+      "nilaiBesar": "BEASISWA"
     },
     {
       "tipe": "penutup",
