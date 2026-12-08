@@ -1,0 +1,108 @@
+{
+  "id": "24-bahlil-plts-100-gw",
+  "judul": "1,5 dari 100 Gigawatt",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#F59E0B",
+  "musik": "energik",
+  "foto": [
+    "foto/b1.jpg",
+    "foto/b2.jpg",
+    "foto/b3.jpg",
+    "foto/b4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "☀️",
+      "judul": "1,5 dari 100 gigawatt",
+      "narasi": "Satu koma lima gigawatt. Itu baru panel surya yang benar-benar terpasang di Indonesia, dari target seratus gigawatt dalam tiga tahun.",
+      "fotoBesar": [
+        "foto/b1.jpg",
+        "foto/b2.jpg",
+        "foto/b3.jpg",
+        "foto/b4.jpg"
+      ],
+      "labelBesar": "BAHLIL LAHADALIA",
+      "nilaiBesar": "1,5 DARI 100 GWP",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📉",
+      "judul": "Kurang 98,5 gigawatt",
+      "narasi": "Kurangnya masih sembilan puluh delapan koma lima gigawatt. Dan itu harus dikejar cuma dalam tiga tahun.",
+      "fotoBesar": [
+        "foto/b2.jpg",
+        "foto/b4.jpg",
+        "foto/b1.jpg"
+      ],
+      "labelBesar": "SISA TARGET",
+      "nilaiBesar": "98.500 MW LAGI",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "emoji": "💰",
+      "tipe": "fakta",
+      "judul": "Butuh Rp 1.140 triliun",
+      "narasi": "Buat bangun semuanya, Bahlil sebut butuh seribu seratus empat puluh triliun rupiah, setara tujuh puluh tiga miliar dolar Amerika.",
+      "fotoBesar": [
+        "foto/b3.jpg",
+        "foto/b1.jpg",
+        "foto/b4.jpg"
+      ],
+      "labelBesar": "INVESTASI",
+      "nilaiBesar": "RP 1.140 TRILIUN",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🔌",
+      "judul": "Bangun dua sekaligus",
+      "narasi": "Katanya jangan cuma bangun pembangkit. Transmisi juga. Kalau panelnya sudah ada tapi kabelnya belum, listriknya tetap nyangkut.",
+      "fotoBesar": [
+        "foto/b4.jpg",
+        "foto/b3.jpg",
+        "foto/b2.jpg"
+      ],
+      "labelBesar": "KATA BAHLIL",
+      "nilaiBesar": "BANGUN DUA",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "👷",
+      "judul": "5,52 juta lapangan kerja",
+      "narasi": "Yang dijanjikan, lima koma lima juta lapangan kerja baru di sektor konstruksi dan manufaktur. Bukan cuma yang pasang di lapangan, tapi juga yang bikin komponennya di pabrik.",
+      "fotoBesar": [
+        "foto/b1.jpg",
+        "foto/b3.jpg",
+        "foto/b4.jpg"
+      ],
+      "labelBesar": "LAPANGAN KERJA",
+      "nilaiBesar": "5,52 JUTA",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💵",
+      "judul": "Hemat Rp 73,9 T per tahun",
+      "narasi": "Penghematannya disebut tujuh puluh tiga koma sembilan triliun per tahun, dibanding pembangkit gas dan diesel. Emisinya juga turun seratus empat puluh juta ton.",
+      "fotoBesar": [
+        "foto/b2.jpg",
+        "foto/b1.jpg",
+        "foto/b3.jpg"
+      ],
+      "labelBesar": "HEMAT PER TAHUN",
+      "nilaiBesar": "RP 73,9 TRILIUN",
+      "sumber": "Setneg.go.id · 25 Agu 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "🤔",
+      "judul": "Tiga tahun cukup?",
+      "narasi": "Saranku, yang perlu diawasi bukan angka seratusnya, tapi kenaikan satu koma lima ke seratus itu, tiap tahun harus nambah berapa. Menurut kamu, tiga tahun cukup?"
+    }
+  ]
+}
