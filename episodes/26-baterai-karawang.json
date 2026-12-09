@@ -1,0 +1,99 @@
+{
+  "id": "26-baterai-karawang",
+  "judul": "6,9 GWh dari Karawang",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#0E7490",
+  "musik": "energik",
+  "foto": [
+    "foto/kartu-resmi.jpg",
+    "foto/kartu-letjen.jpg",
+    "foto/kartu-eu.jpg",
+    "foto/kartu-dek.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🔋",
+      "judul": "6,9 GWh, mulai hari ini",
+      "narasi": "Enam koma sembilan gigawatt jam. Segitu kapasitas pabrik baterai mobil listrik yang diresmikan di Karawang hari ini. Modal awalnya, enam ratus tujuh puluh juta dolar.",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg",
+        "foto/kartu-dek.jpg"
+      ],
+      "labelBesar": "KAPASITAS AWAL",
+      "nilaiBesar": "6,9 GWh",
+      "sumber": "Kemen ESDM · 9 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💰",
+      "judul": "Rp 12,3 triliun, 17 bulan",
+      "narasi": "Pabriknya milik CATIB, patungan Indonesia Battery Corporation dengan CATL, Brunp, dan Lygend. Investasinya dua belas koma tiga triliun. Dari groundbreaking, cuma satu tahun lima bulan.",
+      "fotoBesar": [
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg"
+      ],
+      "labelBesar": "INVESTASI AWAL",
+      "nilaiBesar": "Rp 12,3 T",
+      "sumber": "Liputan6.com · 9 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚗",
+      "judul": "15 GWh, 300 ribu mobil",
+      "narasi": "Tahun depan tambah sembilan sampai sepuluh gigawatt jam. Total lima belas. Cukup buat tiga ratus ribu mobil, dan hemat tiga ratus ribu kiloliter bahan bakar.",
+      "fotoBesar": [
+        "foto/kartu-eu.jpg",
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-dek.jpg"
+      ],
+      "labelBesar": "TARGET 2027",
+      "nilaiBesar": "15 GWh",
+      "sumber": "Kemen ESDM · 9 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "⚓",
+      "judul": "Bukan cuma mobil",
+      "narasi": "Baterainya bukan cuma buat mobil. Bahlil bilang juga bikin baterai motor, panel surya, sampai kapal. Plus buat simpan listrik PLTS seratus gigawatt.",
+      "fotoBesar": [
+        "foto/kartu-dek.jpg",
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-eu.jpg"
+      ],
+      "labelBesar": "PRODUK",
+      "nilaiBesar": "MOBIL · MOTOR · KAPAL",
+      "sumber": "Kemen ESDM · 9 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏭",
+      "judul": "Ekosistem Rp 105 triliun",
+      "narasi": "Ekosistem lengkapnya, dari tambang nikel sampai daur ulang, lima koma tujuh miliar dolar, sekitar seratus lima triliun. Rampung penuh Desember dua ribu dua puluh delapan.",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-dek.jpg",
+        "foto/kartu-letjen.jpg"
+      ],
+      "labelBesar": "EKOSISTEM",
+      "nilaiBesar": "US$5,7 MILIAR",
+      "sumber": "Liputan6.com · 9 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🔍",
+      "judul": "Saranku",
+      "narasi": "Yang perlu diawasi, lima ratus pekerja dikirim belajar ke Tiongkok. Saranku, ukurannya bukan seremoni, tapi berapa persen komponen lokal dan di mana selnya dibuat."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "🤔",
+      "judul": "Hilirisasi atau upah rakit?",
+      "narasi": "Kalau bahannya masih impor, nilai tambahnya cuma upah rakit. Menurut kamu, ini hilirisasi beneran, atau cuma pindah pabrik? Tulis di komentar."
+    }
+  ]
+}
