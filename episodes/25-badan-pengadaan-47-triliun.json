@@ -1,0 +1,99 @@
+{
+  "id": "25-badan-pengadaan-47-triliun",
+  "judul": "Badan baru, angka lama",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#B91C1C",
+  "musik": "misteri",
+  "foto": [
+    "foto/kartu-resmi.jpg",
+    "foto/kartu-letjen.jpg",
+    "foto/kartu-eu.jpg",
+    "foto/kartu-dek.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🕵️",
+      "judul": "1.189 kasus, 5 tahun",
+      "narasi": "Seribu seratus delapan puluh sembilan kasus korupsi pengadaan dalam lima tahun. Kerugiannya, empat puluh tujuh koma satu delapan triliun rupiah.",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-dek.jpg",
+        "foto/kartu-letjen.jpg"
+      ],
+      "labelBesar": "KORUPSI PENGADAAN",
+      "nilaiBesar": "1.189 KASUS",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📊",
+      "judul": "2.896 tersangka, Rp 47,18 T",
+      "narasi": "Datanya dari Indonesia Corruption Watch, periode dua ribu sembilan belas sampai dua ribu dua puluh tiga. Dua ribu delapan ratus sembilan puluh enam tersangka. Modusnya proyek fiktif sampai suap.",
+      "fotoBesar": [
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-eu.jpg",
+        "foto/kartu-resmi.jpg"
+      ],
+      "labelBesar": "DATA ICW 2019-2023",
+      "nilaiBesar": "2.896 TERSANGKA",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚔",
+      "judul": "1 dari 4 perkara KPK",
+      "narasi": "KPK juga: empat ratus empat puluh enam dari seribu tujuh ratus delapan puluh dua perkaranya nyambung ke pengadaan. Sekitar satu dari empat.",
+      "fotoBesar": [
+        "foto/kartu-eu.jpg",
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-dek.jpg"
+      ],
+      "labelBesar": "PERKARA KPK",
+      "nilaiBesar": "446 DARI 1.782",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🏛️",
+      "judul": "Semua belanja satu pintu",
+      "narasi": "Jawaban pemerintah, bentuk Badan Pengadaan Belanja Negara. Belanja kementerian, lembaga, sampai pemerintah daerah, dikumpulkan di satu pintu. Prabowo minta cepat dibentuk.",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg",
+        "foto/kartu-dek.jpg"
+      ],
+      "labelBesar": "RENCANA PRABOWO",
+      "nilaiBesar": "BPBN",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⚖️",
+      "judul": "LKPP sudah ada",
+      "narasi": "Masalahnya, LKPP sudah ada. ICW bilang pemerintah harus jelaskan kenapa memperkuat LKPP nggak cukup. Jangan sampai satu lembaga jadi wasit sekaligus pemain.",
+      "fotoBesar": [
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-dek.jpg",
+        "foto/kartu-resmi.jpg"
+      ],
+      "labelBesar": "CATATAN ICW",
+      "nilaiBesar": "WASIT + PEMAIN?",
+      "sumber": "Kompas.com · 8 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, yang diuji bukan nama badannya. Tapi data pengadaan dibuka buat publik, ada pengawas independen yang bisa menangguhkan paket bermasalah, dan penghematannya diperiksa BPK."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "🤔",
+      "judul": "Bersih atau makin rapat?",
+      "narasi": "Kalau cuma pindah kewenangan, korupsinya cuma pindah alamat. Menurut kamu, badan baru ini bakal beneran bersih, atau makin susah diawasi?"
+    }
+  ]
+}
