@@ -1,0 +1,87 @@
+{
+ "id": "27-wapres-dua-putaran",
+ "judul": "Seri Dua Kali, Presiden yang Pilih Wapres",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#F97316",
+ "musik": "tenang",
+ "foto": [
+  "foto/sugiono-1.jpg",
+  "foto/amran-1.jpg",
+  "foto/sugiono-2.jpg",
+  "foto/amran-2.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🗳️",
+   "judul": "732 anggota, 2 surat suara",
+   "narasi": "Jumat, sebelas Desember, tujuh ratus tiga puluh dua anggota MPR memilih wapres. Tiap orang dapat dua surat suara. Bukan salah cetak.",
+   "angka": "732",
+   "satuan": "ANGGOTA MPR",
+   "sumber": "Katadata · 9 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🆚",
+   "judul": "Nomor 1 dan nomor 2",
+   "narasi": "Dua nama. Andi Amran Sulaiman, Menteri Pertanian, nomor satu. Sugiono, Menko PMK, Sekjen Gerindra, nomor dua.",
+   "fotoKiri": "foto/amran-1.jpg",
+   "fotoKanan": "foto/sugiono-1.jpg",
+   "labelKiri": "AMRAN",
+   "labelKanan": "SUGIONO",
+   "angkaKiri": "No. 1",
+   "angkaKanan": "No. 2",
+   "sumber": "Kompas.com · 9 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "7 sekjen, 1 rumah",
+   "narasi": "Minggu malam, tujuh sekjen partai koalisi ketemu di rumah Sugiono. Sekjen NasDem bilang sudah satu hati ke Sugiono. Tapi Demokrat bilang belum memutuskan.",
+   "fotoBesar": [
+    "foto/sugiono-2.jpg",
+    "foto/sugiono-3.jpg"
+   ],
+   "labelBesar": "SUGIONO",
+   "nilaiBesar": "SEKJEN GERINDRA",
+   "sumber": "Tempo · 9 Des 2026"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🕘",
+   "judul": "Mulai jam 9 pagi",
+   "narasi": "Sidang mulai jam sembilan. Tiap kandidat bicara sepuluh menit. Salat Jumat, lalu musyawarah, atau voting.",
+   "alur": [
+    "🕘",
+    "🗣️",
+    "🕌",
+    "🗳️"
+   ],
+   "sumber": "Kompas.com · 9 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📦",
+   "judul": "9 panitia, 10 bilik",
+   "narasi": "Panitia sembilan orang, delapan fraksi plus DPD. Sepuluh bilik, satu kotak transparan. Ketua MPR tanda tangan seribu empat ratus enam puluh empat lembar.",
+   "angka": "1.464",
+   "satuan": "LEMBAR SURAT SUARA",
+   "sumber": "Katadata · 9 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚖️",
+   "judul": "Kalau seri dua kali",
+   "narasi": "Yang jarang dibahas: putaran satu seri, lanjut putaran dua. Masih seri? Presiden yang menentukan. Kata ketua panitianya.",
+   "sumber": "Katadata · 9 Des 2026"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "💬",
+   "judul": "Menurut kamu?",
+   "narasi": "Saranku, catat yang bilang satu hati. Kalau Jumat lain, itu baru berita. Kalau presiden yang menentukan, masih pemilihan? Tulis di komentar."
+  }
+ ]
+}
