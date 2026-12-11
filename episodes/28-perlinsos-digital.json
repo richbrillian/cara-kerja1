@@ -1,0 +1,82 @@
+{
+  "id": "28-perlinsos-digital",
+  "judul": "Perlinsos Digital: 32 Juta Keluarga, Sasaran Lebih Tepat",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#2563EB",
+  "musik": "tenang",
+  "foto": [
+    "foto/kartu-resmi.jpg",
+    "foto/kartu-eu.jpg",
+    "foto/kartu-letjen.jpg",
+    "foto/kartu-dek.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🎯",
+      "judul": "45% salah sasaran",
+      "narasi": "Lebih dari empat puluh lima persen bantuan sosial sempat salah sasaran. Warga mampu yang ikut menerima, warga miskin yang terlewat. Kamis, pemerintah meluncurkan Perlinsos Digital.",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg",
+        "foto/kartu-letjen.jpg"
+      ],
+      "labelBesar": "SALAH SASARAN",
+      "nilaiBesar": "> 45%",
+      "sumber": "Kompas.com · 10 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📱",
+      "judul": "Satu sistem, delapan data",
+      "narasi": "Perlinsos Digital menggabung data kependudukan, sosial, dan aset dari delapan instansi secara real time. Warga cukup daftar pakai NIK dan verifikasi wajah.",
+      "fotoBesar": [
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg"
+      ],
+      "labelBesar": "DELAPAN INSTANSI",
+      "nilaiBesar": "1 SISTEM",
+      "sumber": "Kompas.com · 10 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "👨‍👩‍👧",
+      "judul": "32 juta keluarga",
+      "narasi": "Hingga sekarang lebih dari tiga puluh dua juta keluarga sudah terdaftar. Dua juta satu ratus ribu agen Perlinsos siap membantu warga yang belum bisa mendaftar sendiri.",
+      "angka": "32",
+      "satuan": "JUTA KELUARGA",
+      "sumber": "Kompas.com · 10 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "⚙️",
+      "judul": "Putusan dalam menit",
+      "narasi": "Kalau berpotensi layak, warga menominasi rekening. Bantuan disalurkan langsung, tanpa perantara. Tidak perlu antre di kantor.",
+      "alur": [
+        "🪪",
+        "👤",
+        "🏦",
+        "⚡"
+      ],
+      "sumber": "Kompas.com · 10 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⚖️",
+      "judul": "Delapan data, satu putusan",
+      "narasi": "Sistem mencocokkan delapan data administratif pemerintah. Hasilnya cepat: berpotensi layak atau tidak, dalam hitungan menit. Bukan berminggu-minggu.",
+      "angka": "8",
+      "satuan": "DATA ADMINISTRASI",
+      "sumber": "Kompas.com · 10 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Saranku",
+      "narasi": "Saranku kalau kamu menerima bantuan, cek nama kamu di daftar penerima. Kamu sudah cek? Tulis di komentar."
+    }
+  ]
+}
