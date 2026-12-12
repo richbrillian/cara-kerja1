@@ -1,0 +1,86 @@
+{
+  "id": "29-tengkulak-300-triliun",
+  "judul": "Tengkulak Untung Rp300 Triliun Setahun, Kata Prabowo",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#2563EB",
+  "musik": "tenang",
+  "foto": [
+    "foto/kartu-resmi.jpg",
+    "foto/kartu-eu.jpg",
+    "foto/kartu-letjen.jpg",
+    "foto/kartu-dek.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "💰",
+      "judul": "Rp300 triliun setahun",
+      "narasi": "Tiga ratus triliun rupiah setahun. Itu, kata Presiden Prabowo, untung para tengkulak dari bahan pokok. Kok bisa sebesar itu?",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg",
+        "foto/kartu-letjen.jpg"
+      ],
+      "labelBesar": "UNTUNG TENGKULAK",
+      "nilaiBesar": "Rp 300 T",
+      "sumber": "Liputan6 · 11 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🔗",
+      "judul": "Lima perantara",
+      "narasi": "Menurut Prabowo, rantai bahan pokok dari petani sampai konsumen bisa melewati empat sampai lima perantara. Petani dapat sedikit, pembeli bayar mahal.",
+      "fotoBesar": [
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-dek.jpg",
+        "foto/kartu-resmi.jpg"
+      ],
+      "labelBesar": "PERANTARA",
+      "nilaiBesar": "4-5 LAPIS",
+      "sumber": "Detik · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧮",
+      "judul": "Angkanya beda-beda",
+      "narasi": "Di pidatonya disebut tiga ratus triliun. Ada media yang menulis tiga ratus tiga belas triliun. Angka ini klaim presiden di sidang kabinet, belum ada rincian hitungannya yang saya temukan.",
+      "angka": "300",
+      "satuan": "TRILIUN PER TAHUN",
+      "sumber": "Kumparan · 12 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "✂️",
+      "judul": "Pangkas jadi satu perantara",
+      "narasi": "Solusinya, pemerintah mau memangkas perantara jadi satu saja. Jalurnya lewat Koperasi Desa Merah Putih dan digitalisasi distribusi pangan.",
+      "alur": [
+        "🌾",
+        "🏪",
+        "🛒"
+      ],
+      "sumber": "Liputan6 · 11 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏛️",
+      "judul": "Sidang kabinet, Jumat",
+      "narasi": "Pernyataan ini disampaikan dalam sidang kabinet paripurna di Istana, Jumat sebelas Desember. Di sidang yang sama, Prabowo juga menyebut keuntungan BUMN naik minimal tiga ratus persen.",
+      "fotoBesar": [
+        "foto/kartu-eu.jpg",
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-dek.jpg"
+      ],
+      "labelBesar": "SIDANG KABINET",
+      "nilaiBesar": "11 DES",
+      "sumber": "IDN Times · 11 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Saranku",
+      "narasi": "Saranku, kalau harga cabai atau beras di pasar naik, coba cek siapa yang dapat untung di tengah. Menurut kamu, tiga ratus triliun itu masuk akal atau kebesaran? Tulis di komentar."
+    }
+  ]
+}
