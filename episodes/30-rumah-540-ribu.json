@@ -1,0 +1,86 @@
+{
+  "id": "30-rumah-540-ribu",
+  "judul": "540 Ribu Rumah Baru, Kata Prabowo: Angkanya Sempat Berubah",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#16A34A",
+  "musik": "tenang",
+  "foto": [
+    "foto/kartu-eu.jpg",
+    "foto/kartu-letjen.jpg",
+    "foto/kartu-resmi.jpg",
+    "foto/kartu-dek.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🏠",
+      "judul": "540 ribu rumah baru",
+      "narasi": "Lima ratus empat puluh ribu rumah baru, kata Prabowo, dibangun dalam dua tahun. Itu disampaikan di sidang kabinet, Jumat sebelas Desember. Tapi angkanya sempat berubah-ubah di tengah omongan, kok bisa?",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg",
+        "foto/kartu-letjen.jpg"
+      ],
+      "labelBesar": "RUMAH BARU",
+      "nilaiBesar": "540 RIBU",
+      "sumber": "Antara · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧮",
+      "judul": "Angka sempat berubah",
+      "narasi": "Dalam dialog dengan Menteri Perumahan, sempat muncul angka empat ratus ribu. Prabowo lalu bertanya, berarti tujuh ratus ribu? Jawabannya tetap lima ratus empat puluh ribu. Dia sendiri bilang, ini pun saya belum puas.",
+      "fotoBesar": [
+        "foto/kartu-letjen.jpg",
+        "foto/kartu-dek.jpg",
+        "foto/kartu-resmi.jpg"
+      ],
+      "labelBesar": "DIBANGUN BARU",
+      "nilaiBesar": "540 RIBU",
+      "sumber": "Bisnis.com · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🔨",
+      "judul": "Bedah rumah 445 ribu",
+      "narasi": "Selain bangun baru, ada program bedah rumah. Menurut Prabowo, sudah sekitar empat ratus empat puluh lima ribu unit sepanjang tahun ini. Angkanya, katanya, mau ditingkatkan lagi.",
+      "angka": "445000",
+      "satuan": "UNIT BEDAH RUMAH · 2026",
+      "sumber": "Metro TV · 11 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🔑",
+      "judul": "Kejutan dua tahun",
+      "narasi": "Untuk rumah terjangkau bagi warga berpenghasilan rendah, Prabowo bilang akan ada kejutan dalam dua tahun ke depan. Tapi dia juga bilang, saya tidak mau janji sekarang. Jadi kita tunggu buktinya.",
+      "alur": [
+        "🏗️",
+        "⏳",
+        "🔑"
+      ],
+      "sumber": "Antara · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏛️",
+      "judul": "Sidang kabinet, Jumat",
+      "narasi": "Sidang kabinet paripurna ini digelar di Istana Negara, Jumat sebelas Desember. Sekaligus untuk memperkenalkan Wakil Presiden Andi Amran Sulaiman, yang dipilih MPR untuk sisa masa jabatan.",
+      "fotoBesar": [
+        "foto/kartu-dek.jpg",
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg"
+      ],
+      "labelBesar": "SIDANG KABINET",
+      "nilaiBesar": "11 DES",
+      "sumber": "Tempo · 11 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Saranku",
+      "narasi": "Saranku, jangan berhenti di angka besarnya. Cek apakah bedah rumah itu dihitung terpisah dari rumah baru, karena saya belum nemu penjelasannya. Menurut kamu, lima ratus empat puluh ribu itu sudah cukup atau masih kurang? Tulis di komentar."
+    }
+  ]
+}
