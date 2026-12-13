@@ -1,0 +1,91 @@
+{
+  "id": "33-bumn-430-ditutup",
+  "judul": "430 BUMN Ditutup, Prabowo Klaim Hemat Rp50 Triliun",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#10B981",
+  "musik": "energik",
+  "foto": [
+    "foto/prabowo-wiki-1.jpg",
+    "foto/prabowo-wiki-2.jpg",
+    "foto/prabowo-wiki-3.jpg",
+    "foto/prabowo-wiki-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🏢",
+      "judul": "430 BUMN ditutup",
+      "narasi": "Empat ratus tiga puluh BUMN, katanya sudah ditutup pemerintah. Negara disebut hemat sekitar lima puluh triliun rupiah. Itu klaim Prabowo di sidang kabinet, Jumat malam sebelas Desember.",
+      "angka": "430",
+      "satuan": "BUMN DITUTUP",
+      "fotoBesar": [
+        "foto/prabowo-wiki-1.jpg",
+        "foto/prabowo-wiki-2.jpg",
+        "foto/prabowo-wiki-3.jpg",
+        "foto/prabowo-wiki-4.jpg"
+      ],
+      "labelBesar": "SIDANG KABINET",
+      "nilaiBesar": "11 DES",
+      "sumber": "Antara · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💰",
+      "judul": "Hemat Rp50 triliun",
+      "narasi": "Lima puluh triliun rupiah, kira-kira tiga miliar dolar, kata Prabowo. Dia bilang penghematan itu datang dari menutup BUMN yang tidak efisien dan merugi.",
+      "angka": "50",
+      "satuan": "TRILIUN RUPIAH, KLAIM PRABOWO",
+      "sumber": "Antara · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🔄",
+      "judul": "Angkanya sempat beda",
+      "narasi": "Yang bikin telinga nangkap, awalnya Prabowo bilang 400 BUMN. Lalu dia tanya Kepala BP BUMN, Dony Oskaria, dan angkanya jadi 430.",
+      "fotoBesar": [
+        "foto/prabowo-wiki-3.jpg",
+        "foto/prabowo-wiki-1.jpg"
+      ],
+      "labelBesar": "DIKOREKSI DI FORUM",
+      "nilaiBesar": "400 → 430",
+      "sumber": "IDN Times · 11 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏫",
+      "judul": "Dibandingkan sekolah",
+      "narasi": "Prabowo juga bandingkan, lima puluh triliun itu bisa perbaiki lima puluh ribu sekolah. Dia klaim pemerintah sudah memperbaiki sekitar sembilan puluh tujuh ribu sekolah.",
+      "angka": "97.000",
+      "satuan": "SEKOLAH DIPERBAIKI, KATANYA",
+      "fotoBesar": [
+        "foto/prabowo-wiki-2.jpg",
+        "foto/prabowo-wiki-4.jpg"
+      ],
+      "labelBesar": "PERBAIKAN SEKOLAH",
+      "nilaiBesar": "2 TAHUN",
+      "sumber": "Antara · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧾",
+      "judul": "Yang dihentikan",
+      "narasi": "Yang disetop, menurut dia, gaji direksi, gaji komisaris, sewa kantor, dan sewa mobil. Perusahaan negara yang tidak efisien, tidak untung, atau merugi ditutup.",
+      "sumber": "Antara · 12 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, minta daftar 430 BUMN itu. Mana yang ditutup, berapa kerugiannya sebelum ditutup, dan dari mana angka lima puluh triliun dihitung. Tanpa daftar, angka hemat cuma janji.",
+      "analogi": "Kayak belanja: struk cuma bilang hemat, tanpa rincian barangnya."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, tutup 430 BUMN itu bersih-bersih yang perlu, atau bisa bikin layanan publik ikut hilang? Tulis di komentar."
+    }
+  ]
+}
