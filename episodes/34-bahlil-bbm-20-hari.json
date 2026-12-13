@@ -1,0 +1,88 @@
+{
+  "id": "34-bahlil-bbm-20-hari",
+  "judul": "Stok BBM 20 Hari, Bahlil Janji Harga Tak Naik sampai 31 Desember",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#F59E0B",
+  "musik": "energik",
+  "foto": [
+    "foto/bahlil-1.jpg",
+    "foto/bahlil-2.jpg",
+    "foto/bahlil-3.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "⛽",
+      "judul": "Stok BBM 20 hari",
+      "narasi": "Stok BBM kita katanya di atas dua puluh hari, dan LPG di atas tiga puluh hari. Itu kata Bahlil Lahadalia, dikutip Sabtu, dua belas Desember.",
+      "angka": "20",
+      "satuan": "HARI STOK BBM, KATA BAHLIL",
+      "fotoBesar": [
+        "foto/bahlil-1.jpg",
+        "foto/bahlil-2.jpg",
+        "foto/bahlil-3.jpg"
+      ],
+      "labelBesar": "MENTERI ESDM",
+      "nilaiBesar": "12 DES",
+      "sumber": "DDTCNews · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🛑",
+      "judul": "Harga tak naik",
+      "narasi": "Harga BBM, katanya, tidak naik sampai tiga puluh satu Desember. Itu berlaku untuk BBM subsidi. Kalau harga industri, ya mengikuti harga pasar.",
+      "angka": "31",
+      "satuan": "DESEMBER, HARGA BBM SUBSIDI TAK NAIK",
+      "fotoBesar": [
+        "foto/bahlil-2.jpg",
+        "foto/bahlil-1.jpg"
+      ],
+      "labelBesar": "JANJI BAHLIL",
+      "nilaiBesar": "S/D 31 DES",
+      "sumber": "DDTCNews · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "Subsidi tersalur",
+      "narasi": "Dari Januari sampai Oktober, BBM subsidi yang tersalur sudah lima belas koma dua empat juta kiloliter. Naik sembilan koma lima persen dibanding tahun lalu.",
+      "angka": "15.240",
+      "satuan": "RIBU KILOLITER, BBM SUBSIDI",
+      "fotoBesar": [
+        "foto/bahlil-3.jpg",
+        "foto/bahlil-2.jpg"
+      ],
+      "labelBesar": "JAN-OKT 2026",
+      "nilaiBesar": "+9,5%",
+      "sumber": "DDTCNews · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧾",
+      "judul": "Duit subsidi",
+      "narasi": "Buat subsidi dan kompensasi, pemerintah sudah mengeluarkan Rp415,8 triliun dari APBN sampai Oktober. Dananya dipakai menjaga harga barang bersubsidi, termasuk BBM.",
+      "fotoBesar": [
+        "foto/bahlil-1.jpg",
+        "foto/bahlil-3.jpg"
+      ],
+      "labelBesar": "SUBSIDI & KOMPENSASI",
+      "nilaiBesar": "JAN-OKT",
+      "sumber": "DDTCNews · 12 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, jangan cuma dengar kata tidak naik. Tanya sampai kapan berlakunya. Bahlil sendiri sudah membuka peluang kenaikan BBM subsidi, termasuk Pertalite, untuk tahun 2027.",
+      "analogi": "Kayak diskon toko: cek dulu berlakunya sampai tanggal berapa."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, harga BBM sampai akhir tahun ini bakal aman, atau cuma tenang sebelum tahun baru? Tulis di komentar."
+    }
+  ]
+}
