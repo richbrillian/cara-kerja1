@@ -1,0 +1,89 @@
+{
+  "id": "31-keracunan-mbg-turun",
+  "judul": "Keracunan MBG Turun Drastis? Angkanya Mana",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#7C3AED",
+  "musik": "misteri",
+  "foto": [
+    "foto/listyo-1.jpg",
+    "foto/listyo-2.jpg",
+    "foto/listyo-3.jpg",
+    "foto/listyo-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🍱",
+      "judul": "5.482 korban keracunan",
+      "narasi": "Lima ribu empat ratus delapan puluh dua korban keracunan MBG. Itu data BGN, dari dua puluh dua Juli sampai awal September. Tapi di sidang kabinet, Prabowo bilang keracunan turun drastis. Angkanya mana?",
+      "fotoBesar": [
+        "foto/listyo-1.jpg",
+        "foto/listyo-2.jpg",
+        "foto/listyo-3.jpg",
+        "foto/listyo-4.jpg"
+      ],
+      "labelBesar": "LSP DITAHAN",
+      "nilaiBesar": "4 NOV 2026",
+      "sumber": "Katadata · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧾",
+      "judul": "Korban yang tercatat",
+      "narasi": "Lima ribu empat ratus delapan puluh dua orang. Itu jumlah korban keracunan yang dicatat Kepala BGN, Sudaryono, sejak dia menjabat dua puluh dua Juli.",
+      "angka": "5.482",
+      "satuan": "KORBAN KERACUNAN MBG",
+      "sumber": "Katadata · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏫",
+      "judul": "71 kejadian",
+      "narasi": "Tujuh puluh satu kejadian, dari enam puluh dua dapur SPPG. Paling banyak di Jawa dan Madura, empat puluh lima kejadian.",
+      "angka": "71",
+      "satuan": "KEJADIAN, 62 DAPUR",
+      "sumber": "Katadata · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🎙️",
+      "judul": "Kata Prabowo",
+      "narasi": "Jumat sebelas Desember, di sidang kabinet, Prabowo bilang: angka keracunan turun cukup drastis. Apalagi setelah saudara LSP ditangkap. Sangat drastis.",
+      "fotoBesar": [
+        "foto/kartu-resmi.jpg",
+        "foto/kartu-eu.jpg"
+      ],
+      "labelBesar": "KATA PRABOWO",
+      "nilaiBesar": "TURUN DRASTIS",
+      "sumber": "Kompas.com · 11 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⚖️",
+      "judul": "Status Listyo",
+      "narasi": "Listyo Sigit Prabowo ditahan sejak empat November. Statusnya tersangka dugaan penyadapan dan makar. Belum ada putusan pengadilan.",
+      "fotoBesar": [
+        "foto/listyo-2.jpg",
+        "foto/listyo-3.jpg"
+      ],
+      "labelBesar": "TERSANGKA",
+      "nilaiBesar": "BELUM PUTUS",
+      "sumber": "Tribrata News Polri · 10 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🤔",
+      "judul": "Datanya cuma sampai September",
+      "narasi": "Masalahnya, angka BGN di pemberitaan cuma sampai awal September. Ibarat nyatet pengeluaran sampai September, lalu bilang bulan ini hemat banget. Prabowo sendiri bilang belum tahu ada hubungannya atau tidak.",
+      "sumber": "Kompas.com · 11 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Ini masih klaim Presiden, belum terbukti. Menurut kamu, keracunan MBG turun karena apa? Tulis di komentar."
+    }
+  ]
+}
