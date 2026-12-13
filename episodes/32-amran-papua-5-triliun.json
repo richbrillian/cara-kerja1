@@ -1,0 +1,89 @@
+{
+  "id": "32-amran-papua-5-triliun",
+  "judul": "Rp5 Triliun untuk Papua, Wapres Baru Mau ke Wamena",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#0EA5E9",
+  "musik": "misteri",
+  "foto": [
+    "foto/amran-1.jpg",
+    "foto/amran-2.jpg",
+    "foto/amran-3.jpg",
+    "foto/amran-4.png"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "💰",
+      "judul": "Rp5 triliun buat Papua",
+      "narasi": "Lima triliun rupiah. Itu anggaran pertanian untuk Papua yang disebut Wapres baru, Amran Sulaiman, selama dua tahun dia jadi Menteri Pertanian. Dia klaim banyak warga Papua sudah menikmati hasilnya.",
+      "fotoBesar": [
+        "foto/amran-1.jpg",
+        "foto/amran-2.jpg",
+        "foto/amran-3.jpg",
+        "foto/amran-4.png"
+      ],
+      "labelBesar": "WAPRES BARU",
+      "nilaiBesar": "11 DES 2026",
+      "sumber": "Kompas.com · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🌾",
+      "judul": "Anggaran dua tahun",
+      "narasi": "Lima triliun. Itu alokasi anggaran pertanian untuk enam provinsi Papua dalam dua tahun terakhir. Angka ini klaim dia sendiri.",
+      "angka": "5",
+      "satuan": "TRILIUN RUPIAH, 2 TAHUN",
+      "sumber": "CNN Indonesia · 12 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🏛️",
+      "judul": "Dilantik Jumat kemarin",
+      "narasi": "Amran resmi dilantik jadi wakil presiden hari Jumat sebelas Desember, di sidang paripurna MPR. Dia menggantikan Gibran untuk sisa masa jabatan dua ribu dua puluh empat sampai dua ribu dua puluh sembilan.",
+      "fotoBesar": [
+        "foto/amran-2.jpg",
+        "foto/amran-3.jpg"
+      ],
+      "labelBesar": "DILANTIK",
+      "nilaiBesar": "11 DES",
+      "sumber": "Kompas.com · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📍",
+      "judul": "Beras Wamena",
+      "narasi": "Kunjungan pertamanya rencananya ke Wamena, Papua. Soal beras, dia bilang kebutuhan di sana sekitar empat ribu ton setahun, dan stoknya banyak, aman.",
+      "angka": "4.000",
+      "satuan": "TON BERAS SETAHUN, KATANYA",
+      "fotoBesar": [
+        "foto/amran-4.png",
+        "foto/amran-1.jpg"
+      ],
+      "labelBesar": "WAPRES KE WAMENA",
+      "nilaiBesar": "2 HARI",
+      "sumber": "CNN Indonesia · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🎤",
+      "judul": "Kritik dari Papua",
+      "narasi": "Di sidang paripurna MPR, senator asal Papua, Filep Wamafma, bilang forum itu tidak menyentuh situasi kemanusiaan di Papua. Dia minta pendekatan kemanusiaan dan keadilan, bukan cuma keamanan.",
+      "sumber": "CNN Indonesia · 11 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, cek tiga hal. Lima triliun itu dipakai untuk apa, di enam provinsi mana, dan hasilnya kelihatan di mana. Itu lebih jelas daripada cuma janji.",
+      "analogi": "Kayak belanja pakai uang kas: catat dulu ke mana uangnya pergi."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, lima triliun itu sudah kerasa di Papua atau belum? Tulis di komentar."
+    }
+  ]
+}
