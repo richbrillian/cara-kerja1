@@ -1,0 +1,97 @@
+{
+  "id": "38-dua-orang-dekat-jokowi-diperiksa",
+  "judul": "Dua Orang Dekat Jokowi Diperiksa Polisi, Jokowi Tetap Bantah Terlibat",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#0F766E",
+  "musik": "tenang",
+  "foto": [
+    "foto/jokowi-1.jpg",
+    "foto/jokowi-2.jpg",
+    "foto/jokowi-3.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🕵️",
+      "judul": "Dua orang dekat",
+      "narasi": "Dua orang dekat Jokowi sudah diperiksa polisi di kasus makar. Jokowi sendiri sudah bantah terlibat, tapi polisi belum bilang dia bakal diperiksa atau tidak.",
+      "angka": "2",
+      "satuan": "ORANG DEKAT DIPERIKSA",
+      "fotoBesar": [
+        "foto/jokowi-1.jpg",
+        "foto/jokowi-2.jpg",
+        "foto/jokowi-3.jpg"
+      ],
+      "labelBesar": "JOKOWI",
+      "nilaiBesar": "BANTAH",
+      "sumber": "Katadata · 5 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "📅",
+      "judul": "Siapa yang diperiksa",
+      "narasi": "Ajudan Jokowi, Syarif Muhammad Fitriansyah, diperiksa pada 25 November. Lalu mantan ajudan sekaligus asisten pribadinya, Devid Agus Yunanto, diperiksa pada 30 November.",
+      "fotoBesar": [
+        "foto/jokowi-2.jpg",
+        "foto/jokowi-3.jpg"
+      ],
+      "labelBesar": "AJUDAN JOKOWI",
+      "nilaiBesar": "25 & 30 NOV",
+      "sumber": "Katadata · 5 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📱",
+      "judul": "Bantahan Jokowi",
+      "narasi": "Jumat malam, empat Desember, Jokowi bikin pernyataan lewat Instagram pribadinya. Intinya, dia bilang baru tahu soal dugaan penyadapan dan makar setelah isu itu ramai di publik.",
+      "fotoBesar": [
+        "foto/jokowi-1.jpg",
+        "foto/jokowi-3.jpg"
+      ],
+      "labelBesar": "INSTAGRAM",
+      "nilaiBesar": "4 DES",
+      "sumber": "Katadata · 5 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⚠️",
+      "judul": "Klaim baru hari ini",
+      "narasi": "Hari ini, Sekjen PDIP Hasto Kristiyanto ngaku pernah didatangi utusan Listyo Sigit Prabowo. Pesannya, jangan pecat Jokowi, atau terancam bui. Deddy Sitorus dari PDIP juga ngaku ditemui utusan yang sama.",
+      "fotoBesar": [
+        "foto/jokowi-1.jpg",
+        "foto/jokowi-2.jpg"
+      ],
+      "labelBesar": "PDIP",
+      "nilaiBesar": "2 ORANG",
+      "sumber": "detikJogja & detikNews · 14 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧭",
+      "judul": "Istana nunggu proses",
+      "narasi": "Kepala Bakom Syahganda Nainggolan minta publik nunggu proses hukum. Dia bilang, kita lihat proses selanjutnya. Jadi sampai sekarang belum ada keputusan soal pemeriksaan Jokowi.",
+      "fotoBesar": [
+        "foto/jokowi-3.jpg",
+        "foto/jokowi-1.jpg"
+      ],
+      "labelBesar": "BAKOM RI",
+      "nilaiBesar": "TUNGGU PROSES",
+      "sumber": "detikBali · 7 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, jangan telan mentah-mentah klaim di grup WA. Cek nanti, yang resmi itu yang diumumkan Bareskrim atau dibacakan di pengadilan.",
+      "analogi": "Kayak gosip tetangga: yang ngomong banyak, yang bener cuma yang ada suratnya."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, Jokowi perlu diperiksa polisi, atau cukup dengan bantahannya? Tulis di kolom komentar, aku penasaran."
+    }
+  ]
+}
