@@ -1,0 +1,80 @@
+{
+ "id": "39-ri-as-7-kerja-sama",
+ "judul": "RI-AS Teken 7 Kerja Sama Rp62,56 Triliun, dari Energi sampai Pertahanan",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#B45309",
+ "musik": "energik",
+ "foto": ["foto/prabowo-wiki-1.jpg", "foto/prabowo-wiki-2.jpg", "foto/prabowo-wiki-3.jpg", "foto/prabowo-wiki-4.jpg"],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🤝",
+   "judul": "Tujuh kerja sama",
+   "narasi": "Tujuh kerja sama. Totalnya 3,4 miliar dolar Amerika, atau sekitar 62,56 triliun rupiah. Penandatanganannya disaksikan Presiden Prabowo di Indonesia-US CEO Forum 2026, di Miami, Florida.",
+   "angka": "7",
+   "satuan": "KERJA SAMA RI-AS",
+   "fotoBesar": ["foto/prabowo-wiki-1.jpg", "foto/prabowo-wiki-2.jpg", "foto/prabowo-wiki-3.jpg"],
+   "labelBesar": "RI - AS",
+   "nilaiBesar": "RP62,56 T",
+   "sumber": "Kompas · 14 Des 2026"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "📋",
+   "judul": "Sektor apa saja",
+   "narasi": "Kerja samanya mencakup sektor energi, pengembangan sumber daya manusia, keamanan siber, pemanfaatan kecerdasan buatan atau AI, sampai industri pertahanan.",
+   "fotoBesar": ["foto/prabowo-wiki-2.jpg", "foto/prabowo-wiki-3.jpg"],
+   "labelBesar": "SEKTOR",
+   "nilaiBesar": "ENERGI - AI",
+   "sumber": "Kompas · 14 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💵",
+   "judul": "Yang paling besar",
+   "narasi": "Yang nilainya paling besar, Danantara Development Management Fund dengan Latitude Energy, 2 miliar dolar Amerika, untuk teknologi gasifikasi dan pembangkit listrik rendah emisi.",
+   "fotoBesar": ["foto/prabowo-wiki-3.jpg", "foto/prabowo-wiki-1.jpg"],
+   "labelBesar": "LATITUDE ENERGY",
+   "nilaiBesar": "USD 2 MILIAR",
+   "sumber": "Katadata · 14 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚡",
+   "judul": "Sektor energi",
+   "narasi": "Di sektor energi, Pertamina dan Baker Hughes sepakat 800 juta dolar Amerika untuk teknologi serta layanan industri migas. PT Energi Mega Persada dengan HighPeak Energy, 200 juta dolar Amerika untuk eksplorasi dan produksi migas.",
+   "fotoBesar": ["foto/prabowo-wiki-4.jpg", "foto/prabowo-wiki-2.jpg"],
+   "labelBesar": "PERTAMINA",
+   "nilaiBesar": "USD 800 JUTA",
+   "sumber": "Kompas · 14 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔐",
+   "judul": "Keamanan siber",
+   "narasi": "Danantara Development Management Fund dengan Palo Alto Networks sepakat 100 juta dolar Amerika untuk keamanan siber, komputasi awan, dan AI. Ada juga kerja sama pertahanan dengan D&M Holdings, nilainya masih dalam tahap konfirmasi.",
+   "fotoBesar": ["foto/prabowo-wiki-1.jpg", "foto/prabowo-wiki-4.jpg"],
+   "labelBesar": "PALO ALTO",
+   "nilaiBesar": "USD 100 JUTA",
+   "sumber": "Katadata · 14 Des 2026"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📈",
+   "judul": "Perdagangan bilateral",
+   "narasi": "Wakil Menteri Perdagangan Amerika Serikat Bill Guidera bilang, nilai perdagangan bilateral mencapai 50 miliar dolar Amerika dalam satu tahun terakhir. Angka itu naik 20 persen dibandingkan tahun 2024.",
+   "fotoBesar": ["foto/prabowo-wiki-2.jpg", "foto/prabowo-wiki-1.jpg"],
+   "labelBesar": "PERDAGANGAN",
+   "nilaiBesar": "NAIK 20%",
+   "sumber": "Katadata · 14 Des 2026"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "💬",
+   "judul": "Menurut kamu?",
+   "narasi": "Menurut kamu, sektor mana yang paling berdampak buat Indonesia? Tulis di kolom komentar, aku penasaran."
+  }
+ ]
+}
