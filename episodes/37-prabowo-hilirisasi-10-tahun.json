@@ -1,0 +1,92 @@
+{
+  "id": "37-prabowo-hilirisasi-10-tahun",
+  "judul": "Investasi Rp5.500 T Masuk, Hilirisasi Prabowo Dipangkas Jadi 10 Tahun",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#B91C1C",
+  "musik": "energik",
+  "foto": [
+    "foto/prabowo-wiki-1.jpg",
+    "foto/prabowo-wiki-2.jpg",
+    "foto/prabowo-wiki-3.jpg",
+    "foto/prabowo-wiki-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "💰",
+      "judul": "Komitmen investasi",
+      "narasi": "Lima ribu lima ratus triliun rupiah. Itu katanya total komitmen investasi yang sudah Indonesia kantongi, kata Prabowo di Florida, Minggu tiga belas Desember.",
+      "angka": "5.500",
+      "satuan": "TRILIUN RUPIAH",
+      "fotoBesar": [
+        "foto/prabowo-wiki-1.jpg",
+        "foto/prabowo-wiki-2.jpg",
+        "foto/prabowo-wiki-3.jpg",
+        "foto/prabowo-wiki-4.jpg"
+      ],
+      "labelBesar": "PRESIDEN PRABOWO",
+      "nilaiBesar": "13 DES",
+      "sumber": "Setneg · 13 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🏭",
+      "judul": "Target hilirisasi",
+      "narasi": "Untuk hilirisasi, Indonesia butuh investasi asing langsung 618 miliar dolar Amerika. Prabowo bilang komitmen yang ada sekarang udah lebih dari setengahnya.",
+      "angka": "618",
+      "satuan": "MILIAR DOLAR AS",
+      "fotoBesar": [
+        "foto/prabowo-wiki-2.jpg",
+        "foto/prabowo-wiki-3.jpg"
+      ],
+      "labelBesar": "KEBUTUHAN HILIRISASI",
+      "nilaiBesar": "618 M USD",
+      "sumber": "Setneg · 13 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🧮",
+      "judul": "Hitungan kasarnya",
+      "narasi": "Coba dihitung pelan-pelan. Tiga ratus miliar dolar dibagi enam ratus delapan belas miliar, hasilnya sekitar empat puluh delapan persen. Jadi belum sampai setengah.",
+      "angka": "48",
+      "satuan": "PERSEN",
+      "fotoBesar": [
+        "foto/prabowo-wiki-1.jpg",
+        "foto/prabowo-wiki-4.jpg"
+      ],
+      "labelBesar": "300 DARI 618 M",
+      "nilaiBesar": "48%",
+      "sumber": "Hitungan dari angka Setneg · 13 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⏳",
+      "judul": "Dari 20 jadi 10 tahun",
+      "narasi": "Program hilirisasi yang tadinya 20 tahun, kata Prabowo bisa dipersingkat jadi 10 tahun, bahkan lebih cepat. Syaratnya, banyak proyek harus mulai jalan tahun 2027.",
+      "angka": "10",
+      "satuan": "TAHUN",
+      "fotoBesar": [
+        "foto/prabowo-wiki-3.jpg",
+        "foto/prabowo-wiki-2.jpg"
+      ],
+      "labelBesar": "TARGET BARU",
+      "nilaiBesar": "2027 MULAI",
+      "sumber": "Katadata · 14 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, jangan buru-buru kagum sama angka lima ribu triliunnya. Itu komitmen, belum tentu uang yang sudah masuk. Yang perlu dicek, proyeknya beneran mulai atau tidak di 2027.",
+      "analogi": "Kayak daftar belanja: beda antara yang ditulis sama yang sudah dibayar."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, sepuluh tahun hilirisasi itu realistis, atau masih kebanyakan janji? Tulis di kolom komentar, aku penasaran."
+    }
+  ]
+}
