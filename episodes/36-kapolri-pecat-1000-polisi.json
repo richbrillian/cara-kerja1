@@ -1,0 +1,84 @@
+{
+  "id": "36-kapolri-pecat-1000-polisi",
+  "judul": "Kapolri Siap Pecat 1.000 Polisi, Kepercayaan Publik Jadi Modal Utama",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#1D4ED8",
+  "musik": "tenang",
+  "foto": [
+    "foto/suyudi-1.jpg",
+    "foto/suyudi-2.jpg",
+    "foto/suyudi-3.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🚓",
+      "judul": "1.000 polisi",
+      "narasi": "Seribu polisi bisa dipecat. Kata Kapolri Suyudi Ario Seto, Sabtu dua belas Desember, dia tidak akan ragu memberhentikan seribu anggota.",
+      "angka": "1.000",
+      "satuan": "POLISI SIAP DIPECAT",
+      "fotoBesar": [
+        "foto/suyudi-1.jpg",
+        "foto/suyudi-2.jpg",
+        "foto/suyudi-3.jpg"
+      ],
+      "labelBesar": "KAPOLRI",
+      "nilaiBesar": "12 DES",
+      "sumber": "Tangselpos · 12 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🎥",
+      "judul": "Ucapannya di video",
+      "narasi": "Pernyataan itu dia sampaikan lewat video Instagram pribadinya, saat membuka rapat evaluasi pengawasan Itwasum Polri. Intinya, dia tidak akan ragu-ragu memberhentikan seribu polisi, sekalipun demi kebaikan kepolisian.",
+      "fotoBesar": [
+        "foto/suyudi-2.jpg",
+        "foto/suyudi-3.jpg"
+      ],
+      "labelBesar": "RAKOR ANEV ITWASUM",
+      "nilaiBesar": "INSTAGRAM",
+      "sumber": "Kompas.tv · 13 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📊",
+      "judul": "Yang dinilai publik",
+      "narasi": "Menurut dia, publik tidak menilai polisi dari besarnya serapan anggaran atau lengkapnya laporan. Yang dilihat itu, apakah warga merasa dilayani, didengar, dan dilindungi.",
+      "fotoBesar": [
+        "foto/suyudi-1.jpg",
+        "foto/suyudi-3.jpg"
+      ],
+      "labelBesar": "KEPERCAYAAN",
+      "nilaiBesar": "MODAL UTAMA",
+      "sumber": "Tangselpos · 12 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏛️",
+      "judul": "Dukungan DPR",
+      "narasi": "Anggota Komisi Tiga DPR, Rudianto Lallo, menyatakan dukungannya terhadap langkah itu. Tapi yang bakal diukur nanti bukan janjinya, melainkan berapa orang yang benar-benar dipecat.",
+      "fotoBesar": [
+        "foto/suyudi-1.jpg",
+        "foto/suyudi-2.jpg"
+      ],
+      "labelBesar": "KOMISI III DPR",
+      "nilaiBesar": "DUKUNG",
+      "sumber": "Tribrata News · 13 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, jangan cuma kagum sama angka seribunya. Cek nanti, yang dipecat itu kasusnya apa, dan diumumkan resmi atau tidak. Itu yang membedakan bersih-bersih beneran sama sekadar bikin judul.",
+      "analogi": "Kayak janji beres-beres gudang: yang penting ada yang dibuang, bukan omongannya."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, seribu polisi itu kebanyakan, kurang, atau sudah pas? Tulis di kolom komentar, aku penasaran."
+    }
+  ]
+}
