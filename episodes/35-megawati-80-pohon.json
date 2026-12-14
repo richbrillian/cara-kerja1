@@ -1,0 +1,88 @@
+{
+  "id": "35-megawati-80-pohon",
+  "judul": "Tiap Desa Wajib Tanam 80 Pohon, Perintah Megawati",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+15%",
+  "warna": "#DC2626",
+  "musik": "energik",
+  "foto": [
+    "foto/megawati-1.jpg",
+    "foto/megawati-2.jpg",
+    "foto/megawati-3.jpg",
+    "foto/megawati-4.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🌳",
+      "judul": "80 pohon per desa",
+      "narasi": "Setiap desa wajib tanam delapan puluh pohon. Itu perintah Megawati, kata Sekjen PDIP Hasto, tiga belas Desember.",
+      "angka": "80",
+      "satuan": "POHON PER DESA, PERINTAH MEGAWATI",
+      "fotoBesar": [
+        "foto/megawati-1.jpg",
+        "foto/megawati-3.jpg",
+        "foto/megawati-4.jpg"
+      ],
+      "labelBesar": "KETUA UMUM PDIP",
+      "nilaiBesar": "13 DES",
+      "sumber": "Tribunnews · 13 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🌲",
+      "judul": "Bibit dari hutan",
+      "narasi": "Bibitnya diambil langsung dari hutan. Cari pohon besar dan tua, karena dianggap punya daya hidup tinggi dan bisa jadi sumber benih unggul. Setelah itu dibuat nursery, tempat pembenihan di tiap desa.",
+      "fotoBesar": [
+        "foto/megawati-3.jpg",
+        "foto/megawati-2.jpg"
+      ],
+      "labelBesar": "NURSERY DESA",
+      "nilaiBesar": "BIBIT LOKAL",
+      "sumber": "Tribunnews · 13 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🌍",
+      "judul": "Target 5,4 juta",
+      "narasi": "Kalau semua ranting jalan, Hasto perkirakan lima koma empat juta pohon tertanam. Penanamannya serentak, dua puluh tiga Januari, bareng HUT PDIP ke-54 dan ulang tahun Megawati yang ke-80.",
+      "angka": "5.400.000",
+      "satuan": "POHON, PERKIRAAN HASTO",
+      "fotoBesar": [
+        "foto/megawati-4.jpg",
+        "foto/megawati-1.jpg",
+        "foto/megawati-2.jpg"
+      ],
+      "labelBesar": "TANAM SERENTAK",
+      "nilaiBesar": "23 JAN",
+      "sumber": "Pantau · 13 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📜",
+      "judul": "Klaim soal sawit",
+      "narasi": "Hasto juga bilang, saat jadi presiden Megawati tidak pernah keluarkan izin sawit baru, dan menetapkan moratorium hutan. Itu klaim PDIP, bukan hasil audit, jadi tetap perlu dicek.",
+      "fotoBesar": [
+        "foto/megawati-2.jpg",
+        "foto/megawati-3.jpg"
+      ],
+      "labelBesar": "KLAIM PDIP",
+      "nilaiBesar": "MORATORIUM",
+      "sumber": "Jawapos · 13 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "💡",
+      "judul": "Saranku",
+      "narasi": "Saranku, jangan cuma kagum sama angkanya. Cek pohonnya masih hidup setahun lagi, dan tanya siapa yang ngurus. Itu yang membedakan tanam beneran sama cuma foto bareng.",
+      "analogi": "Kayak janji bagi-bagi sembako: yang penting sampainya, bukan fotonya."
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Menurut kamu?",
+      "narasi": "Menurut kamu, delapan puluh pohon per desa itu aksi nyata, atau cuma kampanye hijau? Tulis di komentar."
+    }
+  ]
+}
