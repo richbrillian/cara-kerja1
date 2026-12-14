@@ -6,99 +6,70 @@
  "kecepatan": "+15%",
  "warna": "#B45309",
  "musik": "energik",
- "foto": [
-  "foto/prabowo-wiki-1.jpg",
-  "foto/prabowo-wiki-2.jpg",
-  "foto/prabowo-wiki-3.jpg",
-  "foto/prabowo-wiki-4.jpg"
- ],
+ "judulThumb": "DEAL Rp62,56 TRILIUN!",
+ "foto": ["foto/prabowo-wiki-1.jpg", "foto/prabowo-wiki-2.jpg", "foto/prabowo-wiki-3.jpg", "foto/prabowo-wiki-4.jpg"],
  "adegan": [
   {
    "tipe": "hook",
    "emoji": "🤝",
    "judul": "Tujuh kerja sama",
-   "narasi": "Tujuh kerja sama. Totalnya 3,4 miliar dolar Amerika, atau sekitar 62,56 triliun rupiah. Disaksikan Presiden Prabowo di Indonesia-US CEO Forum 2026, Miami.",
-   "angka": "7",
-   "satuan": "KERJA SAMA RI-AS",
-   "fotoBesar": [
-    "foto/prabowo-wiki-1.jpg",
-    "foto/prabowo-wiki-2.jpg",
-    "foto/prabowo-wiki-3.jpg"
-   ],
-   "labelBesar": "RI - AS",
-   "nilaiBesar": "RP62,56 T",
+   "narasi": "Indonesia dan Amerika Serikat baru meneken tujuh kerja sama. Total nilainya 62,56 triliun rupiah. Sektornya apa saja?",
+   "inti": ["7 KERJA SAMA"],
+   "fotoBesar": ["foto/prabowo-wiki-1.jpg"],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
    "tipe": "langkah",
+   "emoji": "📍",
+   "judul": "Disaksikan Prabowo",
+   "narasi": "Penandatanganannya disaksikan Presiden Prabowo di Indonesia-US CEO Forum 2026, di Miami, Florida.",
+   "inti": ["DISAKSIKAN PRABOWO"],
+   "fotoBesar": ["foto/prabowo-wiki-2.jpg"],
+   "sumber": "Kompas · 14 Des 2026"
+  },
+  {
+   "tipe": "fakta",
    "emoji": "📋",
-   "judul": "Sektor apa saja",
-   "narasi": "Kerja samanya mencakup sektor energi, pengembangan sumber daya manusia, keamanan siber, pemanfaatan kecerdasan buatan atau AI, sampai industri pertahanan.",
-   "fotoBesar": [
-    "foto/prabowo-wiki-2.jpg",
-    "foto/prabowo-wiki-3.jpg"
-   ],
-   "labelBesar": "SEKTOR",
-   "nilaiBesar": "ENERGI - AI",
+   "judul": "Sektor kerja sama",
+   "narasi": "Cakupannya energi, sumber daya manusia, keamanan siber, AI, sampai industri pertahanan.",
+   "inti": ["ENERGI - AI", "HINGGA PERTAHANAN"],
+   "fotoBesar": ["foto/prabowo-wiki-3.jpg"],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
    "tipe": "fakta",
    "emoji": "💵",
-   "judul": "Yang paling besar",
-   "narasi": "Yang terbesar, Danantara Development Management Fund dengan Latitude Energy, 2 miliar dolar Amerika, untuk gasifikasi dan pembangkit listrik rendah emisi.",
-   "fotoBesar": [
-    "foto/prabowo-wiki-3.jpg",
-    "foto/prabowo-wiki-1.jpg"
-   ],
-   "labelBesar": "LATITUDE ENERGY",
-   "nilaiBesar": "USD 2 MILIAR",
+   "judul": "Yang terbesar",
+   "narasi": "Yang terbesar, Danantara dengan Latitude Energy, 2 miliar dolar, untuk gasifikasi dan pembangkit listrik rendah emisi.",
+   "inti": ["USD 2 MILIAR", "DANANTARA - LATITUDE"],
+   "fotoBesar": ["foto/prabowo-wiki-4.jpg"],
    "sumber": "Katadata · 14 Des 2026"
   },
   {
    "tipe": "fakta",
    "emoji": "⚡",
-   "judul": "Sektor energi",
-   "narasi": "Di sektor energi, Pertamina dan Baker Hughes sepakat 800 juta dolar Amerika untuk teknologi dan layanan migas. PT Energi Mega Persada dengan HighPeak Energy, 200 juta dolar, untuk eksplorasi dan produksi migas.",
-   "fotoBesar": [
-    "foto/prabowo-wiki-4.jpg",
-    "foto/prabowo-wiki-2.jpg"
-   ],
-   "labelBesar": "PERTAMINA",
-   "nilaiBesar": "USD 800 JUTA",
+   "judul": "Pertamina-Baker Hughes",
+   "narasi": "Pertamina dengan Baker Hughes sepakat 800 juta dolar untuk teknologi dan layanan migas.",
+   "inti": ["USD 800 JUTA", "PERTAMINA BAKER HUGHES"],
+   "fotoBesar": ["foto/prabowo-wiki-1.jpg"],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
    "tipe": "fakta",
    "emoji": "🔐",
-   "judul": "Keamanan siber",
-   "narasi": "Danantara Development Management Fund dengan Palo Alto Networks sepakat 100 juta dolar Amerika untuk keamanan siber, komputasi awan, dan AI. Kerja sama pertahanan dengan D&M Holdings nilainya masih dikonfirmasi.",
-   "fotoBesar": [
-    "foto/prabowo-wiki-1.jpg",
-    "foto/prabowo-wiki-4.jpg"
-   ],
-   "labelBesar": "PALO ALTO",
-   "nilaiBesar": "USD 100 JUTA",
-   "sumber": "Katadata · 14 Des 2026"
-  },
-  {
-   "tipe": "fakta",
-   "emoji": "📈",
-   "judul": "Perdagangan bilateral",
-   "narasi": "Wakil Menteri Perdagangan Amerika Serikat Bill Guidera bilang, perdagangan bilateral mencapai 50 miliar dolar Amerika dalam setahun terakhir, naik 20 persen dari 2024.",
-   "fotoBesar": [
-    "foto/prabowo-wiki-2.jpg",
-    "foto/prabowo-wiki-1.jpg"
-   ],
-   "labelBesar": "PERDAGANGAN",
-   "nilaiBesar": "NAIK 20%",
+   "judul": "Palo Alto Networks",
+   "narasi": "Danantara dengan Palo Alto Networks, 100 juta dolar untuk keamanan siber dan AI.",
+   "inti": ["USD 100 JUTA", "PALO ALTO NETWORKS"],
+   "fotoBesar": ["foto/prabowo-wiki-3.jpg"],
    "sumber": "Katadata · 14 Des 2026"
   },
   {
    "tipe": "penutup",
    "emoji": "💬",
    "judul": "Menurut kamu?",
-   "narasi": "Menurut kamu, sektor mana yang paling berdampak buat Indonesia? Tulis di kolom komentar, aku penasaran."
+   "narasi": "Sektor mana yang paling berdampak buat Indonesia? Tulis di kolom komentar.",
+   "inti": ["MENURUT KAMU?"],
+   "fotoBesar": ["foto/prabowo-wiki-2.jpg"]
   }
  ]
 }
