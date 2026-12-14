@@ -7,24 +7,37 @@
  "warna": "#B45309",
  "musik": "energik",
  "judulThumb": "DEAL Rp62,56 TRILIUN!",
- "foto": ["foto/prabowo-wiki-1.jpg", "foto/prabowo-wiki-2.jpg", "foto/prabowo-wiki-3.jpg", "foto/prabowo-wiki-4.jpg"],
+ "foto": [
+  "foto/prabowo-wiki-1.jpg",
+  "foto/prabowo-wiki-2.jpg",
+  "foto/prabowo-wiki-3.jpg",
+  "foto/prabowo-wiki-4.jpg"
+ ],
  "adegan": [
   {
    "tipe": "hook",
    "emoji": "🤝",
    "judul": "Tujuh kerja sama",
    "narasi": "Indonesia dan Amerika Serikat baru meneken tujuh kerja sama. Total nilainya 62,56 triliun rupiah. Sektornya apa saja?",
-   "inti": ["7 KERJA SAMA"],
-   "fotoBesar": ["foto/prabowo-wiki-1.jpg"],
+   "inti": [
+    "7 KERJA SAMA"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-1.jpg"
+   ],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
    "tipe": "langkah",
    "emoji": "📍",
    "judul": "Disaksikan Prabowo",
-   "narasi": "Penandatanganannya disaksikan Presiden Prabowo di Indonesia-US CEO Forum 2026, di Miami, Florida.",
-   "inti": ["DISAKSIKAN PRABOWO"],
-   "fotoBesar": ["foto/prabowo-wiki-2.jpg"],
+   "narasi": "Disaksikan Presiden Prabowo di Indonesia-US CEO Forum 2026, Miami, Florida.",
+   "inti": [
+    "DISAKSIKAN PRABOWO"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-2.jpg"
+   ],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
@@ -32,17 +45,27 @@
    "emoji": "📋",
    "judul": "Sektor kerja sama",
    "narasi": "Cakupannya energi, sumber daya manusia, keamanan siber, AI, sampai industri pertahanan.",
-   "inti": ["ENERGI - AI", "HINGGA PERTAHANAN"],
-   "fotoBesar": ["foto/prabowo-wiki-3.jpg"],
+   "inti": [
+    "ENERGI - AI",
+    "HINGGA PERTAHANAN"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-3.jpg"
+   ],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
    "tipe": "fakta",
    "emoji": "💵",
    "judul": "Yang terbesar",
-   "narasi": "Yang terbesar, Danantara dengan Latitude Energy, 2 miliar dolar, untuk gasifikasi dan pembangkit listrik rendah emisi.",
-   "inti": ["USD 2 MILIAR", "DANANTARA - LATITUDE"],
-   "fotoBesar": ["foto/prabowo-wiki-4.jpg"],
+   "narasi": "Terbesar, Danantara dan Latitude Energy, 2 miliar dolar, untuk gasifikasi dan pembangkit listrik rendah emisi.",
+   "inti": [
+    "USD 2 MILIAR",
+    "LATITUDE ENERGY"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-4.jpg"
+   ],
    "sumber": "Katadata · 14 Des 2026"
   },
   {
@@ -50,8 +73,13 @@
    "emoji": "⚡",
    "judul": "Pertamina-Baker Hughes",
    "narasi": "Pertamina dengan Baker Hughes sepakat 800 juta dolar untuk teknologi dan layanan migas.",
-   "inti": ["USD 800 JUTA", "PERTAMINA BAKER HUGHES"],
-   "fotoBesar": ["foto/prabowo-wiki-1.jpg"],
+   "inti": [
+    "USD 800 JUTA",
+    "BAKER HUGHES"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-1.jpg"
+   ],
    "sumber": "Kompas · 14 Des 2026"
   },
   {
@@ -59,17 +87,26 @@
    "emoji": "🔐",
    "judul": "Palo Alto Networks",
    "narasi": "Danantara dengan Palo Alto Networks, 100 juta dolar untuk keamanan siber dan AI.",
-   "inti": ["USD 100 JUTA", "PALO ALTO NETWORKS"],
-   "fotoBesar": ["foto/prabowo-wiki-3.jpg"],
+   "inti": [
+    "USD 100 JUTA",
+    "PALO ALTO NETWORKS"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-3.jpg"
+   ],
    "sumber": "Katadata · 14 Des 2026"
   },
   {
    "tipe": "penutup",
    "emoji": "💬",
    "judul": "Menurut kamu?",
-   "narasi": "Sektor mana yang paling berdampak buat Indonesia? Tulis di kolom komentar.",
-   "inti": ["MENURUT KAMU?"],
-   "fotoBesar": ["foto/prabowo-wiki-2.jpg"]
+   "narasi": "Sektor mana yang paling berdampak? Tulis di kolom komentar.",
+   "inti": [
+    "MENURUT KAMU?"
+   ],
+   "fotoBesar": [
+    "foto/prabowo-wiki-2.jpg"
+   ]
   }
  ]
 }

@@ -97,6 +97,8 @@ const ukuran = (s: string) => {
   if (n <= 23) return 86;
   return 72;
 };
+// batasi supaya satu baris tidak pernah melebar keluar layar (huruf besar ±0,60 x ukuran)
+const pas = (s: string, base: number) => Math.min(base, Math.floor(1010 / Math.max(1, s.length * 0.6)));
 
 /* ---------- kata inti: baris pertama paling besar (kuning), sisanya putih ---------- */
 const Inti: React.FC<{baris: string[]; f: number; fps: number; pop: boolean}> = ({baris, f, fps, pop}) => (
@@ -117,7 +119,7 @@ const Inti: React.FC<{baris: string[]; f: number; fps: number; pop: boolean}> = 
   >
     {baris.map((b, i) => {
       const s = pop ? Math.min(spring({frame: f - i * 3, fps, config: {damping: 11, stiffness: 210}}), 1.06) : 1;
-      const size = i === 0 ? ukuran(b) : Math.min(ukuran(b), 88);
+      const size = i === 0 ? pas(b, ukuran(b)) : pas(b, Math.min(ukuran(b), 88));
       return (
         <div
           key={i}
@@ -132,6 +134,7 @@ const Inti: React.FC<{baris: string[]; f: number; fps: number; pop: boolean}> = 
             textShadow: '0 8px 28px rgba(0,0,0,0.7), 0 2px 0 rgba(0,0,0,0.5)',
             transform: `scale(${0.86 + 0.14 * s})`,
             transformOrigin: 'center',
+            whiteSpace: 'nowrap',
           }}
         >
           {b.toUpperCase()}
