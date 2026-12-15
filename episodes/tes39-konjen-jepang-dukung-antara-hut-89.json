@@ -1,0 +1,62 @@
+{
+ "id": "tes39-konjen-jepang-dukung-antara-hut-89",
+ "judul": "Konjen Jepang Dukung ANTARA di HUT ke-89",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#0057B8",
+ "musik": "ceria",
+ "judulThumb": "KONJEN JEPANG DUKUNG ANTARA",
+ "foto": [
+  "foto/tes39-konjen-jepang-dukung-antara-hut-89-1-surabaya.jpg",
+  "foto/tes39-konjen-jepang-dukung-antara-hut-89-2-kyodo-news.jpg",
+  "foto/tes39-konjen-jepang-dukung-antara-hut-89-4-peran-kantor-berita.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "fakta",
+   "emoji": "🎉",
+   "judul": "HUT LKBN ANTARA 89",
+   "narasi": "Kegiatan itu berlangsung pada perayaan HUT ke-89 LKBN ANTARA di Surabaya, Jawa Timur, Selasa (15/12/2026).",
+   "inti": [
+    "HUT ke-89",
+    "Surabaya, Jawa Timur"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-konjen-jepang-dukung-antara-hut-89-1-surabaya.jpg"
+   ],
+   "audio": "audio/tes39-konjen-jepang-dukung-antara-hut-89/0-e510650c.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "KERJA SAMA KYODO",
+   "narasi": "Takonai menilai kerja sama ANTARA dengan Kyodo News di Jepang perlu terus dipertahankan dan dikembangkan.",
+   "inti": [
+    "kerja sama Kyodo News",
+    "perlu dikembangkan"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-konjen-jepang-dukung-antara-hut-89-2-kyodo-news.jpg"
+   ],
+   "audio": "audio/tes39-konjen-jepang-dukung-antara-hut-89/1-fdc05bcf.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🇯🇵",
+   "judul": "PERAN KANTOR BERITA",
+   "narasi": "Takonai menilai kantor berita kredibel penting menjaga kualitas informasi publik di tengah arus pemberitaan yang cepat.",
+   "inti": [
+    "kantor berita kredibel",
+    "kualitas informasi publik"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-konjen-jepang-dukung-antara-hut-89-4-peran-kantor-berita.jpg"
+   ],
+   "audio": "audio/tes39-konjen-jepang-dukung-antara-hut-89/2-7e6a5700.mp3"
+  }
+ ]
+}
