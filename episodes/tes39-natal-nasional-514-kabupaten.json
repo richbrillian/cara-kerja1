@@ -1,0 +1,61 @@
+{
+ "id": "tes39-natal-nasional-514-kabupaten",
+ "judul": "Pigai Rancang Siaran Natal Nasional 2026 ke 514 Kabupaten/Kota",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1F6F5C",
+ "musik": "tenang",
+ "judulThumb": "NATAL NASIONAL 514 TITIK",
+ "foto": [
+  "foto/tes39-natal-nasional-514-kabupaten-0-natalius-pigai.jpg",
+  "foto/tes39-natal-nasional-514-kabupaten-1-indonesia.jpg",
+  "foto/tes39-natal-nasional-514-kabupaten-3-konferensi-waligereja-indonesia.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "📺",
+   "judul": "Siaran Natal Nasional",
+   "narasi": "Perayaan Natal Nasional 2026 dirancang disiarkan langsung ke 514 kabupaten/kota dan 38 provinsi di seluruh Indonesia.",
+   "inti": [
+    "514 kabupaten/kota",
+    "38 provinsi"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-natal-nasional-514-kabupaten-0-natalius-pigai.jpg"
+   ],
+   "audio": "audio/tes39-natal-nasional-514-kabupaten/0-e5424aba.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🎯",
+   "judul": "Naik dari 10 Titik",
+   "narasi": "Menteri Hak Asasi Manusia Natalius Pigai menyebut tahun lalu hanya ada 10 titik live streaming.",
+   "inti": [
+    "10 titik",
+    "tahun lalu"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-natal-nasional-514-kabupaten-1-indonesia.jpg"
+   ],
+   "audio": "audio/tes39-natal-nasional-514-kabupaten/1-7273cc6d.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Usai Bertemu KWI",
+   "narasi": "Rencana itu disampaikan usai pertemuan di Konferensi Waligereja Indonesia, Jakarta, Selasa.",
+   "inti": [
+    "KWI Jakarta"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-natal-nasional-514-kabupaten-3-konferensi-waligereja-indonesia.jpg"
+   ],
+   "audio": "audio/tes39-natal-nasional-514-kabupaten/2-953bb9b7.mp3"
+  }
+ ]
+}
