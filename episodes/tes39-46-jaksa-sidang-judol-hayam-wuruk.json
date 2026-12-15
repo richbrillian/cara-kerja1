@@ -1,0 +1,78 @@
+{
+ "id": "tes39-46-jaksa-sidang-judol-hayam-wuruk",
+ "judul": "Kejaksaan Siapkan 46 Jaksa untuk Sidang Kasus Judol Hayam Wuruk",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1D4ED8",
+ "musik": "energik",
+ "judulThumb": "46 JAKSA SIAGA JUDOL",
+ "foto": [
+  "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-2-1-indonesia.jpg",
+  "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-3-1-indonesia.jpg",
+  "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-4-1-indonesia.jpg",
+  "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-5-1-indonesia.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "fakta",
+   "emoji": "📜",
+   "judul": "Ancaman Sembilan Tahun",
+   "narasi": "Para tersangka dijerat Pasal 426 KUHP dengan ancaman maksimal sembilan tahun penjara atau denda Rp2 miliar.",
+   "inti": [
+    "Pasal 426",
+    "denda Rp2 miliar"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-2-1-indonesia.jpg"
+   ],
+   "audio": "audio/tes39-46-jaksa-sidang-judol-hayam-wuruk/0-5a5555a7.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏢",
+   "judul": "Lokasi Hayam Wuruk",
+   "narasi": "Kasus ini berasal dari perjudian daring jaringan internasional yang beroperasi di Hayam Wuruk Plaza Tower, Jakarta.",
+   "inti": [
+    "Hayam Wuruk",
+    "jaringan internasional"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-3-1-indonesia.jpg"
+   ],
+   "audio": "audio/tes39-46-jaksa-sidang-judol-hayam-wuruk/1-0473ade3.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "👥",
+   "judul": "Komposisi Tim Jaksa",
+   "narasi": "Tim jaksa terdiri dari Jampidum, Kejaksaan Tinggi DKI Jakarta, dan Kejaksaan Negeri Jakarta Barat.",
+   "inti": [
+    "Jampidum",
+    "Kejaksaan Tinggi DKI"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-4-1-indonesia.jpg"
+   ],
+   "audio": "audio/tes39-46-jaksa-sidang-judol-hayam-wuruk/2-96155a4c.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🗓️",
+   "judul": "Tujuh Hari Persiapan",
+   "narasi": "Dalam tujuh hari, jaksa menyiapkan administrasi dan surat dakwaan untuk dilimpahkan ke Pengadilan Negeri Jakarta Barat.",
+   "inti": [
+    "tujuh hari",
+    "surat dakwaan"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-46-jaksa-sidang-judol-hayam-wuruk-5-1-indonesia.jpg"
+   ],
+   "audio": "audio/tes39-46-jaksa-sidang-judol-hayam-wuruk/3-10efe8b2.mp3"
+  }
+ ]
+}
