@@ -1,0 +1,78 @@
+{
+ "id": "tes39-progres-pemulihan-sumatera-6769-persen",
+ "judul": "Progres Pemulihan Sumatera Capai 67,69 Persen",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B6CA8",
+ "musik": "tenang",
+ "judulThumb": "PEMULIHAN SUMATERA 67,69",
+ "foto": [
+  "foto/tes39-progres-pemulihan-sumatera-6769-persen-0-dody-hanggodo.jpg",
+  "foto/tes39-progres-pemulihan-sumatera-6769-persen-1-kantor-kementerian-pekerjaan-umum.jpg",
+  "foto/tes39-progres-pemulihan-sumatera-6769-persen-2-ruang-rapat-dpr.jpg",
+  "foto/tes39-progres-pemulihan-sumatera-6769-persen-4-aceh.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "📊",
+   "judul": "67,69 Persen",
+   "narasi": "Pemulihan pascabencana di Sumatera mencapai 67,69 persen. Angka itu disampaikan Menteri PU Dody Hanggodo.",
+   "inti": [
+    "Progres fisik",
+    "67,69 persen"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-progres-pemulihan-sumatera-6769-persen-0-dody-hanggodo.jpg"
+   ],
+   "audio": "audio/tes39-progres-pemulihan-sumatera-6769-persen/0-6ba4765d.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏗️",
+   "judul": "Empat Bidang",
+   "narasi": "Pemulihan itu meliputi sumber daya air, Bina Marga, Cipta Karya, dan Prasarana Strategis.",
+   "inti": [
+    "Empat bidang",
+    "Pemulihan"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-progres-pemulihan-sumatera-6769-persen-1-kantor-kementerian-pekerjaan-umum.jpg"
+   ],
+   "audio": "audio/tes39-progres-pemulihan-sumatera-6769-persen/1-0549adbf.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🗓️",
+   "judul": "Tiga Tahun",
+   "narasi": "Rencana pemulihan terbagi untuk tahun 2026, 2027, dan 2028. Tahun 2027 masih menghadapi tantangan keuangan.",
+   "inti": [
+    "Tiga tahun",
+    "Tantangan keuangan"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-progres-pemulihan-sumatera-6769-persen-2-ruang-rapat-dpr.jpg"
+   ],
+   "audio": "audio/tes39-progres-pemulihan-sumatera-6769-persen/2-a4829522.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💧",
+   "judul": "Prioritas Warga",
+   "narasi": "PU mendukung pemulihan di Aceh, Sumatera Utara, dan Sumatera Barat. Akses air bersih dan sanitasi menjadi prioritas.",
+   "inti": [
+    "Acep Sumut Sumbar",
+    "Air bersih"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-progres-pemulihan-sumatera-6769-persen-4-aceh.jpg"
+   ],
+   "audio": "audio/tes39-progres-pemulihan-sumatera-6769-persen/3-a5cd7e4b.mp3"
+  }
+ ]
+}
