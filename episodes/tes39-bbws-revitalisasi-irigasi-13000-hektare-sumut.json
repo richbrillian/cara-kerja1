@@ -1,0 +1,78 @@
+{
+ "id": "tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut",
+ "judul": "BBWS Revitalisasi Irigasi 13.000 Hektare di Sumut",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B6CA8",
+ "musik": "ceria",
+ "judulThumb": "IRIGASI 13.000 HECTARE",
+ "foto": [
+  "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-0-13-000-hektare.jpg",
+  "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-1-stasiun-bandung.jpg",
+  "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-2-kantor-kemenkeu.jpg",
+  "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-4-target-2027.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "💧",
+   "judul": "13.000 Hektare",
+   "narasi": "BBWS Sumatera II merevitalisasi jaringan irigasi seluas sekitar 13.000 hektare di Sumatera Utara.",
+   "inti": [
+    "13.000 hektare",
+    "20 kabupaten/kota"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-0-13-000-hektare.jpg"
+   ],
+   "audio": "audio/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut/0-c579c19c.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📋",
+   "judul": "175 Daerah Irigasi",
+   "narasi": "Pekerjaan itu mencakup 175 daerah irigasi dan dijalankan melalui program Inpres. Targetnya selesai pada pertengahan 2027.",
+   "inti": [
+    "175 daerah irigasi",
+    "pertengahan 2027"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-1-stasiun-bandung.jpg"
+   ],
+   "audio": "audio/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut/1-9d3e5032.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🚜",
+   "judul": "JIAT 1.250 Hektare",
+   "narasi": "BBWS juga membangun Jaringan Irigasi Air Tanah di 34 titik lokasi. Target layanan sekitar 1.250 hektare di empat kabupaten/kota.",
+   "inti": [
+    "34 titik lokasi",
+    "1.250 hektare"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-2-kantor-kemenkeu.jpg"
+   ],
+   "audio": "audio/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut/2-d43931d2.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "✅",
+   "judul": "Target 2027",
+   "narasi": "Dengan revitalisasi dan JIAT, kebutuhan air lahan pertanian diharapkan tetap terpenuhi hingga target 2027.",
+   "inti": [
+    "air lahan terpenuhi",
+    "target 2027"
+   ],
+   "sumber": "ANTARA · 15 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut-4-target-2027.jpg"
+   ],
+   "audio": "audio/tes39-bbws-revitalisasi-irigasi-13000-hektare-sumut/3-8413053b.mp3"
+  }
+ ]
+}
