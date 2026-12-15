@@ -2,9 +2,7 @@ import React from 'react';
 import {
   AbsoluteFill,
   Audio,
-  Easing,
   Img,
-  OffthreadVideo,
   Sequence,
   interpolate,
   spring,
@@ -13,24 +11,19 @@ import {
   useVideoConfig,
 } from 'remotion';
 import type {Adegan, Props} from './types';
-import {Pembicara} from './Pembicara';
 
 export const PAD = 12; // jeda kecil di akhir tiap adegan (frame)
 
 const FONT = '"Inter","Noto Sans","Segoe UI",system-ui,sans-serif';
 const EMOJI = '"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif';
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const fmt = (n: number) =>
-  Math.round(n)
-    .toString()
-    .replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
-/* ---------- latar bergerak ---------- */
+/* ---------- latar gelap berpendar ---------- */
 const Bg: React.FC<{warna: string}> = ({warna}) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill
-      style={{background: `radial-gradient(circle at 50% 28%, ${warna}33 0%, #0B1A33 38%, #060C1A 80%)`}}
+      style={{background: `radial-gradient(circle at 50% 24%, ${warna}33 0%, #0B1A33 40%, #050A16 82%)`}}
     >
       {Array.from({length: 16}).map((_, i) => {
         const x = (i * 197) % 1080;
@@ -56,6 +49,7 @@ const Bg: React.FC<{warna: string}> = ({warna}) => {
   );
 };
 
+/* ---------- nama channel + progress bar ---------- */
 const Header: React.FC<{channel: string; warna: string; total: number}> = ({channel, warna, total}) => {
   const f = useCurrentFrame();
   return (
@@ -63,7 +57,7 @@ const Header: React.FC<{channel: string; warna: string; total: number}> = ({chan
       <div
         style={{
           position: 'absolute',
-          top: 60,
+          top: 56,
           left: 0,
           right: 0,
           textAlign: 'center',
@@ -79,7 +73,7 @@ const Header: React.FC<{channel: string; warna: string; total: number}> = ({chan
       <div
         style={{
           position: 'absolute',
-          top: 125,
+          top: 122,
           left: 70,
           right: 70,
           height: 10,
@@ -88,530 +82,187 @@ const Header: React.FC<{channel: string; warna: string; total: number}> = ({chan
           overflow: 'hidden',
         }}
       >
-        <div style={{width: `${(f / total) * 100}%`, height: '100%', background: warna}} />
+        <div style={{width: `${Math.min(1, f / total) * 100}%`, height: '100%', background: warna}} />
       </div>
     </>
   );
 };
 
-/* ---------- teks karaoke ---------- */
-const chunkify = (text: string): string[] => {
-  const out: string[] = [];
-  let cur: string[] = [];
-  for (const w of text.split(/\s+/).filter(Boolean)) {
-    cur.push(w);
-    if (cur.length >= 3 || /[.,?!]$/.test(w)) {
-      out.push(cur.join(' '));
-      cur = [];
-    }
-  }
-  if (cur.length) out.push(cur.join(' '));
-  return out;
+/* ---------- ukuran huruf mengikuti panjang kata inti ---------- */
+const ukuran = (s: string) => {
+  const n = s.length;
+  if (n <= 8) return 158;
+  if (n <= 12) return 132;
+  if (n <= 17) return 106;
+  if (n <= 23) return 86;
+  return 72;
 };
+// batasi supaya satu baris tidak pernah melebar keluar layar (huruf besar ±0,60 x ukuran)
+const pas = (s: string, base: number) => Math.min(base, Math.floor(1010 / Math.max(1, s.length * 0.6)));
 
-const Karaoke: React.FC<{text: string; talkEnd: number; warna: string}> = ({text, talkEnd, warna}) => {
-  const f = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const chunks = React.useMemo(() => chunkify(text), [text]);
-  const w = chunks.map((c) => c.length + 5);
-  const total = w.reduce((a, b) => a + b, 0);
-  const t = Math.min(f / talkEnd, 0.9999) * total;
-  let acc = 0;
-  let idx = chunks.length - 1;
-  for (let i = 0; i < chunks.length; i++) {
-    if (t < acc + w[i]) {
-      idx = i;
-      break;
-    }
-    acc += w[i];
-  }
-  const startW = w.slice(0, idx).reduce((s, x) => s + x, 0);
-  const startF = (startW / total) * talkEnd;
-  const pop = spring({frame: f - startF, fps, config: {damping: 12, stiffness: 220}});
-  return (
-    <div
-      style={{
-        position: 'absolute',
-        left: 60,
-        right: 60,
-        top: 1320,
-        height: 200,
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        textAlign: 'center',
-      }}
-    >
-      <div style={{transform: `scale(${0.82 + 0.18 * Math.min(pop, 1.12)})`, lineHeight: 1.25}}>
-        <span
-          style={{
-            fontFamily: FONT,
-            fontSize: 84,
-            fontWeight: 900,
-            color: '#0B1A33',
-            background: warna,
-            padding: '2px 24px',
-            borderRadius: 26,
-            boxDecorationBreak: 'clone',
-            WebkitBoxDecorationBreak: 'clone',
-          }}
-        >
-          {chunks[idx]}
-        </span>
-      </div>
-    </div>
-  );
-};
-
-/* avatar bulat kecil di kanan atas, berganti tiap adegan */
-const Avatar: React.FC<{src: string}> = ({src}) => (
+/* ---------- kata inti: baris pertama paling besar (kuning), sisanya putih ---------- */
+const Inti: React.FC<{baris: string[]; f: number; fps: number; pop: boolean}> = ({baris, f, fps, pop}) => (
   <div
     style={{
       position: 'absolute',
-      top: 150,
-      right: 26,
-      width: 176,
-      height: 176,
-      borderRadius: 999,
-      overflow: 'hidden',
-      border: '6px solid rgba(255,255,255,0.92)',
-      boxShadow: '0 10px 30px rgba(0,0,0,0.55)',
+      top: 1150,
+      left: 40,
+      right: 40,
+      height: 470,
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: 6,
+      textAlign: 'center',
     }}
   >
-    <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+    {baris.map((b, i) => {
+      const s = pop ? Math.min(spring({frame: f - i * 3, fps, config: {damping: 11, stiffness: 210}}), 1.06) : 1;
+      const size = i === 0 ? pas(b, ukuran(b)) : pas(b, Math.min(ukuran(b), 88));
+      return (
+        <div
+          key={i}
+          style={{
+            fontFamily: FONT,
+            fontWeight: 900,
+            fontSize: size,
+            lineHeight: 1.04,
+            letterSpacing: 1,
+            textTransform: 'uppercase',
+            color: i === 0 ? '#FFD21F' : '#FFFFFF',
+            textShadow: '0 8px 28px rgba(0,0,0,0.7), 0 2px 0 rgba(0,0,0,0.5)',
+            transform: `scale(${0.86 + 0.14 * s})`,
+            transformOrigin: 'center',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          {b.toUpperCase()}
+        </div>
+      );
+    })}
   </div>
 );
 
 /* ---------- satu adegan ---------- */
-const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?: string | null}> = ({a, nomor, warna, d, foto}) => {
+const Scene: React.FC<{a: Adegan; idx: number; warna: string; d: number; judulThumb?: string}> = ({
+  a,
+  idx,
+  warna,
+  d,
+  judulThumb,
+}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const talkEnd = d - PAD;
-  const t = Math.min(f / talkEnd, 1);
-  const o = interpolate(f, [0, 5, d - 5, d], [0, 1, 1, 0], clamp);
-  const pop = Math.min(spring({frame: f, fps, config: {damping: 10, stiffness: 120}}), 1.15);
-  const float = Math.sin(f / 9) * 10;
-  const ti = interpolate(f, [8, 22], [0, 1], clamp);
 
-  const angkaNum = a.angka && /^[\d.]+$/.test(a.angka) ? parseInt(a.angka.replace(/\./g, ''), 10) : null;
-  const prog = interpolate(f, [4, 45], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
-  const angkaText = angkaNum !== null ? fmt(angkaNum * prog) : a.angka;
+  // transisi antar adegan: fade + geser halus. Adegan pertama penuh sejak frame 0.
+  const masuk = interpolate(f, [0, 7], [0, 1], clamp);
+  const keluar = interpolate(f, [d - 7, d], [1, 0], clamp);
+  const o = idx === 0 ? 1 : Math.min(masuk, keluar);
+  const geser = idx === 0 ? 0 : (1 - masuk) * 24;
 
-  const alur = a.alur ?? [];
-  const nodeSize = alur.length > 5 ? 110 : 130;
-  const aktif = Math.min(alur.length - 1, Math.floor(Math.min(t * 1.15, 0.999) * alur.length));
+  // zoom foto pelan; adegan pertama ditahan dulu 1 detik (30 frame)
+  const mulaiZoom = idx === 0 ? 30 : 0;
+  const prog = interpolate(f, [mulaiZoom, Math.max(d, mulaiZoom + 1)], [0, 1], clamp);
+  const zoom = 1 + 0.07 * prog;
 
-  // kartu foto besar: dukung satu foto atau beberapa foto yang berganti tiap segmen
-  const fotoBesarList = React.useMemo(() => {
+  const fotos = React.useMemo(() => {
     const v = a.fotoBesar;
     if (!v) return [] as string[];
     return (Array.isArray(v) ? v : [v]).filter(Boolean);
   }, [a.fotoBesar]);
-  const nb = fotoBesarList.length;
-  const segB = nb > 0 ? Math.max(1, Math.floor(talkEnd / nb)) : talkEnd;
-  const idxB = nb > 0 ? Math.min(nb - 1, Math.floor(f / segB)) : 0;
-  const segFrame = f - idxB * segB;
-  const opB = interpolate(segFrame, [0, 7], [0, 1], clamp);
+  const src = fotos.length ? fotos[idx % fotos.length] : null;
+
+  const baris =
+    idx === 0 && judulThumb
+      ? [judulThumb, ...(a.inti ?? [])]
+      : a.inti && a.inti.length
+        ? a.inti
+        : [a.judul];
+  const pop = idx !== 0;
 
   return (
     <AbsoluteFill style={{opacity: o}}>
-      {foto && !a.fotoKiri && !a.fotoBesar ? <Avatar src={foto} /> : null}
-      {a.video?.full ? (
-        <>
-          <AbsoluteFill>
-            <OffthreadVideo
-              src={staticFile(a.video.src)}
-              startFrom={Math.round((a.video.mulai ?? 0) * fps)}
-              muted
-              style={{width: '100%', height: '100%', objectFit: 'cover'}}
-            />
-          </AbsoluteFill>
-          <AbsoluteFill
-            style={{
-              background:
-                'linear-gradient(180deg, rgba(6,12,26,0.72) 0%, rgba(6,12,26,0.05) 26%, rgba(6,12,26,0.25) 70%, rgba(6,12,26,0.88) 100%)',
-            }}
-          />
-        </>
-      ) : null}
-      {a.tipe === 'langkah' && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 128,
-            left: 0,
-            right: 0,
-            textAlign: 'center',
-            fontFamily: FONT,
-            fontSize: 38,
-            fontWeight: 900,
-            letterSpacing: 8,
-            color: warna,
-          }}
-        >
-          LANGKAH {nomor}
-        </div>
-      )}
-
-      {/* potongan video arsip asli: bibir dan tangan benar-benar bergerak */}
-      {a.video && !a.video.full ? (
-        <div
-          style={{
-            position: 'absolute',
-            top: 236,
-            left: 40,
-            right: 40,
-            height: 506,
-            borderRadius: 28,
-            overflow: 'hidden',
-            border: '5px solid rgba(255,255,255,0.9)',
-            boxShadow: '0 14px 38px rgba(0,0,0,0.6)',
-            background: '#000',
-            transform: `scale(${0.94 + 0.06 * pop})`,
-          }}
-        >
-          <OffthreadVideo
-            src={staticFile(a.video.src)}
-            startFrom={Math.round((a.video.mulai ?? 0) * fps)}
-            muted
-            style={{width: '100%', height: '100%', objectFit: 'cover'}}
-          />
-          {a.video.label ? (
-            <div
-              style={{
-                position: 'absolute',
-                left: 0,
-                bottom: 0,
-                padding: '8px 22px',
-                background: 'rgba(6,12,26,0.82)',
-                color: '#E8F0FF',
-                fontFamily: FONT,
-                fontSize: 26,
-                fontWeight: 800,
-                letterSpacing: 1,
-                borderTopRightRadius: 14,
-              }}
-            >
-              {a.video.label}
-            </div>
-          ) : null}
-        </div>
-      ) : null}
-
-      {/* perbandingan dua foto: kartu seperti kalender, kiri vs kanan */}
-      {a.fotoKiri && a.fotoKanan ? (
-        <div
-          style={{
-            position: 'absolute',
-            top: 250,
-            left: 40,
-            right: 40,
-            height: 480,
-            display: 'flex',
-            gap: 24,
-            alignItems: 'center',
-            justifyContent: 'center',
-          }}
-        >
-          {[
-            {src: a.fotoKiri, label: a.labelKiri, nilai: a.angkaKiri},
-            {src: a.fotoKanan, label: a.labelKanan, nilai: a.angkaKanan},
-          ].map((k, i) => (
-            <div key={i} style={{width: 420}}>
-              <div
-                style={{
-                  width: '100%',
-                  height: 380,
-                  borderRadius: 28,
-                  overflow: 'hidden',
-                  border: '6px solid rgba(255,255,255,0.9)',
-                  boxShadow: '0 12px 34px rgba(0,0,0,0.55)',
-                }}
-              >
-                <Img src={staticFile(k.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-              </div>
-              <div
-                style={{
-                  marginTop: 14,
-                  textAlign: 'center',
-                  fontFamily: FONT,
-                  fontSize: 40,
-                  fontWeight: 900,
-                  color: '#E8F0FF',
-                }}
-              >
-                {k.label}
-              </div>
-              <div
-                style={{
-                  textAlign: 'center',
-                  fontFamily: FONT,
-                  fontSize: 46,
-                  fontWeight: 900,
-                  color: warna,
-                }}
-              >
-                {k.nilai}
-              </div>
-            </div>
-          ))}
-        </div>
-      ) : null}
-
-      {/* kartu foto satu tokoh: ukuran kalender, di tengah layar (bisa berganti foto) */}
-      {fotoBesarList.length > 0 ? (
-        <div
-          style={{
-            position: 'absolute',
-            top: 225,
-            left: 0,
-            right: 0,
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            transform: `scale(${0.92 + 0.08 * pop})`,
-            opacity: interpolate(f, [0, 8], [0, 1], clamp),
-          }}
-        >
+      <AbsoluteFill style={{transform: `translateY(${geser}px)`}}>
+        {src ? (
           <div
             style={{
-              width: 420,
-              height: 380,
-              borderRadius: 28,
+              position: 'absolute',
+              top: 250,
+              left: 100,
+              width: 880,
+              height: 870,
+              borderRadius: 44,
               overflow: 'hidden',
-              border: '6px solid rgba(255,255,255,0.9)',
-              boxShadow: '0 14px 38px rgba(0,0,0,0.6)',
+              border: '8px solid rgba(255,255,255,0.95)',
+              boxShadow: '0 26px 70px rgba(0,0,0,0.7)',
+              background: '#000',
             }}
           >
             <Img
-              key={fotoBesarList[idxB]}
-              src={staticFile(fotoBesarList[idxB])}
-              style={{width: '100%', height: '100%', objectFit: 'cover', opacity: opB}}
+              src={staticFile(src)}
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                transform: `scale(${zoom})`,
+                transformOrigin: 'center',
+              }}
             />
           </div>
-          {a.labelBesar ? (
-            <div style={{marginTop: 12, fontFamily: FONT, fontSize: 40, fontWeight: 900, color: '#E8F0FF', letterSpacing: 1}}>
-              {a.labelBesar}
-            </div>
-          ) : null}
-          {a.nilaiBesar ? (
-            <div style={{fontFamily: FONT, fontSize: 54, fontWeight: 900, color: warna, lineHeight: 1.1}}>
-              {a.nilaiBesar}
-            </div>
-          ) : null}
-        </div>
-      ) : null}
-
-      {/* gambar utama: emoji besar atau angka besar */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 250,
-          left: 0,
-          right: 0,
-          height: 480,
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
-          opacity: a.fotoKiri || a.fotoBesar || a.video ? 0 : 1,
-        }}
-      >
-        {angkaText ? (
-          <>
-            <div
-              style={{
-                fontFamily: FONT,
-                fontWeight: 900,
-                fontSize: angkaText.length > 7 ? 150 : 210,
-                color: warna,
-                lineHeight: 1,
-                transform: `scale(${0.7 + 0.3 * pop})`,
-              }}
-            >
-              {angkaText}
-            </div>
-            {a.satuan && (
-              <div style={{fontFamily: FONT, fontSize: 56, fontWeight: 800, color: '#fff', marginTop: 12}}>
-                {a.satuan}
-              </div>
-            )}
-          </>
         ) : (
           <div
             style={{
+              position: 'absolute',
+              top: 330,
+              left: 0,
+              right: 0,
+              textAlign: 'center',
               fontFamily: EMOJI,
               fontSize: 300,
               lineHeight: 1,
-              transform: `translateY(${float}px) scale(${0.4 + 0.6 * pop}) rotate(${(1 - Math.min(pop, 1)) * -20}deg)`,
               filter: `drop-shadow(0 0 60px ${warna}AA)`,
             }}
           >
             {a.emoji}
           </div>
         )}
-      </div>
 
-      {/* judul */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 760,
-          left: 60,
-          right: 60,
-          textAlign: 'center',
-          fontFamily: FONT,
-          fontSize: 76,
-          fontWeight: 900,
-          lineHeight: 1.1,
-          color: '#fff',
-          opacity: ti,
-          display: a.video?.full ? 'none' : undefined,
-          transform: `translateY(${(1 - ti) * 20}px)`,
-        }}
-      >
-        {a.judul}
-      </div>
+        <Inti baris={baris} f={f} fps={fps} pop={pop} />
 
-      {/* alur emoji yang menyala berurutan */}
-      {alur.length > 0 && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 985,
-            left: 30,
-            right: 30,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: 8,
-          }}
-        >
-          {alur.map((e, k) => {
-            const nyala = k <= aktif;
-            const now = k === aktif;
-            return (
-              <React.Fragment key={k}>
-                <div
-                  style={{
-                    width: nodeSize,
-                    height: nodeSize,
-                    borderRadius: '50%',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    fontFamily: EMOJI,
-                    fontSize: nodeSize * 0.58,
-                    background: now ? `${warna}44` : 'rgba(255,255,255,0.08)',
-                    border: `4px solid ${now ? warna : 'rgba(255,255,255,0.15)'}`,
-                    opacity: nyala ? (now ? 1 : 0.55) : 0.15,
-                    transform: `scale(${now ? 1.15 : 1})`,
-                  }}
-                >
-                  {e}
-                </div>
-                {k < alur.length - 1 && (
-                  <div style={{fontFamily: FONT, fontSize: 44, fontWeight: 900, color: warna, opacity: nyala ? 1 : 0.15}}>
-                    ›
-                  </div>
-                )}
-              </React.Fragment>
-            );
-          })}
-        </div>
-      )}
-
-      {/* perumpamaan */}
-      {a.analogi && (
-        <div
-          style={{
-            position: 'absolute',
-            top: alur.length ? 1140 : 1000,
-            left: 70,
-            right: 70,
-            padding: '20px 30px',
-            borderRadius: 30,
-            background: 'rgba(255,255,255,0.08)',
-            border: `3px solid ${warna}66`,
-            fontFamily: FONT,
-            fontSize: 38,
-            lineHeight: 1.3,
-            color: '#E8F0FF',
-            textAlign: 'center',
-            opacity: interpolate(f, [talkEnd * 0.3, talkEnd * 0.3 + 14], [0, 1], clamp),
-          }}
-        >
-          💭 {a.analogi}
-        </div>
-      )}
-
-      {/* tombol follow di penutup */}
-      {a.tipe === 'penutup' && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 1010,
-            left: 0,
-            right: 0,
-            display: 'flex',
-            justifyContent: 'center',
-            transform: `scale(${1 + 0.06 * Math.sin(f / 4)})`,
-          }}
-        >
+        {a.sumber ? (
           <div
             style={{
-              fontFamily: FONT,
-              fontSize: 60,
-              fontWeight: 900,
-              background: warna,
-              color: '#0B1A33',
-              padding: '18px 60px',
-              borderRadius: 60,
-            }}
-          >
-            + FOLLOW
-          </div>
-        </div>
-      )}
-
-      {/* karakter kartun: mulutnya bergerak mengikuti amplitudo suara */}
-      {a.pembicara ? <Pembicara amp={a.mulut} warna={warna} /> : null}
-
-      {/* cap sumber: bikin klaim bisa dilacak penonton */}
-      {a.sumber ? (
-        <div
-          style={{
-            position: 'absolute',
-            top: 1540,
-            left: 40,
-            right: 40,
-            display: 'flex',
-            justifyContent: 'center',
-            opacity: interpolate(f, [10, 24], [0, 1], clamp),
-          }}
-        >
-          <div
-            style={{
+              position: 'absolute',
+              top: 1660,
+              left: 40,
+              right: 40,
               display: 'flex',
-              alignItems: 'center',
-              gap: 12,
-              padding: '10px 24px',
-              borderRadius: 999,
-              background: 'rgba(255,255,255,0.07)',
-              border: '2px solid rgba(255,255,255,0.16)',
-              fontFamily: FONT,
-              fontSize: 30,
-              fontWeight: 700,
-              color: '#C7D6EE',
+              justifyContent: 'center',
+              opacity: interpolate(f, [8, 22], [0, 1], clamp),
             }}
           >
-            <span style={{color: warna, fontWeight: 900}}>✓</span>
-            {a.sumber}
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 12,
+                padding: '10px 24px',
+                borderRadius: 999,
+                background: 'rgba(255,255,255,0.07)',
+                border: '2px solid rgba(255,255,255,0.16)',
+                fontFamily: FONT,
+                fontSize: 30,
+                fontWeight: 700,
+                color: '#C7D6EE',
+              }}
+            >
+              <span style={{color: warna, fontWeight: 900}}>✓</span>
+              {a.sumber}
+            </div>
           </div>
-        </div>
-      ) : null}
-
-      {a.video?.full ? null : <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />}
+        ) : null}
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
@@ -621,23 +272,15 @@ export const Video: React.FC<Props> = ({episode, durasi}) => {
   const d = durasi ?? episode.adegan.map(() => 180);
   const total = d.reduce((x, y) => x + y, 0);
   let start = 0;
-  let langkah = 0;
   return (
-    <AbsoluteFill style={{backgroundColor: '#060C1A'}}>
+    <AbsoluteFill style={{backgroundColor: '#050A16'}}>
       <Bg warna={episode.warna} />
       {episode.adegan.map((a, i) => {
         const from = start;
         start += d[i];
-        const nomor = a.tipe === 'langkah' ? ++langkah : 0;
         return (
           <Sequence key={i} from={from} durationInFrames={d[i]}>
-            <Scene
-              a={a}
-              nomor={nomor}
-              warna={episode.warna}
-              d={d[i]}
-              foto={episode.foto && episode.foto.length ? episode.foto[i % episode.foto.length] : null}
-            />
+            <Scene a={a} idx={i} warna={episode.warna} d={d[i]} judulThumb={episode.judulThumb} />
             {a.audio ? <Audio src={staticFile(a.audio)} /> : null}
           </Sequence>
         );

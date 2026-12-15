@@ -2,8 +2,11 @@ export type Adegan = {
   /** hook = pembuka, langkah = satu tahap, fakta = angka/fakta besar, penutup = ajakan follow */
   tipe: 'hook' | 'langkah' | 'fakta' | 'penutup';
   emoji: string;
-  /** judul pendek di layar */
+  /** judul pendek di layar (dipakai kalau `inti` belum diisi) */
   judul: string;
+  /** kata inti di layar: 1-2 baris, total maks 6 kata, huruf besar.
+   *  Baris pertama (paling penting, mis. angka) tampil paling besar & kuning. */
+  inti?: string[];
   /** kalimat yang diucapkan (juga jadi teks karaoke) */
   narasi: string;
   /** angka besar (hanya digit dan titik ribuan = dihitung naik). Contoh "500.000" */
@@ -56,6 +59,8 @@ export type Episode = {
   warna: string;
   /** foto kecil berputar di sudut atas (path di public/, mis. "foto/p1.jpg"); berganti tiap adegan */
   foto?: string[];
+  /** judul thumbnail (adegan pertama), 3-5 kata, huruf besar, mis. "DEAL Rp62,56 TRILIUN!" */
+  judulThumb?: string;
   adegan: Adegan[];
 };
 
