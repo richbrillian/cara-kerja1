@@ -201,9 +201,10 @@ for (const id of ids) {
   fs.writeFileSync(`out/${id}.props.json`, JSON.stringify({episode: ep}));
   if (process.env.SKIP_RENDER) continue;
   console.log(`=== Render ${id} ===`);
+  const komposisi = process.env.KOMPOSISI || 'Video';
   execFileSync(
     'npx',
-    ['remotion', 'render', 'src/index.ts', 'Video', `out/${id}.mp4`, `--props=out/${id}.props.json`, ...extra],
+    ['remotion', 'render', 'src/index.ts', komposisi, `out/${id}.mp4`, `--props=out/${id}.props.json`, ...extra],
     {stdio: 'inherit'},
   );
 }

@@ -7,6 +7,10 @@ on:
         description: "Nama file episode tanpa .json (kosong = semua). Contoh: 01-listrik"
         required: false
         default: ""
+      komposisi:
+        description: "Komposisi Remotion: Video (default) atau Rapat (ilustrasi rapat meja bundar)"
+        required: false
+        default: "Video"
   push:
     branches: [main]
     paths: ["episodes/**"]
@@ -58,6 +62,7 @@ jobs:
         env:
           REQUIRE_VOICE: "1"
           LIST: ${{ steps.pick.outputs.list }}
+          KOMPOSISI: ${{ inputs.komposisi }}
         run: node scripts/build.mjs "$LIST"
 
       - name: Terbitkan hasil (bisa diunduh dari HP)

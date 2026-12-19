@@ -1,0 +1,37 @@
+{
+  "judul": "Prabowo Pimpin Rapat Natal di Hambalang",
+  "channel": "FaktaUnikID",
+  "suara": "id-ID-GadisNeural",
+  "warna": "#1d4ed8",
+  "musik": "tenang",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🇮🇩",
+      "judul": "Rapat di Hambalang",
+      "narasi": "Prabowo memimpin rapat persiapan Natal dan Tahun Baru di Hambalang, jauh dari Jakarta.",
+      "sumber": "ANTARA · 19 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📋",
+      "judul": "Yang Dibahas",
+      "narasi": "Rapat membahas kesiapan transportasi, keamanan, dan pasokan bahan pokok menjelang libur panjang.",
+      "sumber": "ANTARA · 19 Des 2026"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "🚦",
+      "judul": "Instruksi",
+      "narasi": "Presiden meminta kementerian memastikan arus mudik aman dan harga kebutuhan tetap stabil.",
+      "sumber": "ANTARA · 19 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "❓",
+      "judul": "Pendapatmu",
+      "narasi": "Menurutmu, apa yang paling perlu dijaga saat libur Natal dan Tahun Baru?",
+      "sumber": "ANTARA · 19 Des 2026"
+    }
+  ]
+}
