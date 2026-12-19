@@ -1,0 +1,99 @@
+{
+ "id": "tes39-timnas-u15-putri-final-pattaya-winter-cup",
+ "judul": "Timnas U15 Putri Indonesia Masuk Final Pattaya Winter Cup",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B6CA8",
+ "musik": "energik",
+ "judulThumb": "PATTAYA FINAL 60-56",
+ "foto": [
+  "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-0-indonesia-patriots.jpg",
+  "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-1-pattaya-thailand.jpg",
+  "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-2-indonesia-patriots.jpg",
+  "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-3-target-final.jpg",
+  "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-4-pattaya.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🏀",
+   "judul": "Final dijangkau",
+   "narasi": "Timnas U15 putri Indonesia yang tampil sebagai Indonesia Patriots menembus final Pattaya Winter Cup 2026. Mereka menang 60-56 atas Wisdom Owls di semifinal.",
+   "inti": [
+    "Indonesia Patriots",
+    "menang 60-56",
+    "final dijangkau"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-0-indonesia-patriots.jpg"
+   ],
+   "audio": "audio/tes39-timnas-u15-putri-final-pattaya-winter-cup/0-e210f60e.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📍",
+   "judul": "Laga di Thailand",
+   "narasi": "Pertandingan berlangsung di Wisdom Sports Academy, Pattaya, Thailand, pada Sabtu. Indonesia Patriots mengalahkan wakil tuan rumah Wisdom Owls.",
+   "inti": [
+    "Wisdom Sports Academy",
+    "semifinal",
+    "Thailand"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-1-pattaya-thailand.jpg"
+   ],
+   "audio": "audio/tes39-timnas-u15-putri-final-pattaya-winter-cup/1-c3b1ab82.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⭐",
+   "judul": "Bintang laga",
+   "narasi": "Georgia Gabrielle Hadipoespito menjadi bintang Indonesia. Dia mencatatkan 16 poin, sembilan rebound, dan tiga assist menurut statistik penyelenggara.",
+   "inti": [
+    "16 poin",
+    "sembilan rebound",
+    "tiga assist"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-2-indonesia-patriots.jpg"
+   ],
+   "audio": "audio/tes39-timnas-u15-putri-final-pattaya-winter-cup/2-3cebe02f.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🎯",
+   "judul": "Target final",
+   "narasi": "Pelatih Andrie Ekayana mengatakan tim sudah bersiap untuk final Minggu, 20/12, melawan Swisherr Hoops Academy dari Australia. Box out dan lemparan bebas masih menjadi pekerjaan rumah.",
+   "inti": [
+    "final Minggu 20/12",
+    "Swisherr Hoops",
+    "box out dan free throw"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-3-target-final.jpg"
+   ],
+   "audio": "audio/tes39-timnas-u15-putri-final-pattaya-winter-cup/3-0c73b601.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Nanti dipertanyakan",
+   "narasi": "Can Indonesia Patriots mempertahankan performa dan menaklukkan Swisherr Hoops Academy di final?",
+   "inti": [
+    "final Minggu",
+    "Swisherr Hoops",
+    "pertarungan"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-timnas-u15-putri-final-pattaya-winter-cup-4-pattaya.jpg"
+   ],
+   "audio": "audio/tes39-timnas-u15-putri-final-pattaya-winter-cup/4-9d475bf0.mp3"
+  }
+ ]
+}
