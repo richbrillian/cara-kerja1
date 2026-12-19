@@ -1,0 +1,99 @@
+{
+ "id": "tes39-dpr-ingatkan-ipal-komunal-mataram-warga",
+ "judul": "DPR Ingatkan IPAL Mataram Tak Kesampingkan Warga",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B6B5A",
+ "musik": "tenang",
+ "judulThumb": "IPAL MATARAM 13.000 SAMBUNGAN",
+ "foto": [
+  "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-0-mataram.jpg",
+  "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-1-kantor-komisi.jpg",
+  "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-2-sungai-jangkok.jpg",
+  "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-3-kantor.jpg",
+  "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-4-kesuksesan-bersama.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🌊",
+   "judul": "IPAL Mataram",
+   "narasi": "Proyek IPAL komunal Mataram menargetkan 13.000 sambungan rumah. DPR ingatkan proyek ini tidak boleh mengesampingkan warga.",
+   "inti": [
+    "13.000 sambungan",
+    "IPAL Mataram",
+    "warga dilibatkan"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-0-mataram.jpg"
+   ],
+   "audio": "audio/tes39-dpr-ingatkan-ipal-komunal-mataram-warga/0-9c25d960.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏗️",
+   "judul": "SPALD-T Mataram",
+   "narasi": "Johan Rosihan dan Mori Hanafi meninjau jaringan IPAL di Kecamatan Ampenan, Mataram, pada Sabtu. Proyek dikembangkan sebagai SPALD-T.",
+   "inti": [
+    "peninjauan Ampenan",
+    "SPALD-T",
+    "Komisi V"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-1-kantor-komisi.jpg"
+   ],
+   "audio": "audio/tes39-dpr-ingatkan-ipal-komunal-mataram-warga/1-7075ae6e.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔧",
+   "judul": "13.000 sambungan",
+   "narasi": "Rencana SPALD-T Mataram mencapai 13.000 sambungan rumah. Dua ribu sambungan di sisi Sungai Jangkok satu paket, dan dua ribu lainnya di sisi seberang.",
+   "inti": [
+    "13.000 sambungan",
+    "Sungai Jangkok",
+    "dua paket"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-2-sungai-jangkok.jpg"
+   ],
+   "audio": "audio/tes39-dpr-ingatkan-ipal-komunal-mataram-warga/2-ff2e1e49.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "Warga dilibatkan",
+   "narasi": "Johan meminta perusahaan melibatkan masyarakat, memberi pemberitahuan gangguan jalan, dan meminimalkan persoalan sosial. Proyek berjalan sampai 2029 dengan dana APBN melalui loan.",
+   "inti": [
+    "warga dilibatkan",
+    "gangguan jalan",
+    "sampai 2029"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-3-kantor.jpg"
+   ],
+   "audio": "audio/tes39-dpr-ingatkan-ipal-komunal-mataram-warga/3-41eacbe1.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "✅",
+   "judul": "Kesuksesan bersama",
+   "narasi": "Menurut Johan, proyek berhasil bila pemerintah kota, masyarakat, dan pemerintah pusat bekerja sama. Bagaimana Anda menilai peran warga dalam proyek ini?",
+   "inti": [
+    "kerja sama",
+    "pemerintah pusat",
+    "warga"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-dpr-ingatkan-ipal-komunal-mataram-warga-4-kesuksesan-bersama.jpg"
+   ],
+   "audio": "audio/tes39-dpr-ingatkan-ipal-komunal-mataram-warga/4-2b000cf9.mp3"
+  }
+ ]
+}
