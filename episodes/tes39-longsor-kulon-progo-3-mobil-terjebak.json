@@ -1,0 +1,99 @@
+{
+ "id": "tes39-longsor-kulon-progo-3-mobil-terjebak",
+ "judul": "Longsor Kulon Progo, 3 Mobil Terjebak",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1E88E5",
+ "musik": "tenang",
+ "judulThumb": "LONGSOR 3 MOBIL TERJEBAK",
+ "foto": [
+  "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-0-kulon-progo.jpg",
+  "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-1-kulon-progo.jpg",
+  "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-2-kulon-progo.jpg",
+  "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-3-istana-merdeka.jpg",
+  "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-4-kulon-progo.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🌧️",
+   "judul": "Longsor di Kulon Progo",
+   "narasi": "Hujan deras dan angin kencang melanda Kulon Progo, Yogyakarta, pada Jumat sore (18/12). Longsor menimpa jalur alternatif Sidoharjo, Samigaluh.",
+   "inti": [
+    "Longsor Sidoharjo",
+    "Kulon Progo",
+    "18 Desember"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-0-kulon-progo.jpg"
+   ],
+   "audio": "audio/tes39-longsor-kulon-progo-3-mobil-terjebak/0-a30a854a.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🚗",
+   "judul": "Tiga Mobil Terjebak",
+   "narasi": "Tiga mobil yang sedang melintas tertimpa material longsor. Tiga kendaraan itu terjebak di lokasi bencana.",
+   "inti": [
+    "Tiga mobil",
+    "Tertimpa material",
+    "Jalur alternatif"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-1-kulon-progo.jpg"
+   ],
+   "audio": "audio/tes39-longsor-kulon-progo-3-mobil-terjebak/1-7ce7246b.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🚑",
+   "judul": "13 Korban, Dua Meninggal",
+   "narasi": "Dari 13 orang korban, dua orang dilaporkan meninggal dunia. Korban lainnya selamat dan ditangani petugas.",
+   "inti": [
+    "13 korban",
+    "Dua meninggal",
+    "Korban selamat"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-2-kulon-progo.jpg"
+   ],
+   "audio": "audio/tes39-longsor-kulon-progo-3-mobil-terjebak/2-76ded2f5.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🛣️",
+   "judul": "Jalur Alternatif Dibuka",
+   "narasi": "Aparat membuka jalur alternatif agar warga dan kendaraan bisa melewati rute lain. Pengguna jalan diarahkan ke rute pengganti.",
+   "inti": [
+    "Jalur alternatif",
+    "Pengguna jalan diarahkan",
+    "Rute pengganti"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-3-istana-merdeka.jpg"
+   ],
+   "audio": "audio/tes39-longsor-kulon-progo-3-mobil-terjebak/3-d169fc2b.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Kabar Korban",
+   "narasi": "Bagaimana kondisi korban dan pemulihan jalur di Kulon Progo? Ikuti perkembangan berita berikutnya.",
+   "inti": [
+    "Kondisi korban",
+    "Pemulihan jalur",
+    "Ikuti berita"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-longsor-kulon-progo-3-mobil-terjebak-4-kulon-progo.jpg"
+   ],
+   "audio": "audio/tes39-longsor-kulon-progo-3-mobil-terjebak/4-24ca8af0.mp3"
+  }
+ ]
+}
