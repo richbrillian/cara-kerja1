@@ -5,6 +5,7 @@ import sample from '../episodes/01-listrik.json';
 import {PAD} from './Video';
 import {Utama} from './Utama';
 import {Rapat} from './Rapat';
+import {Ilustrasi} from './Ilustrasi';
 import {Reels} from './Reels';
 import type {Episode, Props} from './types';
 
@@ -30,6 +31,16 @@ export const Root: React.FC = () => (
     <Composition
       id="Video"
       component={Utama}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={900}
+      defaultProps={{episode: sample as unknown as Episode}}
+      calculateMetadata={hitungDurasi}
+    />
+    <Composition
+      id="Ilustrasi"
+      component={Ilustrasi}
       width={1080}
       height={1920}
       fps={FPS}

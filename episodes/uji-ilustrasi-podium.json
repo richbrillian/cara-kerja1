@@ -1,0 +1,31 @@
+{
+  "judul": "DPR Ingatkan Proyek IPAL Mataram",
+  "channel": "FaktaUnikID",
+  "suara": "id-ID-GadisNeural",
+  "warna": "#1d4ed8",
+  "musik": "tenang",
+  "gaya": "podium",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "🏛️",
+      "judul": "DPR Ingatkan Proyek IPAL",
+      "narasi": "Komisi V DPR mengingatkan proyek IPAL komunal Mataram agar tidak mengesampingkan warga.",
+      "sumber": "ANTARA · 19 Des 2026"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📊",
+      "judul": "Target 13 Ribu Sambungan",
+      "narasi": "Proyek menargetkan tiga belas ribu sambungan rumah tangga di Kota Mataram.",
+      "sumber": "ANTARA · 19 Des 2026"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "❓",
+      "judul": "Pendapatmu",
+      "narasi": "Menurutmu, warga harus dilibatkan sejak tahap apa dalam proyek seperti ini?",
+      "sumber": "ANTARA · 19 Des 2026"
+    }
+  ]
+}

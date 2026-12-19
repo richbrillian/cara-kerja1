@@ -56,6 +56,8 @@ export type Episode = {
   warna: string;
   /** foto kecil berputar di sudut atas (path di public/, mis. "foto/p1.jpg"); berganti tiap adegan */
   foto?: string[];
+  /** gaya ilustrasi: rapat (meja bundar), podium (pidato), angka (statistik) */
+  gaya?: 'rapat' | 'podium' | 'angka';
   adegan: Adegan[];
 };
 
