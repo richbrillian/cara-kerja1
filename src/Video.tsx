@@ -26,11 +26,16 @@ const fmt = (n: number) =>
     .replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 
 /* ---------- latar bergerak ---------- */
-const Bg: React.FC<{warna: string}> = ({warna}) => {
+const Bg: React.FC<{warna: string; tema?: 'dark' | 'light'}> = ({warna, tema = 'dark'}) => {
   const f = useCurrentFrame();
+  const isLight = tema === 'light';
   return (
     <AbsoluteFill
-      style={{background: `radial-gradient(circle at 50% 28%, ${warna}33 0%, #0B1A33 38%, #060C1A 80%)`}}
+      style={{
+        background: isLight
+          ? `radial-gradient(circle at 50% 28%, ${warna}33 0%, #F3F6FF 38%, #E6EDFF 80%)`
+          : `radial-gradient(circle at 50% 28%, ${warna}33 0%, #0B1A33 38%, #060C1A 80%)`,
+      }}
     >
       {Array.from({length: 16}).map((_, i) => {
         const x = (i * 197) % 1080;
@@ -56,8 +61,9 @@ const Bg: React.FC<{warna: string}> = ({warna}) => {
   );
 };
 
-const Header: React.FC<{channel: string; warna: string; total: number}> = ({channel, warna, total}) => {
+const Header: React.FC<{channel: string; warna: string; total: number; tema?: 'dark' | 'light'}> = ({channel, warna, total, tema = 'dark'}) => {
   const f = useCurrentFrame();
+  const isLight = tema === 'light';
   return (
     <>
       <div
@@ -67,7 +73,7 @@ const Header: React.FC<{channel: string; warna: string; total: number}> = ({chan
           left: 0,
           right: 0,
           textAlign: 'center',
-          color: '#8FA3C2',
+          color: isLight ? '#334155' : '#8FA3C2',
           fontFamily: FONT,
           fontSize: 30,
           fontWeight: 800,
@@ -183,9 +189,10 @@ const Avatar: React.FC<{src: string}> = ({src}) => (
 );
 
 /* ---------- satu adegan ---------- */
-const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?: string | null}> = ({a, nomor, warna, d, foto}) => {
+const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?: string | null; tema?: 'dark' | 'light'}> = ({a, nomor, warna, d, foto, tema = 'dark'}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const isLight = tema === 'light';
   const talkEnd = d - PAD;
   const t = Math.min(f / talkEnd, 1);
   const o = interpolate(f, [0, 5, d - 5, d], [0, 1, 1, 0], clamp);
@@ -432,7 +439,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
               {angkaText}
             </div>
             {a.satuan && (
-              <div style={{fontFamily: FONT, fontSize: 56, fontWeight: 800, color: '#fff', marginTop: 12}}>
+              <div style={{fontFamily: FONT, fontSize: 56, fontWeight: 800, color: isLight ? '#0B1A33' : '#fff', marginTop: 12}}>
                 {a.satuan}
               </div>
             )}
@@ -464,7 +471,7 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           fontSize: 76,
           fontWeight: 900,
           lineHeight: 1.1,
-          color: '#fff',
+          color: isLight ? '#0B1A33' : '#fff',
           opacity: ti,
           display: a.video?.full ? 'none' : undefined,
           transform: `translateY(${(1 - ti) * 20}px)`,
@@ -502,8 +509,8 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
                     justifyContent: 'center',
                     fontFamily: EMOJI,
                     fontSize: nodeSize * 0.58,
-                    background: now ? `${warna}44` : 'rgba(255,255,255,0.08)',
-                    border: `4px solid ${now ? warna : 'rgba(255,255,255,0.15)'}`,
+                    background: now ? `${warna}44` : isLight ? 'rgba(11,26,51,0.06)' : 'rgba(255,255,255,0.08)',
+                    border: `4px solid ${now ? warna : isLight ? 'rgba(11,26,51,0.10)' : 'rgba(255,255,255,0.15)'}`,
                     opacity: nyala ? (now ? 1 : 0.55) : 0.15,
                     transform: `scale(${now ? 1.15 : 1})`,
                   }}
@@ -575,7 +582,9 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
       )}
 
       {/* karakter kartun: mulutnya bergerak mengikuti amplitudo suara */}
-      {a.pembicara ? <Pembicara amp={a.mulut} warna={warna} /> : null}
+      {a.pembicara ? (
+        <Pembicara amp={a.mulut} warna={warna} peran={a.peran} />
+      ) : null}
 
       {/* cap sumber: bikin klaim bisa dilacak penonton */}
       {a.sumber ? (
@@ -597,12 +606,12 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
               gap: 12,
               padding: '10px 24px',
               borderRadius: 999,
-              background: 'rgba(255,255,255,0.07)',
-              border: '2px solid rgba(255,255,255,0.16)',
+              background: isLight ? 'rgba(11,26,51,0.05)' : 'rgba(255,255,255,0.07)',
+              border: `2px solid ${isLight ? 'rgba(11,26,51,0.12)' : 'rgba(255,255,255,0.16)'}`,
               fontFamily: FONT,
               fontSize: 30,
               fontWeight: 700,
-              color: '#C7D6EE',
+              color: isLight ? '#334155' : '#C7D6EE',
             }}
           >
             <span style={{color: warna, fontWeight: 900}}>✓</span>
@@ -622,9 +631,10 @@ export const Video: React.FC<Props> = ({episode, durasi}) => {
   const total = d.reduce((x, y) => x + y, 0);
   let start = 0;
   let langkah = 0;
+  const isLight = episode.tema === 'light';
   return (
-    <AbsoluteFill style={{backgroundColor: '#060C1A'}}>
-      <Bg warna={episode.warna} />
+    <AbsoluteFill style={{backgroundColor: isLight ? '#F7FAFF' : '#060C1A'}}>
+      <Bg warna={episode.warna} tema={isLight ? 'light' : 'dark'} />
       {episode.adegan.map((a, i) => {
         const from = start;
         start += d[i];
@@ -637,12 +647,13 @@ export const Video: React.FC<Props> = ({episode, durasi}) => {
               warna={episode.warna}
               d={d[i]}
               foto={episode.foto && episode.foto.length ? episode.foto[i % episode.foto.length] : null}
+              tema={isLight ? 'light' : 'dark'}
             />
             {a.audio ? <Audio src={staticFile(a.audio)} /> : null}
           </Sequence>
         );
       })}
-      <Header channel={episode.channel} warna={episode.warna} total={total} />
+      <Header channel={episode.channel} warna={episode.warna} total={total} tema={isLight ? 'light' : 'dark'} />
     </AbsoluteFill>
   );
 };

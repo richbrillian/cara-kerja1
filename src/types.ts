@@ -6,12 +6,18 @@ export type Adegan = {
   judul: string;
   /** kalimat yang diucapkan (juga jadi teks karaoke) */
   narasi: string;
+  /** suara override per-adegan (untuk duet cewe-cowok) */
+  suara?: string;
+  /** kecepatan override per-adegan (mis. "+5%" / "-5%") */
+  kecepatan?: string;
+  /** posisi karakter kartun (untuk duet) */
+  peran?: 'cewe' | 'cowok';
   /** angka besar (hanya digit dan titik ribuan = dihitung naik). Contoh "500.000" */
   angka?: string;
   satuan?: string;
   /** deretan emoji yang menyala berurutan sesuai narasi */
   alur?: string[];
-  /** perumpamaan sehari-hari, maks ± 85 huruf */
+  /** perumpamaan sehari-hari, maks ±85 huruf */
   analogi?: string;
   /** perbandingan dua tokoh: kartu foto kiri & kanan (path di public/) + label + nilai */
   fotoKiri?: string;
@@ -58,6 +64,8 @@ export type Episode = {
   foto?: string[];
   /** gaya ilustrasi: rapat (meja bundar), podium (pidato), angka (statistik) */
   gaya?: 'rapat' | 'podium' | 'angka';
+  /** tema background */
+  tema?: 'dark' | 'light';
   adegan: Adegan[];
 };
 

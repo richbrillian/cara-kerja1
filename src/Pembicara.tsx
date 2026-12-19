@@ -5,12 +5,14 @@ import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
  * Karakter kartun (juru bicara) yang mulutnya bergerak mengikuti amplitudo suara.
  * `amp` = array 0..1 per frame (dihitung dari audio asli di mesin lokal).
  */
-export const Pembicara: React.FC<{amp?: number[]; warna: string}> = ({amp, warna}) => {
+export const Pembicara: React.FC<{amp?: number[]; warna: string; peran?: 'cewe' | 'cowok'}> = ({amp, warna, peran = 'cowok'}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const masuk = spring({frame: f, fps, config: {damping: 14, stiffness: 90}});
   const arr = amp && amp.length ? amp : [];
-  const v = arr.length ? arr[Math.min(f, arr.length - 1)] : 0;
+  const v = arr.length
+    ? arr[Math.min(f, arr.length - 1)]
+    : 0.05 + 0.75 * Math.abs(Math.sin(f / 7));
   const buka = 3 + 26 * Math.pow(v, 0.75);
 
   const kedip = f % 78 < 4 ? 0.12 : 1;
@@ -18,14 +20,16 @@ export const Pembicara: React.FC<{amp?: number[]; warna: string}> = ({amp, warna
   const lengan = -18 - 7 * Math.sin(f / 7);
   const alis = -4 - 8 * Math.min(1, v * 1.4);
 
-  const kulit = '#C98B5F';
-  const kulitGelap = '#A96F47';
+  const isCewe = peran === 'cewe';
+  const kulit = isCewe ? '#E3A07D' : '#C98B5F';
+  const kulitGelap = isCewe ? '#B77A52' : '#A96F47';
 
   return (
     <div
       style={{
         position: 'absolute',
-        right: 12,
+        left: peran === 'cewe' ? 26 : undefined,
+        right: peran === 'cowok' ? 12 : undefined,
         top: 880,
         width: 330,
         height: 430,

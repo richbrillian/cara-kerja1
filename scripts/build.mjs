@@ -124,7 +124,7 @@ for (const id of ids) {
   const pakaiEl = !pakaiAz && !!elKey && !!ep.suaraEl;
   const pakaiPiper = !pakaiAz && !pakaiEl && !!piperModel;
   const model = ep.modelEl || cfg.model || 'eleven_multilingual_v2';
-  const settings = {
+  const settingsBase = {
     stability: 0.5,
     similarity_boost: 0.8,
     style: 0.3,
@@ -132,15 +132,16 @@ for (const id of ids) {
     speed: 1.0,
     ...(cfg.suaraPengaturan || {}),
   };
-  const voice = ep.suara || 'id-ID-ArdiNeural';
-  const rate = ep.kecepatan || '+5%';
-  const mesin = pakaiAz
-    ? `az|${voice}|${rate}`
-    : pakaiEl
-      ? `el|${ep.suaraEl}|${model}|${JSON.stringify(settings)}`
-      : pakaiPiper
-        ? `piper|${piperModel}`
-        : `edge|${voice}|${rate}`;
+
+  const parseKecepatan = (s) => {
+    if (!s || typeof s !== 'string') return 1.0;
+    const m1 = s.match(/^[+-]?(\d+(?:\.\d+)?)%$/);
+    if (m1) return 1 + parseFloat(m1[0]) / 100;
+    const m2 = s.match(/^[+-]?(\d+(?:\.\d+)?)$/);
+    if (m2) return parseFloat(m2[0]);
+    return 1.0;
+  };
+
   console.log(`\n[${id}] suara: ${process.env.SKIP_VOICE ? 'dilewati' : pakaiAz ? 'Azure' : pakaiEl ? 'ElevenLabs' : pakaiPiper ? 'Piper' : 'gratis (edge-tts)'}`);
 
   fs.mkdirSync(`public/audio/${id}`, {recursive: true});
@@ -150,13 +151,29 @@ for (const id of ids) {
       a.audio = null;
       continue;
     }
+    const voice = a.suara || ep.suara || 'id-ID-ArdiNeural';
+    const rateStr = a.kecepatan || ep.kecepatan || '+5%';
+
+    let settings2 = settingsBase;
+    let mesin;
+    if (pakaiAz) {
+      mesin = `az|${voice}|${rateStr}`;
+    } else if (pakaiEl) {
+      settings2 = {...settingsBase, speed: parseKecepatan(rateStr)};
+      mesin = `el|${ep.suaraEl}|${model}|${JSON.stringify(settings2)}`;
+    } else if (pakaiPiper) {
+      mesin = `piper|${piperModel}`;
+    } else {
+      mesin = `edge|${voice}|${rateStr}`;
+    }
+
     // nama file memuat hash teks + mesin: tidak berubah = tidak dibuat ulang (hemat kredit)
     const rel = `audio/${id}/${i}-${md5(a.narasi + mesin).slice(0, 8)}.mp3`;
     const abs = `public/${rel}`;
     let ok = fs.existsSync(abs);
     if (!ok) {
       ok = pakaiAz
-        ? await ttsAzure({text: a.narasi, voice, rate, file: abs})
+        ? await ttsAzure({text: a.narasi, voice, rate: rateStr, file: abs})
         : pakaiEl
           ? await ttsEleven({
               text: a.narasi,
@@ -164,12 +181,12 @@ for (const id of ids) {
               next: ep.adegan[i + 1]?.narasi,
               voiceId: ep.suaraEl,
               model,
-              settings,
+              settings: settings2,
               file: abs,
             })
           : pakaiPiper
             ? ttsPiper(a.narasi, abs)
-            : ttsEdge(a.narasi, voice, rate, abs);
+            : ttsEdge(a.narasi, voice, rateStr, abs);
     }
     if (!ok) {
       if (process.env.REQUIRE_VOICE) {

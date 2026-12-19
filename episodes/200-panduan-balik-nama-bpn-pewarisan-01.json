@@ -1,42 +1,58 @@
 {
   "id": "200-panduan-balik-nama-bpn-pewarisan-01",
-  "judul": "balik nama waris dulu biar aman",
+  "judul": "jual waris dulu baru aman",
   "channel": "FAKTA UNIK",
+  "tema": "light",
   "suara": "id-ID-ArdiNeural",
-  "kecepatan": "+5%",
-  "warna": "#6D28D9",
-  "musik": "tenang",
+  "kecepatan": "+25%",
+  "warna": "#F59E0B",
+  "musik": "ceria",
   "adegan": [
     {
       "tipe": "hook",
-      "emoji": "🧾",
-      "judul": "balik nama karena pewarisan",
-      "narasi": "balik nama dulu, biar sertifikat aman.",
-      "alur": ["🗂️", "🧾", "🗓️", "✅"],
-      "sumber": "YouTube · 3F6nMIGIGHo"
-    },
-    {
-      "tipe": "langkah",
-      "emoji": "📄",
-      "judul": "siapkan 5 berkas inti",
-      "narasi": "siapkan 5 berkas inti: sertifikat, akta kematian, tanda ahli waris, ktp-kk, pnbp.",
-      "alur": ["📄", "🗂️", "🧾", "📝"],
-      "sumber": "YouTube · 3F6nMIGIGHo"
+      "emoji": "❓",
+      "judul": "JUAL TANAH WARISAN LANGSUNG?",
+      "narasi": "bisa jual langsung?",
+      "alur": ["❓", "🤔", "✅"],
+      "sumber": "YouTube · 3F6nMIGIGHo",
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "+25%"
     },
     {
       "tipe": "fakta",
-      "emoji": "⏱️",
-      "judul": "sop sekitar 5 hari kerja",
-      "narasi": "sop sekitar lima hari kerja.",
-      "angka": "5",
-      "satuan": "HARI KERJA",
-      "sumber": "YouTube · 3F6nMIGIGHo"
+      "emoji": "🚫",
+      "judul": "ENGGAK. BALIK NAMA WARIS DULU.",
+      "narasi": "enggak. balik nama waris dulu.",
+      "alur": ["🚫", "📝", "✅"],
+      "sumber": "YouTube · 3F6nMIGIGHo",
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "+20%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "BERKAS APA AJA?",
+      "narasi": "berkasnya apa aja?",
+      "alur": ["📦", "🗂️", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "+25%"
     },
     {
       "tipe": "penutup",
-      "emoji": "💬",
-      "judul": "kalau data lama, update dulu",
-      "narasi": "kalau masih atas nama lama, update dulu ya. mau checklist versi kamu? komen!"
+      "emoji": "✅",
+      "judul": "SERTIFIKAT + AKTA KEMATIAN + BUKTI AHLI WARIS",
+      "narasi": "sertifikat, akta kematian, bukti ahli waris. udah siap?",
+      "alur": ["✅", "🗂️", "💬"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "+20%"
     }
   ]
 }
