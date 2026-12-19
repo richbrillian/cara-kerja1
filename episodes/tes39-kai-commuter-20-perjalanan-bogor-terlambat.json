@@ -1,0 +1,94 @@
+{
+ "id": "tes39-kai-commuter-20-perjalanan-bogor-terlambat",
+ "judul": "KAI Commuter Catat 20 Perjalanan Bogor Terlambat",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B6CA8",
+ "musik": "tenang",
+ "judulThumb": "20 PERJALANAN TERLAMBAT",
+ "foto": [
+  "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-0-stasiun-manggarai.jpg",
+  "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-1-stasiun-tebet.jpg",
+  "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-2-stasiun-cawang.jpg",
+  "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-3-monumen-nasional.jpg",
+  "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-4-stasiun-manggarai.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚆",
+   "judul": "20 Perjalanan Terlambat",
+   "narasi": "KAI Commuter mencatat 20 perjalanan Commuter Line Bogor terlambat. Satu keterlambatan mencapai 51 menit.",
+   "inti": [
+    "20 perjalanan",
+    "51 menit"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-0-stasiun-manggarai.jpg"
+   ],
+   "audio": "audio/tes39-kai-commuter-20-perjalanan-bogor-terlambat/0-0d7c116d.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🌳",
+   "judul": "Pohon Tumbang",
+   "narasi": "Dahan pohon tumbang mengenai jaringan kabel Listrik Aliran Atas di lintas Tebet-Cawang.",
+   "inti": [
+    "dahan pohon",
+    "kabel LAA"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-1-stasiun-tebet.jpg"
+   ],
+   "audio": "audio/tes39-kai-commuter-20-perjalanan-bogor-terlambat/1-0ace3c39.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🛠️",
+   "judul": "Penanganan Lokasi",
+   "narasi": "Perjalanan dari Stasiun Tebet menuju Stasiun Cawang tertahan sementara. Petugas menangani lokasi dan memeriksa prasarana.",
+   "inti": [
+    "tahan di Tebet",
+    "perbaikan prasarana"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-2-stasiun-cawang.jpg"
+   ],
+   "audio": "audio/tes39-kai-commuter-20-perjalanan-bogor-terlambat/2-46af397a.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⏰",
+   "judul": "Layanan Pulih",
+   "narasi": "Setelah penanganan, perjalanan Commuter Line kembali dijalankan mulai pukul 16.00 WIB.",
+   "inti": [
+    "16.00 WIB",
+    "layanan kembali"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-3-monumen-nasional.jpg"
+   ],
+   "audio": "audio/tes39-kai-commuter-20-perjalanan-bogor-terlambat/3-1167950d.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🦶",
+   "judul": "Imbauan Keselamatan",
+   "narasi": "KAI Commuter meminta maaf dan mengimbau penggunanya mengutamakan keselamatan serta mengikuti arahan petugas.",
+   "inti": [
+    "maaf",
+    "keselamatan"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-kai-commuter-20-perjalanan-bogor-terlambat-4-stasiun-manggarai.jpg"
+   ],
+   "audio": "audio/tes39-kai-commuter-20-perjalanan-bogor-terlambat/4-e68779ea.mp3"
+  }
+ ]
+}
