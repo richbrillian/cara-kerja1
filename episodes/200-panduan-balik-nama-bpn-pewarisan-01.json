@@ -1,0 +1,46 @@
+{
+  "id": "200-panduan-balik-nama-bpn-pewarisan-01",
+  "judul": "Panduan balik nama sertipikat karena pewarisan di BPN",
+  "channel": "FAKTA UNIK",
+  "suara": "id-ID-ArdiNeural",
+  "kecepatan": "+5%",
+  "warna": "#0EA5E9",
+  "musik": "tenang",
+  "foto": [
+    "foto/jokowi-1.jpg",
+    "foto/jokowi-2.jpg",
+    "foto/jokowi-3.jpg"
+  ],
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "📝",
+      "judul": "Balik nama karena pewarisan",
+      "narasi": "Segampang ini untuk balik nama sertifikat karena pewarisan dari bapak kepada para ahli waris.",
+      "sumber": "YouTube · 3F6nMIGIGHo"
+    },
+    {
+      "tipe": "langkah",
+      "emoji": "📄",
+      "judul": "Siapkan 5 berkas utama",
+      "narasi": "Siapkan sertifikat asli, akta kematian, tanda bukti ahli waris, dokumen kependudukan, dan penerimaan negara.",
+      "alur": ["📄", "🗂️", "📝", "🗓️"],
+      "sumber": "YouTube · 3F6nMIGIGHo"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "⏱️",
+      "judul": "SOP sekitar 5 hari kerja",
+      "narasi": "Kalau berkas lengkap, proses balik nama sertifikat di BPN mengikuti SOP sekitar lima hari kerja.",
+      "angka": "5",
+      "satuan": "HARI KERJA",
+      "sumber": "YouTube · 3F6nMIGIGHo"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "💬",
+      "judul": "Biar nggak salah langkah",
+      "narasi": "Kalau sertifikatmu masih atas nama lama, pastikan data dimutakhirkan dulu. Mau aku bikinin checklist versi kamu? tulis di komentar!"
+    }
+  ]
+}
