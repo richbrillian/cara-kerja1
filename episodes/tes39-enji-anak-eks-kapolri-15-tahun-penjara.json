@@ -1,0 +1,82 @@
+{
+ "id": "tes39-enji-anak-eks-kapolri-15-tahun-penjara",
+ "judul": "Enji Anak Eks Kapolri Terancam 15 Tahun Penjara",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "ENJI TERANCAM 15 TAHUN",
+ "foto": [
+  "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-0-enji.jpg",
+  "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-1-enji.jpg",
+  "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-2-enji.jpg",
+  "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-3-enji.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚨",
+   "judul": "Ancaman 15 Tahun",
+   "narasi": "Enji, anak eks Kapolri, terancam 15 tahun penjara dalam kasus senpi ilegal.",
+   "inti": [
+    "Enji",
+    "15 tahun penjara",
+    "senpi ilegal"
+   ],
+   "sumber": "CNN Indonesia · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-0-enji.jpg"
+   ],
+   "audio": "audio/tes39-enji-anak-eks-kapolri-15-tahun-penjara/0-975d1799.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔎",
+   "judul": "Tersangka Senpi",
+   "narasi": "Enji ditetapkan sebagai tersangka terkait kepemilikan senpi ilegal.",
+   "inti": [
+    "Enji",
+    "tersangka",
+    "senpi ilegal"
+   ],
+   "sumber": "CNN Indonesia · 18 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-1-enji.jpg"
+   ],
+   "audio": "audio/tes39-enji-anak-eks-kapolri-15-tahun-penjara/1-3c80cd03.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔫",
+   "judul": "133 Peluru Disita",
+   "narasi": "Polisi menyita 133 peluru dari kasus senpi ilegal Enji.",
+   "inti": [
+    "polisi",
+    "133 peluru",
+    "disita"
+   ],
+   "sumber": "CNN Indonesia · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-2-enji.jpg"
+   ],
+   "audio": "audio/tes39-enji-anak-eks-kapolri-15-tahun-penjara/2-78361316.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "⚖️",
+   "judul": "Proses Terus",
+   "narasi": "Kasus senpi ilegal ini terus berproses dengan ancaman hukuman 15 tahun.",
+   "inti": [
+    "proses hukum",
+    "15 tahun",
+    "senpi ilegal"
+   ],
+   "sumber": "CNN Indonesia · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-enji-anak-eks-kapolri-15-tahun-penjara-3-enji.jpg"
+   ],
+   "audio": "audio/tes39-enji-anak-eks-kapolri-15-tahun-penjara/3-283477da.mp3"
+  }
+ ]
+}
