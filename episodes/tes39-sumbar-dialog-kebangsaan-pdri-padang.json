@@ -1,0 +1,116 @@
+{
+ "id": "tes39-sumbar-dialog-kebangsaan-pdri-padang",
+ "judul": "Sumbar Gelar Dialog Kebangsaan PDRI di Padang",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "SUMBAR DIALOG PDRI 19 DESEMBER",
+ "foto": [
+  "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-0-padang.jpg",
+  "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-1-mahyeldi.jpg",
+  "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-2-hari.jpg",
+  "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-3-limapuluh-kota.jpg",
+  "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-4-auditorium.jpg",
+  "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-5-auditorium.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🇮🇩",
+   "judul": "PDRI di Padang",
+   "narasi": "Padang, Sabtu, 19 Desember 2026. Pemerintah Sumatera Barat menggelar dialog kebangsaan untuk membangkitkan semangat perjuangan PDRI.",
+   "inti": [
+    "Padang, dialog PDRI",
+    "semangat perjuangan",
+    "generasi muda"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-0-padang.jpg"
+   ],
+   "audio": "audio/tes39-sumbar-dialog-kebangsaan-pdri-padang/0-d3045b97.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🗣️",
+   "judul": "Gubernur Bicara",
+   "narasi": "Gubernur Sumbar Mahyeldi mengatakan dialog itu merefleksikan vitalnya PDRI saat agresi militer Belanda II. Ia menilai PDRI adalah milik Sumbar.",
+   "inti": [
+    "Mahyeldi bicara",
+    "PDRI milik Sumbar",
+    "agresi Belanda II"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-1-mahyeldi.jpg"
+   ],
+   "audio": "audio/tes39-sumbar-dialog-kebangsaan-pdri-padang/1-7f6ba4e3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📅",
+   "judul": "Hari Bela Negara",
+   "narasi": "PDRI diangkat sebagai Hari Bela Negara dan diperingati setiap 19 Desember. Gubernur berharap sejarah PDRI menumbuhkan kecintaan generasi muda.",
+   "inti": [
+    "peringatan 19 Desember",
+    "kecintaan generasi muda",
+    "penghormatan pejuang"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-2-hari.jpg"
+   ],
+   "audio": "audio/tes39-sumbar-dialog-kebangsaan-pdri-padang/2-2160f8cb.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "Dukungan Masyarakat",
+   "narasi": "Peristiwa PDRI terjadi di Sumbar, perjuangannya terjadi di Sumbar, dan dukungan masyarakat diberikan seperti di Halaban dan Koto Tinggi, Kabupaten Limapuluh Kota.",
+   "inti": [
+    "Halaban",
+    "Koto Tinggi",
+    "dukungan masyarakat"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-3-limapuluh-kota.jpg"
+   ],
+   "audio": "audio/tes39-sumbar-dialog-kebangsaan-pdri-padang/3-2ed39159.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🎤",
+   "judul": "Tiga Pemateri",
+   "narasi": "Dialog digelar pemerintah bersama TVRI Sumbar, RRI, dan LKBN ANTARA Biro Sumbar. Tiga pemateri kompeten di bidangnya hadir, termasuk Prof Anhar Gonggong.",
+   "inti": [
+    "TVRI Sumbar",
+    "RRI",
+    "LKBN ANTARA"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-4-auditorium.jpg"
+   ],
+   "audio": "audio/tes39-sumbar-dialog-kebangsaan-pdri-padang/4-2944a1eb.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Tanya Penonton",
+   "narasi": "Bagaimana sejarah perjuangan PDRI bisa diangkat lebih luas? Ceritakan pengalaman Anda mempelajari sejarah bangsa.",
+   "inti": [
+    "sejarah PDRI",
+    "generasi muda",
+    "bela negara"
+   ],
+   "sumber": "ANTARA · 19 Desember 2026",
+   "fotoBesar": [
+    "foto/tes39-sumbar-dialog-kebangsaan-pdri-padang-5-auditorium.jpg"
+   ],
+   "audio": "audio/tes39-sumbar-dialog-kebangsaan-pdri-padang/5-1c68b03c.mp3"
+  }
+ ]
+}
