@@ -61,20 +61,35 @@ const Stickman: React.FC<{
   );
 };
 
-const Bingkai: React.FC<{children: React.ReactNode}> = ({children}) => (
-  <AbsoluteFill style={{backgroundColor: '#0b1220'}}>
-    <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 40%, #1d2d4d 0%, #0b1220 62%, #070d18 100%)'}} />
-    <AbsoluteFill
-      style={{
-        opacity: 0.14,
-        backgroundImage:
-          'linear-gradient(#ffffff11 1px, transparent 1px), linear-gradient(90deg, #ffffff11 1px, transparent 1px)',
-        backgroundSize: '64px 64px',
-      }}
-    />
-    {children}
-  </AbsoluteFill>
-);
+const Bingkai: React.FC<{children: React.ReactNode; i: number; total: number}> = ({children, i, total}) => {
+  const f = useCurrentFrame();
+  const bar = interpolate(f, [0, 150], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{backgroundColor: '#0b1220'}}>
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 40%, #1d2d4d 0%, #0b1220 62%, #070d18 100%)'}} />
+      <AbsoluteFill
+        style={{
+          opacity: 0.14,
+          backgroundImage:
+            'linear-gradient(#ffffff11 1px, transparent 1px), linear-gradient(90deg, #ffffff11 1px, transparent 1px)',
+          backgroundSize: '64px 64px',
+        }}
+      />
+      {/* partikel mengambang */}
+      <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: 0.5}}>
+        {Array.from({length: 14}).map((_, k) => {
+          const x = (k * 137) % 1000 + 40;
+          const y = ((k * 211 + f * (1.2 + (k % 3) * 0.6)) % 1900);
+          const r = 3 + (k % 4) * 2;
+          return <circle key={k} cx={x} cy={y} r={r} fill="#7aa2f7" opacity={0.25 + (k % 3) * 0.12} />;
+        })}
+      </svg>
+      {/* progress bar atas */}
+      <div style={{position: 'absolute', top: 0, left: 0, height: 10, width: `${((i + bar) / total) * 100}%`, background: 'linear-gradient(90deg,#f4c95d,#7bd389)'}} />
+      {children}
+    </AbsoluteFill>
+  );
+};
 
 const Foto: React.FC<{foto?: string; f: number; masuk: number}> = ({foto, f, masuk}) => {
   if (!foto) return null;
@@ -115,20 +130,53 @@ const Balon: React.FC<{teks: string; naik: number; masuk: number; bottom?: numbe
       lineHeight: 1.25,
       fontWeight: 700,
       fontFamily: 'Inter, system-ui, sans-serif',
-      transform: `translateY(${naik}px)`,
+      transform: `translateY(${naik}px) rotate(-0.6deg)`,
       opacity: masuk,
       boxShadow: '0 24px 60px #0006',
     }}
   >
     {teks}
+    <div
+      style={{
+        position: 'absolute',
+        bottom: -20,
+        left: 110,
+        width: 42,
+        height: 42,
+        background: '#e8f0ff',
+        transform: 'rotate(45deg)',
+        borderRadius: 8,
+      }}
+    />
   </div>
 );
 
-const Judul: React.FC<{judul: string; naik: number; masuk: number; top: number}> = ({judul, naik, masuk, top}) => (
+const Judul: React.FC<{judul: string; emoji?: string; naik: number; masuk: number; top: number}> = ({judul, emoji, naik, masuk, top}) => (
   <>
     <div style={{position: 'absolute', top: top - 38, width: '100%', textAlign: 'center', color: '#9fb3d1', fontSize: 26, letterSpacing: 6, opacity: masuk, fontFamily: 'Inter, system-ui, sans-serif'}}>
       FAKTA UNIK
     </div>
+    {emoji ? (
+      <div
+        style={{
+          position: 'absolute',
+          top: top + 70,
+          right: 60,
+          width: 78,
+          height: 78,
+          borderRadius: 24,
+          background: '#ffffff14',
+          border: '2px solid #ffffff22',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontSize: 40,
+          transform: `scale(${interpolate(masuk, [0, 1], [0.4, 1])})`,
+        }}
+      >
+        {emoji}
+      </div>
+    ) : null}
     <div style={{position: 'absolute', top, width: '100%', textAlign: 'center', color: '#fff', fontSize: 46, fontWeight: 800, transform: `translateY(${naik}px)`, opacity: masuk, padding: '0 60px', fontFamily: 'Inter, system-ui, sans-serif'}}>
       {judul}
     </div>
@@ -148,9 +196,9 @@ const AdeganView: React.FC<{a: Adegan; i: number; total: number; foto?: string; 
   const pembicara = i % 5;
 
   return (
-    <Bingkai>
+    <Bingkai i={i} total={total}>
       <Foto foto={foto} f={f} masuk={masuk} />
-      <Judul judul={a.judul} naik={naik} masuk={masuk} top={foto ? 510 : 150} />
+      <Judul judul={a.judul} emoji={a.emoji} naik={naik} masuk={masuk} top={foto ? 510 : 150} />
 
       {gaya === 'rapat' ? (
         <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
@@ -188,8 +236,8 @@ const AdeganView: React.FC<{a: Adegan; i: number; total: number; foto?: string; 
           })}
           <line x1={200} y1={1250} x2={900} y2={1250} stroke="#3a5a86" strokeWidth={6} />
           <Stickman x={860} y={760} warna={WARNA[4]} f={f} menunjuk skala={1.1} aktif />
-          <text x={200} y={1330} fontSize={26} fill="#7f93b0" fontFamily="Inter, system-ui, sans-serif">
-            {a.satuan || ''}
+          <text x={540} y={1380} textAnchor="middle" fontSize={a.angka ? 78 : 26} fontWeight={800} fill="#ffffff" fontFamily="Inter, system-ui, sans-serif">
+            {a.angka || a.satuan || ''}
           </text>
         </svg>
       ) : null}
