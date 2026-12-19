@@ -5,14 +5,15 @@ import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
  * Karakter kartun (juru bicara) yang mulutnya bergerak mengikuti amplitudo suara.
  * `amp` = array 0..1 per frame (dihitung dari audio asli di mesin lokal).
  */
-export const Pembicara: React.FC<{amp?: number[]; warna: string; peran?: 'cewe' | 'cowok'}> = ({amp, warna, peran = 'cowok'}) => {
+export const Pembicara: React.FC<{amp?: number[]; warna: string; peran?: 'cewe' | 'cowok'; aktif?: boolean}> = ({amp, warna, peran = 'cowok', aktif = true}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const masuk = spring({frame: f, fps, config: {damping: 14, stiffness: 90}});
   const arr = amp && amp.length ? amp : [];
-  const v = arr.length
+  const vRaw = arr.length
     ? arr[Math.min(f, arr.length - 1)]
     : 0.05 + 0.75 * Math.abs(Math.sin(f / 7));
+  const v = aktif ? vRaw : 0.03;
   const buka = 3 + 26 * Math.pow(v, 0.75);
 
   const kedip = f % 78 < 4 ? 0.12 : 1;
@@ -34,7 +35,7 @@ export const Pembicara: React.FC<{amp?: number[]; warna: string; peran?: 'cewe' 
         width: 330,
         height: 430,
         transform: `translateY(${(1 - masuk) * 60}px) scale(${0.9 + 0.1 * masuk})`,
-        opacity: interpolate(masuk, [0, 1], [0, 1]),
+        opacity: (aktif ? 1 : 0.55) * interpolate(masuk, [0, 1], [0, 1]),
       }}
     >
       <svg viewBox="0 0 330 430" width="330" height="430">

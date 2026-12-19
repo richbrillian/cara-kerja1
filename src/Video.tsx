@@ -583,7 +583,20 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
 
       {/* karakter kartun: mulutnya bergerak mengikuti amplitudo suara */}
       {a.pembicara ? (
-        <Pembicara amp={a.mulut} warna={warna} peran={a.peran} />
+        <>
+          <Pembicara
+            amp={a.peran === 'cewe' ? a.mulut : undefined}
+            warna={warna}
+            peran="cewe"
+            aktif={a.peran === 'cewe'}
+          />
+          <Pembicara
+            amp={a.peran === 'cowok' ? a.mulut : undefined}
+            warna={warna}
+            peran="cowok"
+            aktif={a.peran === 'cowok'}
+          />
+        </>
       ) : null}
 
       {/* cap sumber: bikin klaim bisa dilacak penonton */}
