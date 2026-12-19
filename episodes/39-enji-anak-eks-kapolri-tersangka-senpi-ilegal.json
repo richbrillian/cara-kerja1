@@ -1,0 +1,79 @@
+{
+ "id": "39-enji-anak-eks-kapolri-tersangka-senpi-ilegal",
+ "judul": "Enji Anak Eks Kapolri Jadi Tersangka Senpi Ilegal",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1E3A8A",
+ "musik": "tenang",
+ "judulThumb": "ENJI JADI TERSANGKA",
+ "gaya": "podium",
+ "foto": [
+  "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-0-enji.jpg",
+  "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-1-enji.jpg",
+  "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-2-enji.jpg",
+  "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-3-enji.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚨",
+   "judul": "Enji Jadi Tersangka",
+   "narasi": "Enji, anak eks Kapolri, ditetapkan sebagai tersangka dalam kasus kepemilikan senpi ilegal.",
+   "inti": [
+    "Enji tersangka",
+    "Senpi ilegal"
+   ],
+   "sumber": "CNN Indonesia · 18 Desember 2026",
+   "fotoBesar": [
+    "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-0-enji.jpg"
+   ],
+   "audio": "audio/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal/0-89dcedab.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📋",
+   "judul": "Kepemilikan Senpi",
+   "narasi": "Penetapan tersangka menyangkut kepemilikan senpi ilegal. Enji kini menjadi tersangka dalam perkara tersebut.",
+   "inti": [
+    "Kepemilikan senpi",
+    "Enji tersangka"
+   ],
+   "sumber": "CNN Indonesia · 18 Desember 2026",
+   "fotoBesar": [
+    "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-1-enji.jpg"
+   ],
+   "audio": "audio/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal/1-72c11a08.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚖️",
+   "judul": "Proses Hukum",
+   "narasi": "Perkara ini masuk jalur hukum. Enji ditetapkan sebagai tersangka dan proses penanganan berlanjut.",
+   "inti": [
+    "Jalur hukum",
+    "Penanganan lanjut"
+   ],
+   "sumber": "CNN Indonesia · 18 Desember 2026",
+   "fotoBesar": [
+    "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-2-enji.jpg"
+   ],
+   "audio": "audio/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal/2-b9a51bbc.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Nanti Apa?",
+   "narasi": "Bagaimana perkembangan kasus ini ke depan? Saksikan terus informasi terbaru.",
+   "inti": [
+    "Kasus berlanjut",
+    "Saksikan berita"
+   ],
+   "sumber": "CNN Indonesia · 18 Desember 2026",
+   "fotoBesar": [
+    "foto/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal-3-enji.jpg"
+   ],
+   "audio": "audio/39-enji-anak-eks-kapolri-tersangka-senpi-ilegal/3-95024b9d.mp3"
+  }
+ ]
+}
