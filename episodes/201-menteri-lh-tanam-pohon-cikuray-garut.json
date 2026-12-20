@@ -1,0 +1,111 @@
+{
+ "id": "201-menteri-lh-tanam-pohon-cikuray-garut",
+ "judul": "Menteri LH Tanam Pohon Simbolik Cikuray",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B5E20",
+ "musik": "tenang",
+ "judulThumb": "POHON CIKURAY 90 PERSEN",
+ "gaya": "angka",
+ "foto": [
+  "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg",
+  "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg",
+  "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg",
+  "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg",
+  "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg",
+  "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🌱",
+   "judul": "Tanam Simbolik di Garut",
+   "narasi": "Menteri Lingkungan Hidup Moh Jumhur Hidayat menanam pohon secara simbolik di Garut, 20 Desember 2026.",
+   "inti": [
+    "Moh Jumhur Hidayat",
+    "Cikuray Garut"
+   ],
+   "sumber": "ANTARA · 20 Desember 2026",
+   "fotoBesar": [
+    "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/201-menteri-lh-tanam-pohon-cikuray-garut/0-741f31ef.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📍",
+   "judul": "Milangkala Ke-24",
+   "narasi": "Kegiatan itu berlangsung pada peringatan Milangkala Ke-24 Kecamatan Cigedug, kawasan Gunung Cikuray.",
+   "inti": [
+    "Milangkala 24",
+    "Cigedug"
+   ],
+   "sumber": "ANTARA · 20 Desember 2026",
+   "fotoBesar": [
+    "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/201-menteri-lh-tanam-pohon-cikuray-garut/1-ce8ef5c5.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🌍",
+   "judul": "Tobat Ekologis",
+   "narasi": "Jumhur Hidayat menyebut tobat ekologis menuntut mengakui kesalahan, tidak mengulanginya, dan memulihkan semampunya.",
+   "inti": [
+    "Tiga sikap",
+    "Pemulihan"
+   ],
+   "sumber": "ANTARA · 20 Desember 2026",
+   "fotoBesar": [
+    "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/201-menteri-lh-tanam-pohon-cikuray-garut/2-35ebc7a2.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚠️",
+   "judul": "90 Persen Bencana",
+   "narasi": "Ia menyebut lebih dari 90 persen bencana di Indonesia kini dipicu ulah manusia.",
+   "inti": [
+    "Lebih 90 persen",
+    "Bencana manusia"
+   ],
+   "sumber": "ANTARA · 20 Desember 2026",
+   "fotoBesar": [
+    "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/201-menteri-lh-tanam-pohon-cikuray-garut/3-aa9be393.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🌿",
+   "judul": "Tanpa Mengusir Warga",
+   "narasi": "Pemulihan kawasan tinggi tidak boleh mengusir warga; pemerintah dan masyarakat perlu merancang pola tumpang sari.",
+   "inti": [
+    "Tumpang sari",
+    "Warga"
+   ],
+   "sumber": "ANTARA · 20 Desember 2026",
+   "fotoBesar": [
+    "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/201-menteri-lh-tanam-pohon-cikuray-garut/4-441cca37.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🤔",
+   "judul": "Tanya Penonton",
+   "narasi": "Menurutmu, penanaman simbolik ini cukup untuk memulai pemulihan Gunung Cikuray?",
+   "inti": [
+    "Cukup?",
+    "Pemulihan"
+   ],
+   "sumber": "ANTARA · 20 Desember 2026",
+   "fotoBesar": [
+    "foto/201-menteri-lh-tanam-pohon-cikuray-garut-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/201-menteri-lh-tanam-pohon-cikuray-garut/5-faf062a6.mp3"
+  }
+ ]
+}
