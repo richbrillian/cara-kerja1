@@ -5,41 +5,52 @@
   "tema": "light",
   "warna": "#F59E0B",
   "musik": "ceria",
-  "kecepatan": "+20%",
+  "kecepatan": "-10%",
   "adegan": [
     {
       "tipe": "hook",
       "emoji": "❓",
-      "judul": "JUAL TANAH WARISAN LANGSUNG?",
-      "narasi": "bisa langsung dijual?",
+      "judul": "JUAL LANGSUNG?",
+      "narasi": "jadi tanah warisan itu bisa dijual langsung, tanpa balik nama dulu?",
       "alur": ["❓", "🤔", "💡", "✅"],
       "pembicara": true,
       "peran": "cewe",
       "suara": "id-ID-GadisNeural",
-      "kecepatan": "+25%"
+      "kecepatan": "-10%"
     },
     {
       "tipe": "fakta",
       "emoji": "🚫",
-      "judul": "ENGGAK.",
-      "narasi": "enggak dulu. balik nama waris dulu.",
-      "alur": ["🚫", "📝", "✅"],
+      "judul": "ENGGAK",
+      "narasi": "enggak. balik nama waris dulu di BPN, baru proses jual belinya bisa aman.",
+      "alur": ["🚫", "🗂️", "✅"],
       "pembicara": true,
       "peran": "cowok",
       "suara": "id-ID-ArdiNeural",
-      "kecepatan": "+20%"
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "BERKASNYA APA?",
+      "narasi": "terus berkas apa saja yang disiapkan, biar nggak bolak-balik?",
+      "alur": ["📦", "🗂️", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
     },
     {
       "tipe": "penutup",
       "emoji": "✅",
-      "judul": "aman kalau beres",
-      "narasi": "tulis ya",
-      "alur": ["✅", "🗂️"],
+      "judul": "SIMPEL: SIAPIN INI",
+      "narasi": "sertifikat, akta kematian, tanda ahli waris, ktp-kk, dan kewajiban pnbp. udah siap?",
+      "alur": ["✅", "🗂️", "💬"],
       "pembicara": true,
       "peran": "cowok",
       "suara": "id-ID-ArdiNeural",
-      "kecepatan": "+15%",
-      "kataFollow": "tulis ya"
+      "kecepatan": "-10%",
+      "kataFollow": "cek dulu"
     }
   ]
 }

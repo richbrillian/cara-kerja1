@@ -15,7 +15,7 @@ import {
 import type {Adegan, Props} from './types';
 import {Pembicara} from './Pembicara';
 
-export const PAD = 12; // jeda kecil di akhir tiap adegan (frame)
+export const PAD = 15; // jeda kecil di akhir tiap adegan (frame)
 
 const FONT = '"Inter","Noto Sans","Segoe UI",system-ui,sans-serif';
 const EMOJI = '"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif';
@@ -106,7 +106,8 @@ const chunkify = (text: string): string[] => {
   let cur: string[] = [];
   for (const w of text.split(/\s+/).filter(Boolean)) {
     cur.push(w);
-    if (cur.length >= 3 || /[.,?!]$/.test(w)) {
+    // max 6 kata per tampilan
+    if (/[,.;?!]$/.test(w) || cur.length >= 6) {
       out.push(cur.join(' '));
       cur = [];
     }
@@ -643,9 +644,10 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       ) : null}
 
-      {a.video?.full ? null : showLast && a.tipe === 'penutup' && !a.kataFollow ? (
+      {/* karaoke subtitle: tampil untuk semua adegan, tapi sembunyikan jika penutup dengan kataFollow */}
+      {a.video?.full ? null : a.tipe === 'penutup' && a.kataFollow && showLast ? null : (
         <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />
-      ) : null}
+      )}
     </AbsoluteFill>
   );
 };
