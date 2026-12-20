@@ -35,6 +35,8 @@ export type Adegan = {
   audio?: string | null;
   /** baris sumber yang tampil di layar, mis. "Kompas.com · 7 Des 2026" */
   sumber?: string;
+  /** teks pendek khusus untuk overlay "kata + follow" di detik terakhir */
+  kataFollow?: string;
   /** tampilkan karakter kartun yang mulutnya bergerak */
   pembicara?: boolean;
   /** amplitudo suara 0..1 per frame (dihitung dari audio asli) */

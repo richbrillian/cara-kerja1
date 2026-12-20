@@ -191,9 +191,11 @@ const Avatar: React.FC<{src: string}> = ({src}) => (
 /* ---------- satu adegan ---------- */
 const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?: string | null; tema?: 'dark' | 'light'}> = ({a, nomor, warna, d, foto, tema = 'dark'}) => {
   const f = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, durationInFrames} = useVideoConfig();
   const isLight = tema === 'light';
   const talkEnd = d - PAD;
+  const showLast = f >= durationInFrames - fps * 2;
+
   const t = Math.min(f / talkEnd, 1);
   const o = interpolate(f, [0, 5, d - 5, d], [0, 1, 1, 0], clamp);
   const pop = Math.min(spring({frame: f, fps, config: {damping: 10, stiffness: 120}}), 1.15);
@@ -552,12 +554,12 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       )}
 
-      {/* tombol follow di penutup */}
-      {a.tipe === 'penutup' && (
+      {/* tombol follow di penutup: cuma muncul di 2 detik terakhir */}
+      {a.tipe === 'penutup' && showLast && (
         <div
           style={{
             position: 'absolute',
-            top: 1010,
+            bottom: 140,
             left: 0,
             right: 0,
             display: 'flex',
@@ -568,15 +570,23 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
           <div
             style={{
               fontFamily: FONT,
-              fontSize: 60,
+              fontSize: 58,
               fontWeight: 900,
               background: warna,
               color: '#0B1A33',
-              padding: '18px 60px',
-              borderRadius: 60,
+              padding: '18px 44px',
+              borderRadius: 80,
+              boxShadow: '0 16px 44px rgba(0,0,0,0.18)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 18,
+              whiteSpace: 'nowrap',
             }}
           >
-            + FOLLOW
+            {a.kataFollow ? (
+              <span style={{fontWeight: 1000}}>{a.kataFollow}</span>
+            ) : null}
+            <span>+ FOLLOW</span>
           </div>
         </div>
       )}
@@ -633,7 +643,9 @@ const Scene: React.FC<{a: Adegan; nomor: number; warna: string; d: number; foto?
         </div>
       ) : null}
 
-      {a.video?.full ? null : <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />}
+      {a.video?.full ? null : showLast && a.tipe === 'penutup' && !a.kataFollow ? (
+        <Karaoke text={a.narasi} talkEnd={talkEnd} warna={warna} />
+      ) : null}
     </AbsoluteFill>
   );
 };
