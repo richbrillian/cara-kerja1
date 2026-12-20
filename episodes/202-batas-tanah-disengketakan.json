@@ -1,0 +1,56 @@
+{
+  "id": "202-batas-tanah-disengketakan",
+  "judul": "batas tanah geser",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "BATAS DIGESER?",
+      "narasi": "tanah sudah bersertifikat, tapi batasnya masih disengketakan tetangga. bisa dijual?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "BISA, TAPI...",
+      "narasi": "bisa, tapi pembeli biasanya menolak. sengketa batas sebaiknya diselesaikan dulu.",
+      "alur": ["🚫", "🗂️", "✅"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "LANGKAH PERTAMA?",
+      "narasi": "kalau tetangga geser patok, langkah pertama apa yang harus dilakukan?",
+      "alur": ["📦", "🗂️", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "URUTANNYA INI",
+      "narasi": "ukur ulang lewat bpn, libatkan desa, sepakati batas tertulis, baru ajukan.",
+      "alur": ["✅", "🗂️", "💬"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek dulu"
+    }
+  ]
+}
