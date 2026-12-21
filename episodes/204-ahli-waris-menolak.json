@@ -1,0 +1,56 @@
+{
+  "id": "204-ahli-waris-menolak",
+  "judul": "ahli waris menolak",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "ADA YANG MENOLAK?",
+      "narasi": "salah satu ahli waris nggak mau tanda tangan, tanah warisan tetap bisa dibalik nama?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "LEWAT PENGADILAN",
+      "narasi": "bisa. ajukan penetapan ahli waris ke pengadilan, nanti bpn ikut putusan itu.",
+      "alur": ["🚫", "⚖️", "✅"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "SIAPKAN APA?",
+      "narasi": "kalau mau lewat pengadilan, apa saja yang harus disiapkan?",
+      "alur": ["📦", "🗂️", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "SIAPKAN INI",
+      "narasi": "siapkan data ahli waris, bukti sudah dimusyawarahkan, lalu ajukan penetapan ke pengadilan.",
+      "alur": ["✅", "🗂️", "💬"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "catat dulu"
+    }
+  ]
+}
