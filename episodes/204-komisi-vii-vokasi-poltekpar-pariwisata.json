@@ -1,0 +1,95 @@
+{
+ "id": "204-komisi-vii-vokasi-poltekpar-pariwisata",
+ "judul": "Komisi VII Dorong Vokasi Poltekpar Dukung Pariwisata",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1E88E5",
+ "musik": "ceria",
+ "judulThumb": "POLTEKPAR PARIWISATA",
+ "gaya": "rapat",
+ "foto": [
+  "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg",
+  "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg",
+  "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg",
+  "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg",
+  "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🎯",
+   "judul": "Vokasi Pariwisata",
+   "narasi": "Komisi VII DPR mendorong penguatan pendidikan vokasi di Politeknik Pariwisata Medan untuk mendukung pariwisata Sumatera Utara.",
+   "inti": [
+    "Komisi VII DPR",
+    "Politeknik Pariwisata Medan"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg"
+   ],
+   "audio": "audio/204-komisi-vii-vokasi-poltekpar-pariwisata/0-22757c2b.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🧑‍🏫",
+   "judul": "SDM Pariwisata",
+   "narasi": "Ketua Tim Kunjungan Spesifik Tifatul Sembiring mengatakan kemajuan pariwisata harus diiringi pengembangan sumber daya manusia melalui pendidikan vokasi.",
+   "inti": [
+    "Tifatul Sembiring",
+    "sumber daya manusia"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg"
+   ],
+   "audio": "audio/204-komisi-vii-vokasi-poltekpar-pariwisata/1-ecba70af.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📍",
+   "judul": "Potensi Wisata",
+   "narasi": "Sumatera Utara punya destinasi potensial seperti Danau Toba, Bukit Lawang, Tangkahan, Berastagi, dan Pantai Cermin.",
+   "inti": [
+    "Danau Toba",
+    "Bukit Lawang"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg"
+   ],
+   "audio": "audio/204-komisi-vii-vokasi-poltekpar-pariwisata/2-e1ba21ee.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "💻",
+   "judul": "Digital Tourism",
+   "narasi": "Ia mengimbau Poltekpar membangun wawasan digital tourism agar promosi lebih luas dan wisatawan mudah mendapat informasi.",
+   "inti": [
+    "wawasan digital tourism",
+    "promosi luas"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg"
+   ],
+   "audio": "audio/204-komisi-vii-vokasi-poltekpar-pariwisata/3-ac985538.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🤝",
+   "judul": "Kolaborasi",
+   "narasi": "Pengembangan pendidikan vokasi butuh kolaborasi pemerintah, kementerian, dan media.",
+   "inti": [
+    "kolaborasi",
+    "pemerintah dan media"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/204-komisi-vii-vokasi-poltekpar-pariwisata-0-tifatul-sembiring.jpg"
+   ],
+   "audio": "audio/204-komisi-vii-vokasi-poltekpar-pariwisata/4-ca3a02cf.mp3"
+  }
+ ]
+}
