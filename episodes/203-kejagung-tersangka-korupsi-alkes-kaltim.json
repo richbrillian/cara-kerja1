@@ -1,0 +1,111 @@
+{
+ "id": "203-kejagung-tersangka-korupsi-alkes-kaltim",
+ "judul": "Kejagung Tetapkan Tersangka Alkes Kaltim",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "KEJAGUNG TERSANGKA ALKES",
+ "gaya": "podium",
+ "foto": [
+  "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg",
+  "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg",
+  "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg",
+  "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg",
+  "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg",
+  "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "⚖️",
+   "judul": "Tersangka Alkes Kaltim",
+   "narasi": "Kejaksaan Agung tetapkan HMSD, adik Gubernur Kalimantan Timur Rudy Mas'ud, sebagai tersangka dugaan korupsi pengadaan alat kesehatan.",
+   "inti": [
+    "HMSD tersangka",
+    "Alkes Kaltim"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+   ],
+   "audio": "audio/203-kejagung-tersangka-korupsi-alkes-kaltim/0-c1e93959.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔍",
+   "judul": "10 Saksi Dikaji",
+   "narasi": "Penyidikan diperkuat dengan pemeriksaan 10 orang saksi dan penggeledahan empat lokasi.",
+   "inti": [
+    "10 saksi",
+    "4 lokasi"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+   ],
+   "audio": "audio/203-kejagung-tersangka-korupsi-alkes-kaltim/1-717cfe67.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📁",
+   "judul": "Bukti Disita",
+   "narasi": "Puluhan dokumen dan barang bukti elektronik disita dalam kasus pengadaan alat kesehatan.",
+   "inti": [
+    "Puluhan dokumen",
+    "Bukti elektronik"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+   ],
+   "audio": "audio/203-kejagung-tersangka-korupsi-alkes-kaltim/2-08a3fee3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📋",
+   "judul": "Tender Diatur",
+   "narasi": "Dugaan pengaturan tender melibatkan perubahan metode pengadaan dan spesifikasi teknis barang.",
+   "inti": [
+    "Metode pengadaan",
+    "Spesifikasi teknis"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+   ],
+   "audio": "audio/203-kejagung-tersangka-korupsi-alkes-kaltim/3-74e069fd.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Fidusia Disiapkan",
+   "narasi": "Kementerian Hukum menyiapkan peralihan layanan jaminan fidusia untuk mendukung efisiensi administrasi.",
+   "inti": [
+    "Kementerian Hukum",
+    "Layanan fidusia"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+   ],
+   "audio": "audio/203-kejagung-tersangka-korupsi-alkes-kaltim/4-d11a6425.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Simak Prosesnya",
+   "narasi": "Penyidikan dugaan korupsi pengadaan alat kesehatan di Kalimantan Timur terus berjalan.",
+   "inti": [
+    "Penyidikan berlanjut",
+    "Kaltim"
+   ],
+   "sumber": "ANTARA · 21 Desember 2026",
+   "fotoBesar": [
+    "foto/203-kejagung-tersangka-korupsi-alkes-kaltim-0-rudy-mas-ud.jpg"
+   ],
+   "audio": "audio/203-kejagung-tersangka-korupsi-alkes-kaltim/5-201209a9.mp3"
+  }
+ ]
+}
