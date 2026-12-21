@@ -1,0 +1,56 @@
+{
+  "id": "203-akta-kematian-hilang",
+  "judul": "akta kematian hilang",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "AKTA HILANG?",
+      "narasi": "akta kematian orang tua hilang, tanah warisan masih bisa dibalik nama?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "TETAP BISA",
+      "narasi": "tetap bisa. minta akta kematian baru di dukcapil, bawa pengantar desa dan dua saksi.",
+      "alur": ["🚫", "🗂️", "✅"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "BERKAS APA?",
+      "narasi": "berkas apa saja yang perlu disiapkan buat balik nama warisnya?",
+      "alur": ["📦", "🗂️", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "SIAPKAN INI",
+      "narasi": "siapkan sertifikat, kk, ktp ahli waris, akta kematian baru, lalu daftar di bpn.",
+      "alur": ["✅", "🗂️", "💬"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek dulu"
+    }
+  ]
+}
