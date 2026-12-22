@@ -1,0 +1,97 @@
+{
+ "id": "205-yaqut-cholil-sidang-putusan-kuota-haji",
+ "judul": "Yaqut Cholil Dapat Putusan Kasus Kuota Haji",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "YAQUT PUTUSAN HAJI",
+ "gaya": "rapat",
+ "foto": [
+  "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg",
+  "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg",
+  "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg",
+  "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg",
+  "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "⚖️",
+   "judul": "Putusan Haji",
+   "narasi": "Yaqut Cholil Qoumas menjalani sidang putusan kasus dugaan korupsi kuota haji di PN Jakpus.",
+   "inti": [
+    "Yaqut Cholil",
+    "sidang putusan"
+   ],
+   "sumber": "ANTARA · 22 Desember 2026",
+   "fotoBesar": [
+    "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg"
+   ],
+   "audio": "audio/205-yaqut-cholil-sidang-putusan-kuota-haji/0-5fe77614.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📋",
+   "judul": "Empat Terdakwa",
+   "narasi": "Putusan juga dibacakan untuk Ishfah Abidal Aziz, Ismail Adham, dan Asrul Aziz Taba dalam sidang yang sama.",
+   "inti": [
+    "Ishfah Abidal",
+    "Ismail Adham",
+    "Asrul Aziz"
+   ],
+   "sumber": "ANTARA · 22 Desember 2026",
+   "fotoBesar": [
+    "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg"
+   ],
+   "audio": "audio/205-yaqut-cholil-sidang-putusan-kuota-haji/1-56147580.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💰",
+   "judul": "Tuntutan Hukum",
+   "narasi": "Yaqut dituntut 7 tahun 6 bulan penjara dan denda Rp300 juta; denda tak dibayar diganti 100 hari penjara.",
+   "inti": [
+    "7 tahun 6 bulan",
+    "Rp300 juta",
+    "100 hari"
+   ],
+   "sumber": "ANTARA · 22 Desember 2026",
+   "fotoBesar": [
+    "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg"
+   ],
+   "audio": "audio/205-yaqut-cholil-sidang-putusan-kuota-haji/2-eb3839d3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Kerugian Negara",
+   "narasi": "Yaqut didakwa merugikan keuangan negara Rp622,09 miliar lewat kuota haji khusus tambahan 2024 sebesar 50 persen tanpa kajian teknis.",
+   "inti": [
+    "Rp622,09 miliar",
+    "50 persen"
+   ],
+   "sumber": "ANTARA · 22 Desember 2026",
+   "fotoBesar": [
+    "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg"
+   ],
+   "audio": "audio/205-yaqut-cholil-sidang-putusan-kuota-haji/3-2681a814.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Nanti Hasil",
+   "narasi": "Bagaimana putusan ini memengaruhi perkara kuota haji dan proses hukum lainnya? Pantau terus perkembangan sidangnya.",
+   "inti": [
+    "Pantau sidang",
+    "putusan"
+   ],
+   "sumber": "ANTARA · 22 Desember 2026",
+   "fotoBesar": [
+    "foto/205-yaqut-cholil-sidang-putusan-kuota-haji-3-yaqut-cholil-qoumas.jpg"
+   ],
+   "audio": "audio/205-yaqut-cholil-sidang-putusan-kuota-haji/4-26aa3d09.mp3"
+  }
+ ]
+}

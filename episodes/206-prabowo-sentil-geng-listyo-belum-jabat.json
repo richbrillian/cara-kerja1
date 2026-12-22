@@ -1,0 +1,116 @@
+{
+ "id": "206-prabowo-sentil-geng-listyo-belum-jabat",
+ "judul": "Prabowo Sentil Geng Listyo: Belum Jabat, Mau Turunin Saya",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "energik",
+ "judulThumb": "PRABOWO SENTIL LISTYO",
+ "gaya": "podium",
+ "foto": [
+  "foto/206-prabowo-sentil-geng-listyo-belum-jabat-0-prabowo-subianto.jpg",
+  "foto/206-prabowo-sentil-geng-listyo-belum-jabat-1-prabowo-subianto.jpg",
+  "foto/206-prabowo-sentil-geng-listyo-belum-jabat-3-listyo-sigit-prabowo.jpg",
+  "foto/206-prabowo-sentil-geng-listyo-belum-jabat-3-listyo-sigit-prabowo.jpg",
+  "foto/206-prabowo-sentil-geng-listyo-belum-jabat-4-prabowo-subianto.jpg",
+  "foto/206-prabowo-sentil-geng-listyo-belum-jabat-5-listyo-sigit-prabowo.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🎤",
+   "judul": "Kaget Prabowo",
+   "narasi": "Prabowo Subianto mengaku kaget: Listyo Sigit Prabowo ingin menurunkannya sebelum resmi menjabat sebagai presiden.",
+   "inti": [
+    "Prabowo kaget",
+    "Listyo turunkan",
+    "Belum jabat"
+   ],
+   "sumber": "CNN Indonesia · 22 Des 2026",
+   "fotoBesar": [
+    "foto/206-prabowo-sentil-geng-listyo-belum-jabat-0-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/206-prabowo-sentil-geng-listyo-belum-jabat/0-c833e0cd.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Situasi Kejagung",
+   "narasi": "Keterangan itu disampaikan di Kejaksaan Agung pada acara penyerahan denda hasil penertiban kawasan hutan oleh Satgas PKH, Selasa 22 Desember 2026.",
+   "inti": [
+    "Kejagung",
+    "Satgas PKH",
+    "Denda hutan"
+   ],
+   "sumber": "CNN Indonesia · 22 Des 2026",
+   "fotoBesar": [
+    "foto/206-prabowo-sentil-geng-listyo-belum-jabat-1-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/206-prabowo-sentil-geng-listyo-belum-jabat/1-653bd3d3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "👮",
+   "judul": "Sepuluh Tersangka",
+   "narasi": "Bareskrim Polri menetapkan sepuluh anggota polisi sebagai tersangka kasus dugaan tindak pidana makar, pengembangan kasus penyadapan ilegal kepada Prabowo.",
+   "inti": [
+    "Bareskrim",
+    "Sepuluh tersangka",
+    "Makar"
+   ],
+   "sumber": "CNN Indonesia · 22 Des 2026",
+   "fotoBesar": [
+    "foto/206-prabowo-sentil-geng-listyo-belum-jabat-3-listyo-sigit-prabowo.jpg"
+   ],
+   "audio": "audio/206-prabowo-sentil-geng-listyo-belum-jabat/2-f0e3f4c3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📋",
+   "judul": "Empat Nama",
+   "narasi": "Empat tersangka meliputi eks Kapolri Listyo Sigit Prabowo, Irjen Slamet Uliandi, Irjen Ahrie Sonta Nasution, dan Irjen Eko Hadi Santoso.",
+   "inti": [
+    "Listyo Sigit",
+    "Slamet Uliandi",
+    "Ahrie Sonta"
+   ],
+   "sumber": "CNN Indonesia · 22 Des 2026",
+   "fotoBesar": [
+    "foto/206-prabowo-sentil-geng-listyo-belum-jabat-3-listyo-sigit-prabowo.jpg"
+   ],
+   "audio": "audio/206-prabowo-sentil-geng-listyo-belum-jabat/3-6dfa0f88.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "Terima Kasih",
+   "narasi": "Prabowo mengucapkan terima kasih kepada Kapolri Jenderal Suyudi Ario Seto yang mengusut kasus penyadapan hingga makar, dan menegaskan tidak ada perasaan negatif kepada Listyo.",
+   "inti": [
+    "Suyudi Ario",
+    "Usut kasus",
+    "Tanpa dendam"
+   ],
+   "sumber": "CNN Indonesia · 22 Des 2026",
+   "fotoBesar": [
+    "foto/206-prabowo-sentil-geng-listyo-belum-jabat-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/206-prabowo-sentil-geng-listyo-belum-jabat/4-2a8407ec.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Tanya Penonton",
+   "narasi": "Menurut Anda, bagaimana seharusnya sikap seorang calon pimpinan polisi sebelum menjabat jabatan?",
+   "inti": [
+    "Sikap polisi",
+    "Sebelum jabat"
+   ],
+   "sumber": "CNN Indonesia · 22 Des 2026",
+   "fotoBesar": [
+    "foto/206-prabowo-sentil-geng-listyo-belum-jabat-5-listyo-sigit-prabowo.jpg"
+   ],
+   "audio": "audio/206-prabowo-sentil-geng-listyo-belum-jabat/5-7c8d8145.mp3"
+  }
+ ]
+}
