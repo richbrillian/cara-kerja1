@@ -1,0 +1,73 @@
+{
+  "id": "205-girik-jadi-sertifikat",
+  "judul": "girik jadi sertifikat",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "GIRIK BISA JADI SHM?",
+      "narasi": "tanah girik atau letter c bisa dijadikan sertifikat?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "BISA, DAFTAR KE BPN",
+      "narasi": "bisa. daftar ke bpn lewat pendaftaran tanah sistematis lengkap, bawa bukti penguasaan.",
+      "alur": [
+        "🚫",
+        "🗂️",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "BUKTI APA?",
+      "narasi": "kalau cuma ada girik, berkas apa yang harus disiapkan?",
+      "alur": [
+        "📦",
+        "🗂️",
+        "📝"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "SIAPKAN INI",
+      "narasi": "siapkan girik asli, ktp, kk, peta bidang, dan surat pernyataan penguasaan.",
+      "alur": [
+        "✅",
+        "🗂️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "catat dulu"
+    }
+  ]
+}
