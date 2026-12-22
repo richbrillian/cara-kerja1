@@ -1,0 +1,73 @@
+{
+  "id": "206-sertifikat-orang-tua-meninggal",
+  "judul": "sertifikat orang tua meninggal",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "ORANG TUA SUDAH MENINGGAL?",
+      "narasi": "sertifikat tanah masih atas nama orang tua yang sudah meninggal, bisa dijual?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "BALIK NAMA DULU",
+      "narasi": "bisa. balik nama ke ahli waris dulu di bpn, baru bisa jual.",
+      "alur": [
+        "🚫",
+        "🗂️",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "BERKAS APA?",
+      "narasi": "berkas apa yang harus disiapkan untuk balik nama waris?",
+      "alur": [
+        "📦",
+        "🗂️",
+        "📝"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "SIAPKAN INI",
+      "narasi": "siapkan akta kematian, kk, akta waris, dan sertifikat aslinya.",
+      "alur": [
+        "✅",
+        "🗂️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "catat dulu"
+    }
+  ]
+}
