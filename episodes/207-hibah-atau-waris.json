@@ -1,0 +1,56 @@
+{
+  "id": "207-hibah-atau-waris",
+  "judul": "hibah atau waris lebih murah",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "HIBAH ATAU WARIS?",
+      "narasi": "hibah atau waris, mana yang lebih murah biayanya?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "💰",
+      "judul": "WARIS LEBIH MURAH",
+      "narasi": "waris lebih murah. biaya pengurusannya nol kalau diajukan enam bulan setelah meninggal.",
+      "alur": ["💰", "📄", "✅"],
+      "pembicara": true,
+      "peran": "cowo",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "KALAU MASIH HIDUP?",
+      "narasi": "kalau orang tuanya masih hidup, tetap bisa pakai hibah?",
+      "alur": ["📦", "🤔", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "PAKAI HIBAH",
+      "narasi": "bisa. hibah pakai akta, bphtb nya ikut kebijakan daerah.",
+      "alur": ["✅", "📝", "💬"],
+      "pembicara": true,
+      "peran": "cowo",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "catat dulu"
+    }
+  ]
+}
