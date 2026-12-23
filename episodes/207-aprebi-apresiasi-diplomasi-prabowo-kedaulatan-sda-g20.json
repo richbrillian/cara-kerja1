@@ -1,0 +1,100 @@
+{
+ "id": "207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20",
+ "judul": "Aprebi Apresiasi Diplomasi Prabowo di KTT G20",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "APREBII APRESIASI PRABOWO",
+ "gaya": "podium",
+ "foto": [
+  "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg",
+  "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg",
+  "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg",
+  "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg",
+  "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🌍",
+   "judul": "KTT G20 Miami",
+   "narasi": "KTT G20 di Miami menghasilkan Deklarasi Doral. Aprebi mengapresiasi diplomasi Prabowo Subianto soal kedaulatan sumber daya alam.",
+   "inti": [
+    "Deklarasi Doral",
+    "Kedaulatan SDA",
+    "KTT G20"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20/0-32674142.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📄",
+   "judul": "Deklarasi Doral",
+   "narasi": "Deklarasi Doral memperkuat posisi Indonesia mengembangkan potensi biomassa. Tujuannya mendukung ketahanan energi dan pertumbuhan ekonomi nasional.",
+   "inti": [
+    "Deklarasi Doral",
+    "Potensi biomassa",
+    "Ketahanan energi"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20/1-92ee1242.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🗣️",
+   "judul": "Dikki Akhmar Bicara",
+   "narasi": "Sekretaris Jenderal Aprebi Dikki Akhmar mengatakan Indonesia berhak mengelola dan memanfaatkan kekayaan alam bagi kepentingan masyarakat.",
+   "inti": [
+    "Dikki Akhmar",
+    "Hak berdaulat",
+    "Kekayaan alam"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20/2-8458c658.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚡",
+   "judul": "Energi Tak Seragam",
+   "narasi": "Dikki menilai setiap negara punya geografi, potensi SDA, pembangunan dan kebutuhan energi berbeda. Kebijakan energi tidak bisa diseragamkan.",
+   "inti": [
+    "Kebijakan energi",
+    "Negara berbeda",
+    "SDA"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20/3-b1a5c552.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🤝",
+   "judul": "Diplomasi G20",
+   "narasi": "Aprebi menilai penegasan hak berdaulat negara dalam menentukan bauran energinya capaian penting. Bagaimana tanggapan publik atas diplomasi itu?",
+   "inti": [
+    "Capaian penting",
+    "Bauran energi",
+    "Tanggapan publik"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/207-aprebi-apresiasi-diplomasi-prabowo-kedaulatan-sda-g20/4-296376a5.mp3"
+  }
+ ]
+}
