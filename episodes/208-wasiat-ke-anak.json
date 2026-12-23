@@ -1,0 +1,72 @@
+{
+  "id": "208-wasiat-ke-anak",
+  "judul": "wasiat tanah ke anak",
+  "kecepatan": "-10%",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "WASIAT TANAH SAH?",
+      "narasi": "wasiat tanah ke anak, sah apa tidak?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📜",
+      "judul": "SAH, LEWAT NOTARIS",
+      "narasi": "sah, tapi wasiatnya harus dibuat di akta notaris. tulisan tangan sendiri harus dititipkan ke notaris.",
+      "alur": [
+        "📜",
+        "🖊️",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cowo",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "BISA DIBAGI TIDAK RATA?",
+      "narasi": "kalau anaknya lebih dari satu, boleh dibagi tidak rata?",
+      "alur": [
+        "📦",
+        "🤔",
+        "📝"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "kecepatan": "-10%",
+      "suara": "id-ID-GadisNeural"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "ADA BATASNYA",
+      "narasi": "boleh, asal bagian anak lain tidak kurang dari bagian yang dijamin undang-undang.",
+      "alur": [
+        "✅",
+        "📜",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowo",
+      "kecepatan": "-10%",
+      "suara": "id-ID-ArdiNeural",
+      "kataFollow": "catat dulu"
+    }
+  ]
+}
