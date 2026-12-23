@@ -1,0 +1,95 @@
+{
+ "id": "208-hendri-prabowo-g20-kepercayaan",
+ "judul": "Prabowo di G20, Hendri: Upaya Perbaiki Kepercayaan",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F8A",
+ "musik": "tenang",
+ "judulThumb": "PRABOWO G20 KEPERCAYAAN",
+ "gaya": "podium",
+ "foto": [
+  "foto/208-hendri-prabowo-g20-kepercayaan-0-prabowo-subianto.jpg",
+  "foto/208-hendri-prabowo-g20-kepercayaan-2-hendri-satrio.jpg",
+  "foto/208-hendri-prabowo-g20-kepercayaan-2-hendri-satrio.jpg",
+  "foto/208-hendri-prabowo-g20-kepercayaan-3-prabowo-subianto.jpg",
+  "foto/208-hendri-prabowo-g20-kepercayaan-4-prabowo-subianto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🌍",
+   "judul": "G20 Miami",
+   "narasi": "Prabowo Subianto hadir di KTT G20 di Miami pada 14–15 Desember 2026. Pendiri KedaiKOPI, Hendri Satrio, menilai kehadiran itu upaya memperbaiki kepercayaan dunia internasional terhadap Indonesia.",
+   "inti": [
+    "Prabowo G20",
+    "Kepercayaan dunia"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/208-hendri-prabowo-g20-kepercayaan-0-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/208-hendri-prabowo-g20-kepercayaan/0-e9969499.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📹",
+   "judul": "Video dan Diskusi",
+   "narasi": "Hendri mengatakan penyelenggara acara mendokumentasikan kegiatan selama KTT. Namun, potongan video dari pembuat konten di media sosial memunculkan diskusi yang dinilai tidak menguntungkan Indonesia.",
+   "inti": [
+    "Video media sosial",
+    "Diskusi tidak menguntungkan"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/208-hendri-prabowo-g20-kepercayaan-2-hendri-satrio.jpg"
+   ],
+   "audio": "audio/208-hendri-prabowo-g20-kepercayaan/1-7f5d6f48.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "Ekonomi dan Hukum",
+   "narasi": "Menurut Hendri, membangun kepercayaan mencakup ekonomi, penegakan hukum, dan komunikasi pemerintah. Ia menilai Badan Komunikasi Pemerintah punya tugas menjelaskan kebijakan dan program pembangunan.",
+   "inti": [
+    "Ekonomi dan hukum",
+    "Tugas Bakom"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/208-hendri-prabowo-g20-kepercayaan-2-hendri-satrio.jpg"
+   ],
+   "audio": "audio/208-hendri-prabowo-g20-kepercayaan/2-00163b77.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🗣️",
+   "judul": "Perbandingan Gaya",
+   "narasi": "Hendri membandingkan gaya komunikasi Prabowo dengan para pemimpin Indonesia dalam 10 tahun sebelumnya. Menurut dia, pemimpin-pemimpin itu lebih banyak hadir di tengah masyarakat.",
+   "inti": [
+    "Perbandingan 10 tahun",
+    "Hadir di masyarakat"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/208-hendri-prabowo-g20-kepercayaan-3-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/208-hendri-prabowo-g20-kepercayaan/3-eb40a011.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Tanya Penonton",
+   "narasi": "Bagaimana penilaian Anda terhadap kehadiran Prabowo di G20 dan upaya memperbaiki kepercayaan Indonesia di kancah internasional?",
+   "inti": [
+    "Penilaian publik",
+    "Kepercayaan internasional"
+   ],
+   "sumber": "ANTARA · 23 Desember 2026",
+   "fotoBesar": [
+    "foto/208-hendri-prabowo-g20-kepercayaan-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/208-hendri-prabowo-g20-kepercayaan/4-3a20520f.mp3"
+  }
+ ]
+}
