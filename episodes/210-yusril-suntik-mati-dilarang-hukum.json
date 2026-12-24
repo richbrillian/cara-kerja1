@@ -1,0 +1,111 @@
+{
+ "id": "210-yusril-suntik-mati-dilarang-hukum",
+ "judul": "Yusril: Suntik Mati Dilarang Hukum",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4B7A",
+ "musik": "tenang",
+ "judulThumb": "YUSRIL: SUNTIK MATI DILARANG",
+ "gaya": "podium",
+ "foto": [
+  "foto/210-yusril-suntik-mati-dilarang-hukum-0-yusril-ihza-mahendra.jpg",
+  "foto/210-yusril-suntik-mati-dilarang-hukum-1-yusril-ihza-mahendra.jpg",
+  "foto/210-yusril-suntik-mati-dilarang-hukum-2-yusril-ihza-mahendra.jpg",
+  "foto/210-yusril-suntik-mati-dilarang-hukum-5-yusril-ihza-mahendra.jpg",
+  "foto/210-yusril-suntik-mati-dilarang-hukum-0-yusril-ihza-mahendra.jpg",
+  "foto/210-yusril-suntik-mati-dilarang-hukum-5-yusril-ihza-mahendra.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "⚖️",
+   "judul": "Suntik mati dilarang",
+   "narasi": "Yusril Ihza Mahendra tegaskan suntik mati atas permintaan sendiri dilarang hukum Indonesia.",
+   "inti": [
+    "Yusril tegaskan",
+    "suntik mati dilarang"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/210-yusril-suntik-mati-dilarang-hukum-0-yusril-ihza-mahendra.jpg"
+   ],
+   "audio": "audio/210-yusril-suntik-mati-dilarang-hukum/0-0052da50.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📜",
+   "judul": "Dasar hukum",
+   "narasi": "Ia sebut hukum pidana melarang tindakan euthanasia melalui Pasal 344 KUHP lama dan Pasal 461 KUHP Nasional.",
+   "inti": [
+    "Pasal 344 KUHP lama",
+    "Pasal 461 KUHP Nasional"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/210-yusril-suntik-mati-dilarang-hukum-1-yusril-ihza-mahendra.jpg"
+   ],
+   "audio": "audio/210-yusril-suntik-mati-dilarang-hukum/1-1e470f8d.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🕌",
+   "judul": "Ajaran agama",
+   "narasi": "Dalam ajaran Islam, kata Yusril, mengakhiri hidup atas kehendak sendiri dilarang apa pun alasannya.",
+   "inti": [
+    "Ajaran Islam melarang",
+    "hak hidup dan mati"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/210-yusril-suntik-mati-dilarang-hukum-2-yusril-ihza-mahendra.jpg"
+   ],
+   "audio": "audio/210-yusril-suntik-mati-dilarang-hukum/2-5590e6a4.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Tiga warga Batam",
+   "narasi": "Pemberitaan menyebut Amri, Suhartini, dan Sugiono mengajukan permohonan euthanasia ke Pengadilan Negeri Batam.",
+   "inti": [
+    "Amri Suhartini Sugiono",
+    "Pengadilan Batam"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/210-yusril-suntik-mati-dilarang-hukum-5-yusril-ihza-mahendra.jpg"
+   ],
+   "audio": "audio/210-yusril-suntik-mati-dilarang-hukum/3-6a403cfa.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💼",
+   "judul": "Kesulitan ekonomi",
+   "narasi": "Permohonan itu dikaitkan dengan kesulitan ekonomi dan ancaman penggusuran tempat tinggal oleh Badan Pengusahaan Batam.",
+   "inti": [
+    "Kesulitan ekonomi",
+    "ancaman penggusuran"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/210-yusril-suntik-mati-dilarang-hukum-0-yusril-ihza-mahendra.jpg"
+   ],
+   "audio": "audio/210-yusril-suntik-mati-dilarang-hukum/4-67076b9e.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Kepastian hukum",
+   "narasi": "Bagaimana pengadilan menilai permohonan itu? Yusril menyatakan kemungkinan pengabulannya sangat kecil.",
+   "inti": [
+    "Kemungkinan sangat kecil",
+    "pengadilan menilai"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/210-yusril-suntik-mati-dilarang-hukum-5-yusril-ihza-mahendra.jpg"
+   ],
+   "audio": "audio/210-yusril-suntik-mati-dilarang-hukum/5-032f839d.mp3"
+  }
+ ]
+}
