@@ -1,0 +1,73 @@
+{
+  "id": "210-jual-beli-bawah-tangan",
+  "judul": "jual beli tanah bawah tangan",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "JUAL BELI TANPA PPAT?",
+      "narasi": "jual beli tanah cuma pakai kwitansi, aman atau tidak?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "TIDAK SAH",
+      "narasi": "tidak aman. jual beli tanah harus lewat akta ppat.",
+      "alur": [
+        "📄",
+        "❌",
+        "🏛️"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "RISIKONYA APA?",
+      "narasi": "kalau cuma pakai kwitansi, apa risikonya buat pembeli?",
+      "alur": [
+        "📦",
+        "🤔",
+        "📝"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "PAKAI PPAT",
+      "narasi": "sertifikat tidak bisa balik nama, dan penjual bisa jual lagi.",
+      "alur": [
+        "✅",
+        "📝",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "simpan dulu"
+    }
+  ]
+}
