@@ -1,0 +1,111 @@
+{
+ "id": "209-merger-pgn-pertagas-manfaat-rakyat",
+ "judul": "Rivqy: Merger PGN-Pertagas Harus Bermanfaat Rakyat",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "MERGER PGN PERTAGAS",
+ "gaya": "rapat",
+ "foto": [
+  "foto/209-merger-pgn-pertagas-manfaat-rakyat-0-rivqy-abdul-halim.jpg",
+  "foto/209-merger-pgn-pertagas-manfaat-rakyat-1-rivqy-abdul-halim.jpg",
+  "foto/209-merger-pgn-pertagas-manfaat-rakyat-2-rivqy-abdul-halim.jpg",
+  "foto/209-merger-pgn-pertagas-manfaat-rakyat-3-rivqy-abdul-halim.jpg",
+  "foto/209-merger-pgn-pertagas-manfaat-rakyat-4-rivqy-abdul-halim.jpg",
+  "foto/209-merger-pgn-pertagas-manfaat-rakyat-5-rivqy-abdul-halim.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🔍",
+   "judul": "Merger Gas",
+   "narasi": "Anggota DPR menilai merger PGN dan Pertagas harus bermanfaat bagi rakyat.",
+   "inti": [
+    "Merger PGN Pertagas",
+    "Manfaat rakyat"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/209-merger-pgn-pertagas-manfaat-rakyat-0-rivqy-abdul-halim.jpg"
+   ],
+   "audio": "audio/209-merger-pgn-pertagas-manfaat-rakyat/0-0ad5a954.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💡",
+   "judul": "Ukuran Keberhasilan",
+   "narasi": "Rivqy Abdul Halim mengatakan keberhasilan bukan sekadar memangkas jumlah perusahaan.",
+   "inti": [
+    "Gas lebih terjangkau",
+    "Pasokan lebih pasti"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/209-merger-pgn-pertagas-manfaat-rakyat-1-rivqy-abdul-halim.jpg"
+   ],
+   "audio": "audio/209-merger-pgn-pertagas-manfaat-rakyat/1-96f86bad.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "📋",
+   "judul": "Minta BP BUMN",
+   "narasi": "Ia meminta BP BUMN menyerahkan kajian kelayakan, valuasi, penilaian independen, dan potensi benturan kepentingan.",
+   "inti": [
+    "Kajian BP BUMN",
+    "Laporan ke DPR"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/209-merger-pgn-pertagas-manfaat-rakyat-2-rivqy-abdul-halim.jpg"
+   ],
+   "audio": "audio/209-merger-pgn-pertagas-manfaat-rakyat/2-f3a37b64.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📊",
+   "judul": "Saham Pertagas",
+   "narasi": "Sekitar 51 persen saham Pertagas dimiliki PGN, dan 43 persen lainnya dimiliki pihak di luar PT Pertamina (Persero).",
+   "inti": [
+    "51 persen PGN",
+    "43 persen luar"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/209-merger-pgn-pertagas-manfaat-rakyat-3-rivqy-abdul-halim.jpg"
+   ],
+   "audio": "audio/209-merger-pgn-pertagas-manfaat-rakyat/3-ae5467b3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🛢️",
+   "judul": "Jaringan Pipa",
+   "narasi": "Pertagas dinilai layak jadi induk usaha gas nasional bila 100 persen sahamnya kembali dikuasai negara.",
+   "inti": [
+    "100 persen negara",
+    "Induk gas nasional"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/209-merger-pgn-pertagas-manfaat-rakyat-4-rivqy-abdul-halim.jpg"
+   ],
+   "audio": "audio/209-merger-pgn-pertagas-manfaat-rakyat/4-ae43e894.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Tanya Publik",
+   "narasi": "Pertagas mengelola sekitar 2.990 kilometer jaringan pipa transmisi gas bumi. Apakah merger ini benar-benar menguntungkan rakyat?",
+   "inti": [
+    "2.990 kilometer",
+    "Tanya publik"
+   ],
+   "sumber": "ANTARA · 24 Desember 2026",
+   "fotoBesar": [
+    "foto/209-merger-pgn-pertagas-manfaat-rakyat-5-rivqy-abdul-halim.jpg"
+   ],
+   "audio": "audio/209-merger-pgn-pertagas-manfaat-rakyat/5-723eda98.mp3"
+  }
+ ]
+}
