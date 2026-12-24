@@ -1,0 +1,56 @@
+{
+  "id": "209-jual-waris-tanpa-balik-nama",
+  "judul": "jual tanah warisan tanpa balik nama",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "LANGSUNG DIJUAL?",
+      "narasi": "tanah warisan mau langsung dijual, tanpa balik nama dulu?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "SEMUA HARUS SEPAKAT",
+      "narasi": "boleh dijual, tapi semua ahli waris harus sepakat dulu.",
+      "alur": ["🚫", "🤝", "✅"],
+      "pembicara": true,
+      "peran": "cowo",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "RISIKONYA APA?",
+      "narasi": "kalau langsung dijual tanpa balik nama, apa risikonya?",
+      "alur": ["📦", "🤔", "📝"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "BALIK NAMA DULU",
+      "narasi": "balik nama waris di bpn dulu, baru jual. biar tidak ada sengketa.",
+      "alur": ["✅", "🏠", "💬"],
+      "pembicara": true,
+      "peran": "cowo",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "catat dulu"
+    }
+  ]
+}
