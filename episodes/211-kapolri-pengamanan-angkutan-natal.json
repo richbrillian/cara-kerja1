@@ -1,0 +1,97 @@
+{
+ "id": "211-kapolri-pengamanan-angkutan-natal",
+ "judul": "Kapolri Jamin Pengamanan Angkutan Natal",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "KAPOLRI JAMIN ANGKUTAN NATAL",
+ "gaya": "rapat",
+ "foto": [
+  "foto/211-kapolri-pengamanan-angkutan-natal-0-suyudi-ario-seto.jpg",
+  "foto/211-kapolri-pengamanan-angkutan-natal-1-suyudi-ario-seto.jpg",
+  "foto/211-kapolri-pengamanan-angkutan-natal-2-rudianto-lallo.jpg",
+  "foto/211-kapolri-pengamanan-angkutan-natal-4-suyudi-ario-seto.jpg",
+  "foto/211-kapolri-pengamanan-angkutan-natal-4-suyudi-ario-seto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚗",
+   "judul": "Angkutan Natal",
+   "narasi": "Kapolri Jenderal Pol Suyudi Ario Seto memastikan arus penyeberangan Natal tetap aman dan lancar.",
+   "inti": [
+    "Kapolri jamin aman",
+    "Ketapang-Gilimanuk",
+    "Natal 2026/2027"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/211-kapolri-pengamanan-angkutan-natal-0-suyudi-ario-seto.jpg"
+   ],
+   "audio": "audio/211-kapolri-pengamanan-angkutan-natal/0-164b53f3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🛣️",
+   "judul": "Pengawasan Jalan",
+   "narasi": "Pengawasan langsung dilakukan bersama jajaran pemerintah selama periode angkutan Natal dan Tahun Baru 2026/2027.",
+   "inti": [
+    "Pengawasan langsung",
+    "Jajaran pemerintah"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/211-kapolri-pengamanan-angkutan-natal-1-suyudi-ario-seto.jpg"
+   ],
+   "audio": "audio/211-kapolri-pengamanan-angkutan-natal/1-ae69b256.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "👮",
+   "judul": "Akpol ke Polsek",
+   "narasi": "Legislatur Komisi III DPR RI Rudianto Lallo mendukung penempatan lulusan Akpol di Polsek untuk memperkuat pelayanan kepolisian.",
+   "inti": [
+    "Rudianto Lallo",
+    "Lulusan Akpol",
+    "Polsek"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/211-kapolri-pengamanan-angkutan-natal-2-rudianto-lallo.jpg"
+   ],
+   "audio": "audio/211-kapolri-pengamanan-angkutan-natal/2-33ebc4d5.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚖️",
+   "judul": "Rotasi Kejagung",
+   "narasi": "Kejaksaan Agung merotasi 30 pejabat, termasuk Kepala Kejati Jawa Timur, sebagai bagian dari agenda hukum.",
+   "inti": [
+    "30 pejabat",
+    "Rotasi Kejagung"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/211-kapolri-pengamanan-angkutan-natal-4-suyudi-ario-seto.jpg"
+   ],
+   "audio": "audio/211-kapolri-pengamanan-angkutan-natal/3-d011f072.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🎄",
+   "judul": "Natal Aman",
+   "narasi": "Dengan pengawasan dan rotasi pejabat, pemerintah menargetkan libur Natal berjalan aman dan lancar.",
+   "inti": [
+    "Libur Natal aman",
+    "Pengawasan berjalan"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/211-kapolri-pengamanan-angkutan-natal-4-suyudi-ario-seto.jpg"
+   ],
+   "audio": "audio/211-kapolri-pengamanan-angkutan-natal/4-bd6a33d9.mp3"
+  }
+ ]
+}
