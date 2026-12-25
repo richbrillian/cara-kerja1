@@ -1,0 +1,73 @@
+{
+  "id": "212-sertifikat-hilang",
+  "judul": "sertifikat tanah hilang",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "SERTIFIKAT HILANG, GIMANA?",
+      "narasi": "sertifikat tanah hilang, harus ganti baru atau gimana?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📄",
+      "judul": "AJUKAN PENGGANTI",
+      "narasi": "nggak perlu bikin baru. ajukan sertifikat pengganti ke kantor bpn setempat.",
+      "alur": [
+        "📄",
+        "🏛️",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📝",
+      "judul": "BERKAS APA AJA?",
+      "narasi": "berkas apa aja yang wajib dibawa?",
+      "alur": [
+        "📝",
+        "🤔",
+        "📁"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "BAWA BERKAS INI",
+      "narasi": "bawa surat kehilangan dari polisi, fotokopi sertifikat, ktp, lalu minta sertifikat pengganti.",
+      "alur": [
+        "✅",
+        "📄",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek dulu"
+    }
+  ]
+}
