@@ -1,0 +1,95 @@
+{
+ "id": "212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka",
+ "judul": "Fadli Zon Dorong Kerja Sama Permuseuman RI-Sri Lanka",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "FADLI ZON PERMUSEUMAN SRI LANKA",
+ "gaya": "podium",
+ "foto": [
+  "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-0-fadli-zon.jpg",
+  "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-1-fadli-zon.jpg",
+  "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-2-fadli-zon.jpg",
+  "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-3-fadli-zon.jpg",
+  "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-4-fadli-zon.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🏛️",
+   "judul": "Kunjungan Kolombo",
+   "narasi": "Menteri Kebudayaan RI Fadli Zon mengunjungi National Museum of Colombo pada Kamis 24 Desember 2026.",
+   "inti": [
+    "Fadli Zon",
+    "National Museum Colombo"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-0-fadli-zon.jpg"
+   ],
+   "audio": "audio/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka/0-4b4356b9.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📅",
+   "judul": "400 Tahun Syekh Yusuf",
+   "narasi": "Kunjungan itu bagian dari peringatan 400 tahun Syekh Yusuf Al-Makassari di Kolombo.",
+   "inti": [
+    "peringatan 400 tahun",
+    "Syekh Yusuf"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-1-fadli-zon.jpg"
+   ],
+   "audio": "audio/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka/1-bed91df8.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🧠",
+   "judul": "Museum sebagai Ruang Dialog",
+   "narasi": "Fadli mengatakan museum tidak hanya menyimpan dan merawat benda bersejarah, tetapi juga menjadi ruang pembelajaran, penelitian, dialog, dan diplomasi kebudayaan.",
+   "inti": [
+    "museum ruang belajar",
+    "diplomasi kebudayaan"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-2-fadli-zon.jpg"
+   ],
+   "audio": "audio/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka/2-9994d47b.mp3"
+  },
+  {
+   "tipe": "langkah",
+   "emoji": "🤝",
+   "judul": "Kolaborasi Lima Bidang",
+   "narasi": "Indonesia dan Sri Lanka bisa berkolaborasi dalam konservasi, penelitian sejarah dan arkeologi, digitalisasi arsip, peningkatan kapasitas SDM, dan pameran bersama.",
+   "inti": [
+    "konservasi koleksi",
+    "digitalisasi arsip"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-3-fadli-zon.jpg"
+   ],
+   "audio": "audio/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka/3-fd7a9884.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "🌏",
+   "judul": "Perkuat Persahabatan",
+   "narasi": "Kerja sama antar-lembaga permuseuman diharapkan memperkenalkan kekayaan sejarah dan tradisi kedua negara kepada masyarakat internasional.",
+   "inti": [
+    "kenalkan sejarah",
+    "perkuat persahabatan"
+   ],
+   "sumber": "ANTARA · 25 Desember 2026",
+   "fotoBesar": [
+    "foto/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka-4-fadli-zon.jpg"
+   ],
+   "audio": "audio/212-fadli-zon-kerja-sama-permuseuman-indonesia-sri-lanka/4-3eb5ae1a.mp3"
+  }
+ ]
+}
