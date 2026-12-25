@@ -1,0 +1,73 @@
+{
+  "id": "211-ajb-hilang",
+  "judul": "ajb hilang sebelum balik nama",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "AJB HILANG, GIMANA?",
+      "narasi": "ajb hilang sebelum balik nama, masih bisa diurus?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📁",
+      "judul": "MASIH BISA",
+      "narasi": "masih bisa. ajb aslinya tersimpan sebagai minuta akta di ppat.",
+      "alur": [
+        "📁",
+        "🏛️",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📝",
+      "judul": "SYARAT SALINAN",
+      "narasi": "terus syarat minta salinannya apa aja?",
+      "alur": [
+        "📝",
+        "🤔",
+        "📄"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "BAWA BERKAS INI",
+      "narasi": "bawa surat kehilangan dari polisi, kuitansi, dan keterangan saksi, lalu minta salinan ke ppat.",
+      "alur": [
+        "✅",
+        "📄",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek dulu"
+    }
+  ]
+}
