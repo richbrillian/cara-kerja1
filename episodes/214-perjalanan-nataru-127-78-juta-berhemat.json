@@ -1,0 +1,95 @@
+{
+ "id": "214-perjalanan-nataru-127-78-juta-berhemat",
+ "judul": "127,78 Juta Orang Diproyeksikan Berperjalanan Natal",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1E88E5",
+ "musik": "ceria",
+ "judulThumb": "127,78 JUTA PERJALANAN",
+ "gaya": "angka",
+ "foto": [
+  "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg",
+  "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg",
+  "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg",
+  "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg",
+  "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚌",
+   "judul": "127,78 Juta Orang",
+   "narasi": "127,78 juta orang diproyeksikan berperjalanan musim liburan ini, naik dari 119,5 juta tahun lalu.",
+   "inti": [
+    "127,78 juta orang",
+    "naik dari 119,5 juta"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/214-perjalanan-nataru-127-78-juta-berhemat/0-538806ac.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📈",
+   "judul": "Angka Naik 2,9 Persen",
+   "narasi": "Pada 18-24 Desember, penumpang angkutan umum mencapai 9,04 juta orang, naik 2,9 persen dibanding periode yang sama tahun lalu.",
+   "inti": [
+    "9,04 juta penumpang",
+    "naik 2,9 persen"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/214-perjalanan-nataru-127-78-juta-berhemat/1-68e34be9.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💸",
+   "judul": "Warga Pilih Berhemat",
+   "narasi": "Sebagian warga Indonesia memilih berhemat saat berperjalanan Nataru, sesuai laporan perjalanan Nataru yang tetap ramai.",
+   "inti": [
+    "warga berhemat",
+    "perjalanan ramai"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/214-perjalanan-nataru-127-78-juta-berhemat/2-960749e3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🚌",
+   "judul": "Pondok Pinang Penuh",
+   "narasi": "Di Jakarta Selatan, para penumpang memadati kawasan Pondok Pinang untuk menunggu bus pada Kamis (24/12).",
+   "inti": [
+    "Pondok Pinang",
+    "menunggu bus"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/214-perjalanan-nataru-127-78-juta-berhemat/3-27122ee6.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Siap Berperjalanan?",
+   "narasi": "Dengan angka itu, bagaimana rencana perjalanan liburan Anda tahun ini?",
+   "inti": [
+    "rencana perjalanan",
+    "liburan Nataru"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/214-perjalanan-nataru-127-78-juta-berhemat-99-bendera-indonesia.jpg"
+   ],
+   "audio": "audio/214-perjalanan-nataru-127-78-juta-berhemat/4-b8424307.mp3"
+  }
+ ]
+}
