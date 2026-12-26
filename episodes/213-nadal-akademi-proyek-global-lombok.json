@@ -1,0 +1,95 @@
+{
+ "id": "213-nadal-akademi-proyek-global-lombok",
+ "judul": "Nadal Jadikan Akademi Proyek Global, Lombok Masuk Ekspansi",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F9C",
+ "musik": "tenang",
+ "judulThumb": "NADAL AKADEMI GLOBAL",
+ "gaya": "podium",
+ "foto": [
+  "foto/213-nadal-akademi-proyek-global-lombok-0-rafael-nadal.jpg",
+  "foto/213-nadal-akademi-proyek-global-lombok-1-rafael-nadal.jpg",
+  "foto/213-nadal-akademi-proyek-global-lombok-2-rafael-nadal.jpg",
+  "foto/213-nadal-akademi-proyek-global-lombok-3-rafael-nadal.jpg",
+  "foto/213-nadal-akademi-proyek-global-lombok-4-rafael-nadal.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🎾",
+   "judul": "Nadal Pilih Lombok",
+   "narasi": "Rafael Nadal bertekad menjadikan Rafa Nadal Academy proyek global. Indonesia masuk rencana ekspansi, dan Lombok dipilih sebagai pusat pelatihan.",
+   "inti": [
+    "Nadal proyek global",
+    "Lombok pusat pelatihan"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/213-nadal-akademi-proyek-global-lombok-0-rafael-nadal.jpg"
+   ],
+   "audio": "audio/213-nadal-akademi-proyek-global-lombok/0-1b2e2f26.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🌍",
+   "judul": "Empat Lokasi Baru",
+   "narasi": "Indonesia menjadi salah satu dari empat lokasi baru bersama Turks and Caicos, Bahrain, dan Brasil. Lombok akan membawa metode pembinaan akademi ke Asia Tenggara.",
+   "inti": [
+    "Empat lokasi baru",
+    "Lombok untuk Asia Tenggara"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/213-nadal-akademi-proyek-global-lombok-1-rafael-nadal.jpg"
+   ],
+   "audio": "audio/213-nadal-akademi-proyek-global-lombok/1-949e4e09.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Akademi 10 Tahun",
+   "narasi": "Akademi berbasis di Manacor, Mallorca, Spanyol. Resmi dibuka 19 Oktober 2016, lalu genap berusia 10 tahun.",
+   "inti": [
+    "Manacor, Spanyol",
+    "10 tahun sejak 2016"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/213-nadal-akademi-proyek-global-lombok-2-rafael-nadal.jpg"
+   ],
+   "audio": "audio/213-nadal-akademi-proyek-global-lombok/2-0424c00b.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📈",
+   "judul": "Filosofi dan Sistem",
+   "narasi": "Nadal mengatakan ekspansi memperkenalkan filosofi dan sistem pelatihan Manacor ke berbagai negara. Ia menyebut antusiasme orang di banyak tempat sangat menggembirakan.",
+   "inti": [
+    "Filosofi Manacor",
+    "Sistem pelatihan"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/213-nadal-akademi-proyek-global-lombok-3-rafael-nadal.jpg"
+   ],
+   "audio": "audio/213-nadal-akademi-proyek-global-lombok/3-ce280750.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Ekspansi Apa?",
+   "narasi": "Bagaimana dampak pusat pelatihan di Lombok bagi atlet dan masyarakat setempat? Sumber: ANTARA, 26 Desember 2026.",
+   "inti": [
+    "Dampak bagi atlet",
+    "Pusat pelatihan Lombok"
+   ],
+   "sumber": "ANTARA · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/213-nadal-akademi-proyek-global-lombok-4-rafael-nadal.jpg"
+   ],
+   "audio": "audio/213-nadal-akademi-proyek-global-lombok/4-55e20d09.mp3"
+  }
+ ]
+}
