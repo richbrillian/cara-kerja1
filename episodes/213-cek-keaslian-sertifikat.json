@@ -1,0 +1,73 @@
+{
+  "id": "213-cek-keaslian-sertifikat",
+  "judul": "cek keaslian sertifikat tanah",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "SERTIFIKAT ASLI ATAU PALSU?",
+      "narasi": "sertifikat yang mau kamu beli, asli atau palsu? cek gimana?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🏛️",
+      "judul": "MINTA SALINAN BUKU TANAH",
+      "narasi": "minta salinan buku tanahnya ke kantor bpn setempat. di situ kelihatan pemilik dan riwayatnya.",
+      "alur": [
+        "🏛️",
+        "📄",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📱",
+      "judul": "NGGAK SEMPAT KE BPN?",
+      "narasi": "kalau nggak sempat ke bpn, bisa dicek sendiri?",
+      "alur": [
+        "📱",
+        "🤔",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "COCOKKAN DI APLIKASI",
+      "narasi": "bisa. cocokkan data sertifikatnya di aplikasi sentuh tanahku, lalu pastikan blanko dan capnya asli.",
+      "alur": [
+        "✅",
+        "📱",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
