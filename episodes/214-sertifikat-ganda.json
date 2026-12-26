@@ -1,0 +1,56 @@
+{
+  "id": "214-sertifikat-ganda",
+  "judul": "sertifikat dobel satu tanah",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "DUA SERTIFIKAT SATU TANAH?",
+      "narasi": "kalau satu tanah punya dua sertifikat, yang benar yang mana?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📜",
+      "judul": "YANG RIWAYATNYA JELAS",
+      "narasi": "yang diakui itu yang riwayat tanahnya jelas di buku tanah bpn.",
+      "alur": ["📜", "🏛️", "✅"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "KALAU DUA-DUANYA NGOTOT?",
+      "narasi": "kalau dua-duanya merasa sah, terus kita harus bagaimana?",
+      "alur": ["📦", "🤔", "💡"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "MINTA BPN PERIKSA",
+      "narasi": "lapor ke bpn minta telusuri berkasnya, kalau buntu baru ke pengadilan.",
+      "alur": ["✅", "🏛️", "💬"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
