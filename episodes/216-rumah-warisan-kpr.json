@@ -1,0 +1,56 @@
+{
+  "id": "216-rumah-warisan-kpr",
+  "judul": "rumah warisan mau dijual untuk kpr",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "RUMAH WARISAN MAU DIJUAL, PEMBELI PAKAI KPR?",
+      "narasi": "rumah warisan orang tua mau dijual, tapi pembelinya pakai KPR. bisa?",
+      "alur": ["❓", "🤔", "💡", "✅"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "SERTIFIKAT HARUS ATAS NAMA PENJUAL",
+      "narasi": "bisa. tapi sertifikatnya wajib sudah balik nama ke ahli waris dulu.",
+      "alur": ["🚫", "📜", "⚠️"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "KALAU MASIH NAMA ORANG TUA?",
+      "narasi": "kalau sertifikatnya masih atas nama orang tua yang sudah meninggal?",
+      "alur": ["📦", "🤔", "💡"],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "BALIK NAMA WARIS DULU",
+      "narasi": "urus balik nama waris di BPN dulu, baru ajukan KPR ke bank.",
+      "alur": ["✅", "🏛️", "💬"],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
