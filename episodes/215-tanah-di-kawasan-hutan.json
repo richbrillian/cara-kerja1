@@ -1,0 +1,73 @@
+{
+  "id": "215-tanah-di-kawasan-hutan",
+  "judul": "tanah di kawasan hutan",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "TANAH DI KAWASAN HUTAN PUNYA SERTIFIKAT?",
+      "narasi": "tanahnya masuk kawasan hutan, tapi sudah punya sertifikat. aman?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🌳",
+      "judul": "CEK STATUS KAWASANNYA DULU",
+      "narasi": "sertifikat bisa terbit, tapi kalau arealnya masih kawasan hutan, statusnya rawan.",
+      "alur": [
+        "🌳",
+        "📜",
+        "⚠️"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "KALAU MEMANG MASUK KAWASAN HUTAN?",
+      "narasi": "kalau ternyata benar masuk kawasan hutan, tanahnya masih bisa diurus?",
+      "alur": [
+        "📦",
+        "🤔",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "AJUKAN PENYELESAIAN",
+      "narasi": "ajukan penyelesaian ke bpn dan dinas kehutanan, lewat pelepasan kawasan atau reforma agraria.",
+      "alur": [
+        "✅",
+        "🏛️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
