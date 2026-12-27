@@ -1,0 +1,95 @@
+{
+ "id": "215-prabowo-20-akademisi-ekonomi-hambalang",
+ "judul": "Prabowo Terima 20 Akademisi Ekonomi di Hambalang",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "PRABOWO TERIMA 20 AKADEMISI",
+ "gaya": "podium",
+ "foto": [
+  "foto/215-prabowo-20-akademisi-ekonomi-hambalang-0-prabowo-subianto.jpg",
+  "foto/215-prabowo-20-akademisi-ekonomi-hambalang-1-prabowo-subianto.jpg",
+  "foto/215-prabowo-20-akademisi-ekonomi-hambalang-2-prabowo-subianto.jpg",
+  "foto/215-prabowo-20-akademisi-ekonomi-hambalang-3-prabowo-subianto.jpg",
+  "foto/215-prabowo-20-akademisi-ekonomi-hambalang-4-prabowo-subianto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "👥",
+   "judul": "20 Akademisi",
+   "narasi": "Prabowo menerima 20 akademisi ekonomi di Hambalang.",
+   "inti": [
+    "Prabowo terima",
+    "20 akademisi"
+   ],
+   "sumber": "CNN Indonesia · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/215-prabowo-20-akademisi-ekonomi-hambalang-0-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/215-prabowo-20-akademisi-ekonomi-hambalang/0-71301ccd.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Hambalang",
+   "narasi": "Pertemuan itu berlangsung di Hambalang, kawasan pendidikan dan penelitian.",
+   "inti": [
+    "Pertemuan Hambalang",
+    "Akademisi ekonomi"
+   ],
+   "sumber": "CNN Indonesia · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/215-prabowo-20-akademisi-ekonomi-hambalang-1-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/215-prabowo-20-akademisi-ekonomi-hambalang/1-c36a17f8.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📊",
+   "judul": "Diskusi Ekonomi",
+   "narasi": "Akademisi ekonomi berdiskusi dengan Prabowo soal isu ekonomi dan kebijakan.",
+   "inti": [
+    "Diskusi ekonomi",
+    "Kebijakan ekonomi"
+   ],
+   "sumber": "CNN Indonesia · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/215-prabowo-20-akademisi-ekonomi-hambalang-2-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/215-prabowo-20-akademisi-ekonomi-hambalang/2-d0b8e101.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🎓",
+   "judul": "Peran Akademisi",
+   "narasi": "Kegiatan ini menyoroti peran akademisi dalam menyumbang gagasan bagi kebijakan ekonomi.",
+   "inti": [
+    "Peran akademisi",
+    "Sumbangan gagasan"
+   ],
+   "sumber": "CNN Indonesia · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/215-prabowo-20-akademisi-ekonomi-hambalang-3-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/215-prabowo-20-akademisi-ekonomi-hambalang/3-1eb8cf95.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Tanya Penonton",
+   "narasi": "Menurut Anda, seberapa penting peran akademisi dalam kebijakan ekonomi?",
+   "inti": [
+    "Peran akademisi",
+    "Kebijakan ekonomi"
+   ],
+   "sumber": "CNN Indonesia · 26 Desember 2026",
+   "fotoBesar": [
+    "foto/215-prabowo-20-akademisi-ekonomi-hambalang-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/215-prabowo-20-akademisi-ekonomi-hambalang/4-e3f982e1.mp3"
+  }
+ ]
+}
