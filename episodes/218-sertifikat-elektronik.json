@@ -1,0 +1,73 @@
+{
+  "id": "218-sertifikat-elektronik",
+  "judul": "sertifikat elektronik beda dengan yang lama",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "SERTIFIKAT ELEKTRONIK, APA BEDANYA DENGAN YANG LAMA?",
+      "narasi": "sertifikat elektronik beda apa sama sertifikat kertas yang lama?",
+      "alur": [
+        "❓",
+        "📄",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "BUKAN KERTAS, TAPI DATA DIGITAL",
+      "narasi": "yang lama dicetak di kertas, yang elektronik berupa data digital berkode QR.",
+      "alur": [
+        "🚫",
+        "📄",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "MASIH SAH BUAT JUAL BELI?",
+      "narasi": "kalau sertifikatnya sudah elektronik, masih sah buat jual beli atau balik nama?",
+      "alur": [
+        "📦",
+        "🤔",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "SAH, ASAL LEWAT BPN ATAU PPAT",
+      "narasi": "tetap sah. jual beli dan balik nama tetap lewat bpn atau ppat.",
+      "alur": [
+        "✅",
+        "🏛️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
