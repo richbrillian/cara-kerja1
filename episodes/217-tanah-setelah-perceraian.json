@@ -1,0 +1,73 @@
+{
+  "id": "217-tanah-setelah-perceraian",
+  "judul": "sertifikat tanah setelah perceraian",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "TANAH HARTA BERSAMA SETELAH BERCERAI, HARUS DIBALIK NAMA?",
+      "narasi": "setelah bercerai, sertifikat tanah masih atas nama berdua. harus dibalik nama?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "BALIK NAMA PAKAI PUTUSAN PENGADILAN",
+      "narasi": "iya. dasarnya putusan pengadilan atau akta kesepakatan, bukan akta jual beli.",
+      "alur": [
+        "🚫",
+        "📜",
+        "⚠️"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "KALAU MANTAN MENOLAK TANDA TANGAN?",
+      "narasi": "kalau mantan pasangan menolak tanda tangan, tanahnya masih bisa balik nama?",
+      "alur": [
+        "📦",
+        "🤔",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "AJUKAN PENETAPAN KE PENGADILAN",
+      "narasi": "ajukan penetapan pengadilan, bawa salinan putusan dan surat tanah ke bpn.",
+      "alur": [
+        "✅",
+        "🏛️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "urus"
+    }
+  ]
+}
