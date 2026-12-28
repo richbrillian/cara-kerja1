@@ -1,0 +1,95 @@
+{
+ "id": "218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa",
+ "judul": "Prabowo Sebut RSUP Jayapura Setara RS Terbaik di Jawa",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "energik",
+ "judulThumb": "PRABOWO JAYAPURA 252",
+ "gaya": "podium",
+ "foto": [
+  "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-0-prabowo-subianto.jpg",
+  "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-1-prabowo-subianto.jpg",
+  "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-2-prabowo-subianto.jpg",
+  "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-3-prabowo-subianto.jpg",
+  "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-4-prabowo-subianto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🏥",
+   "judul": "RSUP Jayapura",
+   "narasi": "Presiden Prabowo Subianto menyebut RSUP Jayapura setara dengan rumah sakit terbaik di Jawa.",
+   "inti": [
+    "Prabowo: setara",
+    "RSUP Jayapura"
+   ],
+   "sumber": "ANTARA · 28 Desember 2026",
+   "fotoBesar": [
+    "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-0-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa/0-b35c1fb5.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📋",
+   "judul": "Peresmian",
+   "narasi": "Peresmian terjadi di Jayapura, Papua. Sebelumnya, Menteri Kesehatan Budi Gunadi Sadikin melaporkan kualitas rumah sakit itu.",
+   "inti": [
+    "Budi Gunadi",
+    "peresmian"
+   ],
+   "sumber": "ANTARA · 28 Desember 2026",
+   "fotoBesar": [
+    "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-1-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa/1-3f310efc.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🛏️",
+   "judul": "Kapasitas",
+   "narasi": "RSUP Jayapura direncanakan berkapasitas 252 tempat tidur dan 18 poliklinik.",
+   "inti": [
+    "252 tempat tidur",
+    "18 poliklinik"
+   ],
+   "sumber": "ANTARA · 28 Desember 2026",
+   "fotoBesar": [
+    "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-2-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa/2-6d0dee34.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🔬",
+   "judul": "Fasilitas",
+   "narasi": "Fasilitas medis tersedia antara lain MRI, CT scan 160 irisan, dan cath lab untuk intervensi jantung serta pembuluh darah.",
+   "inti": [
+    "MRI",
+    "CT scan 160"
+   ],
+   "sumber": "ANTARA · 28 Desember 2026",
+   "fotoBesar": [
+    "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-3-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa/3-4c154e63.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "✅",
+   "judul": "Kualitas",
+   "narasi": "Prabowo menilai alatnya sama kualitasnya dengan RSCM dan RSGS di Jakarta.",
+   "inti": [
+    "RSCM dan RSGS",
+    "kualitas alat"
+   ],
+   "sumber": "ANTARA · 28 Desember 2026",
+   "fotoBesar": [
+    "foto/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/218-prabowo-sebut-rsup-jayapura-setara-rs-terbaik-di-jawa/4-8310fd3d.mp3"
+  }
+ ]
+}
