@@ -1,0 +1,73 @@
+{
+  "id": "220-tanah-wakaf-dijual-lagi",
+  "judul": "tanah wakaf dijual lagi",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "TANAH WAKAF MAU DIJUAL LAGI?",
+      "narasi": "tanah warisan sudah diwakafkan, masih boleh dijual lagi?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "WAKAF TIDAK BOLEH DIJUAL",
+      "narasi": "tidak bisa. tanah wakaf dilarang dijual, diwariskan, atau jadi jaminan.",
+      "alur": [
+        "🚫",
+        "📄",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "KALAU KENA PROYEK JALAN?",
+      "narasi": "kalau tanahnya dipakai untuk jalan umum, bagaimana?",
+      "alur": [
+        "📦",
+        "🤔",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "HARUS IZIN MENTERI AGAMA",
+      "narasi": "bisa ditukar, tapi harus izin menteri agama dan persetujuan bwi.",
+      "alur": [
+        "✅",
+        "🏛️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
