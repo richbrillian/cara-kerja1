@@ -1,0 +1,73 @@
+{
+  "id": "219-biaya-balik-nama-waris",
+  "judul": "biaya balik nama waris",
+  "channel": "FAKTA UNIK",
+  "tema": "light",
+  "warna": "#F59E0B",
+  "musik": "ceria",
+  "kecepatan": "-10%",
+  "adegan": [
+    {
+      "tipe": "hook",
+      "emoji": "❓",
+      "judul": "BIAYA BALIK NAMA WARIS, MAHAL?",
+      "narasi": "sertifikat warisan mau dibalik nama, berapa biaya di bpn?",
+      "alur": [
+        "❓",
+        "🤔",
+        "💡",
+        "✅"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "🚫",
+      "judul": "WARIS TIDAK KENA BPHTB",
+      "narasi": "waris tidak kena bphtb. cukup bayar biaya balik nama dan pengecekan.",
+      "alur": [
+        "🚫",
+        "📄",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "fakta",
+      "emoji": "📦",
+      "judul": "MASIH ADA BIAYA LAIN?",
+      "narasi": "selain itu masih ada biaya pengecekan dan materai, ya?",
+      "alur": [
+        "📦",
+        "🤔",
+        "💡"
+      ],
+      "pembicara": true,
+      "peran": "cewe",
+      "suara": "id-ID-GadisNeural",
+      "kecepatan": "-10%"
+    },
+    {
+      "tipe": "penutup",
+      "emoji": "✅",
+      "judul": "JAUH LEBIH MURAH DARI JUAL BELI",
+      "narasi": "betul. biaya intinya pendaftaran dan pengecekan. ajukan dulu ke bpn.",
+      "alur": [
+        "✅",
+        "🏛️",
+        "💬"
+      ],
+      "pembicara": true,
+      "peran": "cowok",
+      "suara": "id-ID-ArdiNeural",
+      "kecepatan": "-10%",
+      "kataFollow": "cek"
+    }
+  ]
+}
