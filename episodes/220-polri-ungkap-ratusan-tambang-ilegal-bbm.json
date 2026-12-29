@@ -1,0 +1,95 @@
+{
+ "id": "220-polri-ungkap-ratusan-tambang-ilegal-bbm",
+ "judul": "Polri Ungkap 266 Laporan Tambang Ilegal",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "266 KASUS TAMBANG ILEGAL",
+ "gaya": "angka",
+ "foto": [
+  "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg",
+  "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg",
+  "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg",
+  "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg",
+  "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "⛏️",
+   "judul": "266 Laporan",
+   "narasi": "Dalam 1,5 bulan, Polri mengungkap 266 laporan pertambangan ilegal dan 346 tersangka.",
+   "inti": [
+    "266 laporan",
+    "346 tersangka"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg"
+   ],
+   "audio": "audio/220-polri-ungkap-ratusan-tambang-ilegal-bbm/0-572c584a.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🕵️",
+   "judul": "Program Prioritas",
+   "narasi": "Komisaris Besar Polisi Bismo Teguh Prakoso menyebut ini program prioritas Kapolri dalam penegakan hukum.",
+   "inti": [
+    "Program prioritas",
+    "Penegakan hukum"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg"
+   ],
+   "audio": "audio/220-polri-ungkap-ratusan-tambang-ilegal-bbm/1-526fbfff.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⛏️",
+   "judul": "Bukti Tambang",
+   "narasi": "Polri mengamankan 177 unit ekskavator, peralatan tambang, kendaraan operasional, dan materiel hasil tambang.",
+   "inti": [
+    "177 ekskavator",
+    "Barang bukti"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg"
+   ],
+   "audio": "audio/220-polri-ungkap-ratusan-tambang-ilegal-bbm/2-a1041c8e.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "💰",
+   "judul": "Penyitaan",
+   "narasi": "Polisi menyita uang Rp3,2 miliar, 7.300 dolar Singapura, dan 350.000 ringgit Malaysia.",
+   "inti": [
+    "Rp3,2 miliar",
+    "7.300 dolar"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg"
+   ],
+   "audio": "audio/220-polri-ungkap-ratusan-tambang-ilegal-bbm/3-78eed9ca.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "📋",
+   "judul": "Tanya Publik",
+   "narasi": "Bagaimana penindakan tambang ilegal dan penyelewengan BBM subsidi ini berlangsung di berbagai wilayah?",
+   "inti": [
+    "Penindakan",
+    "Wilayah"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/220-polri-ungkap-ratusan-tambang-ilegal-bbm-99-istana-merdeka.jpg"
+   ],
+   "audio": "audio/220-polri-ungkap-ratusan-tambang-ilegal-bbm/4-b3488d02.mp3"
+  }
+ ]
+}

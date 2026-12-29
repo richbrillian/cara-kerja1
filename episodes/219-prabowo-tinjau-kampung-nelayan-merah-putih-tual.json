@@ -1,0 +1,111 @@
+{
+ "id": "219-prabowo-tinjau-kampung-nelayan-merah-putih-tual",
+ "judul": "Prabowo Tinjau Kampung Nelayan Merah Putih di Tual",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B6CA8",
+ "musik": "tenang",
+ "judulThumb": "PRABOWO TINJAU TUAL",
+ "gaya": "podium",
+ "foto": [
+  "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-0-prabowo-subianto.jpg",
+  "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-1-prabowo-subianto.jpg",
+  "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-4-prabowo-subianto.jpg",
+  "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-5-prabowo-subianto.jpg",
+  "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-4-prabowo-subianto.jpg",
+  "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-5-prabowo-subianto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🚢",
+   "judul": "Kunjungan Tual",
+   "narasi": "Presiden Prabowo Subianto akan meninjau Kampung Nelayan Merah Putih Ohoi Labetawi di Kota Tual, Selasa.",
+   "inti": [
+    "Prabowo Tual",
+    "Kampung Nelayan"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-0-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual/0-fa74d7d6.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📍",
+   "judul": "Dari Ambon",
+   "narasi": "Dia dijadwalkan bertolak dari Ambon, Maluku, untuk mengunjungi Ohoi Labetawi dan meninjau kemajuan implementasi program tersebut.",
+   "inti": [
+    "Bertolak Ambon",
+    "Tinjau Ohoi Labetawi"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-1-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual/1-ac9ac5c3.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "Sakti Tinjau",
+   "narasi": "Menteri Kelautan dan Perikanan Sakti Wahyu Trenggono meninjau desa itu pada Senin (28/12) dan berdialog dengan masyarakat serta nelayan lokal.",
+   "inti": [
+    "Sakti Tual",
+    "Dialog Nelayan"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual/2-1110969e.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🛶",
+   "judul": "Arahan Pemerintah",
+   "narasi": "Sakti mengatakan implementasi Kampung Nelayan Merah Putih mengikuti arahan Presiden untuk membangun pesisir dan menyejahterakan masyarakat sekitar.",
+   "inti": [
+    "Arahan Presiden",
+    "Pemberdayaan Nelayan"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-5-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual/3-39879a20.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🗺️",
+   "judul": "Malra Siap",
+   "narasi": "Presiden juga dijadwalkan mengunjungi Kabupaten Maluku Tenggara hari ini; Pemkab Malra mematangkan persiapan kunjungan kerja.",
+   "inti": [
+    "Kunjungan Malra",
+    "Persiapan Pemkab"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-4-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual/4-14aa82c1.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "👀",
+   "judul": "Nanti Kunjungan",
+   "narasi": "Bagaimana dampak kunjungan ini bagi nelayan dan warga Ohoi Labetawi? Sampaikan pendapat Anda di kolom komentar.",
+   "inti": [
+    "Dampak Nelayan",
+    "Pendapat Penonton"
+   ],
+   "sumber": "ANTARA · 29 Desember 2026",
+   "fotoBesar": [
+    "foto/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual-5-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/219-prabowo-tinjau-kampung-nelayan-merah-putih-tual/5-1fdeeadf.mp3"
+  }
+ ]
+}
