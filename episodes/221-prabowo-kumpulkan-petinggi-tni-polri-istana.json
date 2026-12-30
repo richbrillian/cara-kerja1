@@ -1,0 +1,79 @@
+{
+ "id": "221-prabowo-kumpulkan-petinggi-tni-polri-istana",
+ "judul": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "PRABOWO KUMPULKAN PETINGGI",
+ "gaya": "rapat",
+ "foto": [
+  "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-0-prabowo-subianto.jpg",
+  "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-1-prabowo-subianto.jpg",
+  "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-2-prabowo-subianto.jpg",
+  "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-3-prabowo-subianto.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "🪖",
+   "judul": "Petinggi TNI-Polri",
+   "narasi": "Presiden Prabowo Subianto mengumpulkan petinggi TNI dan Polri di Istana.",
+   "inti": [
+    "Prabowo Subianto",
+    "Petinggi TNI-Polri"
+   ],
+   "sumber": "CNN Indonesia · 30 Desember 2026",
+   "fotoBesar": [
+    "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-0-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/221-prabowo-kumpulkan-petinggi-tni-polri-istana/0-42d0a4e0.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "Kumpul di Istana",
+   "narasi": "Pertemuan itu berlangsung di Istana setelah kunjungan ke Papua.",
+   "inti": [
+    "Istana",
+    "Sepulang Papua"
+   ],
+   "sumber": "CNN Indonesia · 30 Desember 2026",
+   "fotoBesar": [
+    "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-1-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/221-prabowo-kumpulkan-petinggi-tni-polri-istana/1-c71d864d.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🤝",
+   "judul": "Koordinasi TNI-Polri",
+   "narasi": "Kumpulnya pejabat militer dan kepolisian menandai koordinasi antarlembaga.",
+   "inti": [
+    "Koordinasi TNI-Polri",
+    "Antlembaga"
+   ],
+   "sumber": "CNN Indonesia · 30 Desember 2026",
+   "fotoBesar": [
+    "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-2-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/221-prabowo-kumpulkan-petinggi-tni-polri-istana/2-e3f02373.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "Tanya Penonton",
+   "narasi": "Menurut Anda, koordinasi TNI dan Polri penting untuk keamanan negara?",
+   "inti": [
+    "Tanya penonton",
+    "Keamanan negara"
+   ],
+   "sumber": "CNN Indonesia · 30 Desember 2026",
+   "fotoBesar": [
+    "foto/221-prabowo-kumpulkan-petinggi-tni-polri-istana-3-prabowo-subianto.jpg"
+   ],
+   "audio": "audio/221-prabowo-kumpulkan-petinggi-tni-polri-istana/3-125378f8.mp3"
+  }
+ ]
+}
