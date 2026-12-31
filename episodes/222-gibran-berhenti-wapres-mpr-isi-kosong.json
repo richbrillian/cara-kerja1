@@ -1,0 +1,117 @@
+{
+ "id": "222-gibran-berhenti-wapres-mpr-isi-kosong",
+ "judul": "Gibran Berhenti Jadi Wakil Presiden, MPR Isi Kosong",
+ "channel": "FAKTA UNIK",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": "+15%",
+ "warna": "#1B4F72",
+ "musik": "tenang",
+ "judulThumb": "GIBRAN BERHENTI, WAPRES BARU",
+ "gaya": "rapat",
+ "foto": [
+  "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-0-gibran-rakabuming-raka.jpg",
+  "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-1-gibran-rakabuming-raka.jpg",
+  "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-2-andi-amran-sulaiman.jpg",
+  "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-3-gibran-rakabuming-raka.jpg",
+  "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-5-ahmad-muzani.jpg",
+  "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-5-ahmad-muzani.jpg"
+ ],
+ "adegan": [
+  {
+   "tipe": "hook",
+   "emoji": "📰",
+   "judul": "GIBRAN BERHENTI",
+   "narasi": "Gibran Rakabuming Raka mengakhiri masa jabatannya sebagai Wakil Presiden. Peristiwa itu belum pernah terjadi dalam sejarah ketatanegaraan Indonesia sejak era reformasi.",
+   "inti": [
+    "Gibran berhenti",
+    "Wakil Presiden",
+    "Reformasi"
+   ],
+   "sumber": "ANTARA · 31 Desember 2026",
+   "fotoBesar": [
+    "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-0-gibran-rakabuming-raka.jpg"
+   ],
+   "audio": "audio/222-gibran-berhenti-wapres-mpr-isi-kosong/0-c5763190.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "📄",
+   "judul": "SURAT BERHENTI",
+   "narasi": "Siang 12 November 2026, Gibran menyerahkan surat pernyataan berhenti kepada pimpinan MPR di Senayan, Jakarta. Media mengerubungi, tetapi ia tidak memberi keterangan.",
+   "inti": [
+    "Surat berhenti",
+    "Senayan",
+    "Tanpa komentar"
+   ],
+   "sumber": "ANTARA · 31 Desember 2026",
+   "fotoBesar": [
+    "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-1-gibran-rakabuming-raka.jpg"
+   ],
+   "audio": "audio/222-gibran-berhenti-wapres-mpr-isi-kosong/1-ae3f128c.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "🏛️",
+   "judul": "MPR TETAPKAN",
+   "narasi": "MPR menetapkan Andi Amran Sulaiman sebagai Wakil Presiden Terpilih. Keputusan itu lewat musyawarah mufakat untuk sisa masa jabatan 2024-2029.",
+   "inti": [
+    "MPR tetapkan",
+    "Andi Amran",
+    "Sisa 2024-2029"
+   ],
+   "sumber": "ANTARA · 31 Desember 2026",
+   "fotoBesar": [
+    "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-2-andi-amran-sulaiman.jpg"
+   ],
+   "audio": "audio/222-gibran-berhenti-wapres-mpr-isi-kosong/2-27542511.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "⚖️",
+   "judul": "SOROTAN PILPRES",
+   "narasi": "Berhentinya Gibran berlangsung di tengah sorotan publik atas persyaratan pendidikannya dalam pencalonan Pilpres 2024. Putusan Mahkamah Konstitusi dan Mahkamah Agung menyusul.",
+   "inti": [
+    "Sorotan Pilpres",
+    "MK dan MA",
+    "Persyaratan"
+   ],
+   "sumber": "ANTARA · 31 Desember 2026",
+   "fotoBesar": [
+    "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-3-gibran-rakabuming-raka.jpg"
+   ],
+   "audio": "audio/222-gibran-berhenti-wapres-mpr-isi-kosong/3-47e89277.mp3"
+  },
+  {
+   "tipe": "fakta",
+   "emoji": "👥",
+   "judul": "120 ANGGOTA DPR",
+   "narasi": "Sebanyak 120 anggota DPR dari delapan fraksi terlibat dalam proses pengisian kekosongan jabatan wakil presiden.",
+   "inti": [
+    "120 anggota DPR",
+    "Delapan fraksi",
+    "Pengisian jabatan"
+   ],
+   "sumber": "ANTARA · 31 Desember 2026",
+   "fotoBesar": [
+    "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-5-ahmad-muzani.jpg"
+   ],
+   "audio": "audio/222-gibran-berhenti-wapres-mpr-isi-kosong/4-a5a7c820.mp3"
+  },
+  {
+   "tipe": "penutup",
+   "emoji": "❓",
+   "judul": "BABAK BARU",
+   "narasi": "MPR kini memasuki babak baru praktik ketatanegaraan dengan mekanisme pengisian kekosongan jabatan wakil presiden. Bagaimana dampaknya bagi politik Indonesia?",
+   "inti": [
+    "Babak baru",
+    "Mekanisme",
+    "Dampak politik"
+   ],
+   "sumber": "ANTARA · 31 Desember 2026",
+   "fotoBesar": [
+    "foto/222-gibran-berhenti-wapres-mpr-isi-kosong-5-ahmad-muzani.jpg"
+   ],
+   "audio": "audio/222-gibran-berhenti-wapres-mpr-isi-kosong/5-c9fdcf5e.mp3"
+  }
+ ]
+}
